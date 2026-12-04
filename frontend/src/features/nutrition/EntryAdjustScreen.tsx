@@ -45,9 +45,9 @@ export function EntryAdjustScreen({ entry, onSave, onExit }: Props) {
             </View>
           </View>
           <View style={styles.stepper}>
-            <Step icon="remove" label={`Restar 10 g a ${item.name}`} disabled={grams[index]! <= MIN_ITEM_GRAMS} onPress={() => adjust(index, -10)} />
-            <AppText variant="heading" style={styles.grams} accessibilityLiveRegion="polite">{formatGrams(grams[index]!)} g</AppText>
-            <Step icon="add" label={`Sumar 10 g a ${item.name}`} disabled={grams[index]! >= MAX_ITEM_GRAMS} onPress={() => adjust(index, 10)} />
+            <Step icon="remove" label={`Restar 10 ${item.unit} a ${item.name}`} disabled={grams[index]! <= MIN_ITEM_GRAMS} onPress={() => adjust(index, -10)} />
+            <AppText variant="heading" style={styles.grams} accessibilityLiveRegion="polite">{formatGrams(grams[index]!)} {item.unit}</AppText>
+            <Step icon="add" label={`Sumar 10 ${item.unit} a ${item.name}`} disabled={grams[index]! >= MAX_ITEM_GRAMS} onPress={() => adjust(index, 10)} />
           </View>
         </Card>;
       })}

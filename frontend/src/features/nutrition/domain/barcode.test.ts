@@ -74,10 +74,10 @@ describe('código de barras', () => {
   it('genera un registro válido para el diario', () => {
     const lookup = parseProductResponse(nutella);
     const product = (lookup as { product: ScannedProduct }).product;
-    const entry = productEntry(product, 15, 'breakfast');
+    const entry = productEntry(product, 15, 'breakfast', 'g');
     expect(entry.items[0]).toMatchObject({ foodId: 'off:3017620422003', name: 'Nutella', grams: 15 });
     expect(entry.nutrients.kcal).toBeCloseTo(80.85);
-    expect(productEntry({ ...product, name: 'Crema de avellanas', brand: 'Ferrero' }, 15, 'breakfast').items[0]!.name).toBe('Crema de avellanas (Ferrero)');
+    expect(productEntry({ ...product, name: 'Crema de avellanas', brand: 'Ferrero' }, 15, 'breakfast', 'g').items[0]!.name).toBe('Crema de avellanas (Ferrero)');
     const diary = diaryReducer(createEmptyDiary('2026-11-04'), { type: 'add', date: '2026-11-04', entry });
     expect(diary.entries).toHaveLength(1);
   });
