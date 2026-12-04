@@ -40,10 +40,14 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
   const [sheetMeal, setSheetMeal] = useState<MealId>('breakfast');
   const sheetOpen = addSheetOpen ?? sheetOpenInternal;
   function setSheetOpen(open: boolean) {
-    // La comida sugerida se calcula con la hora local cada vez que se abre.
-    if (open) setSheetMeal(mealForHour(new Date().getHours()));
     setSheetOpenInternal(open);
     onAddSheetChange?.(open);
+  }
+  // La comida sugerida se calcula con la hora local en cada apertura (false -> true), propia o controlada.
+  const [wasOpen, setWasOpen] = useState(sheetOpen);
+  if (sheetOpen !== wasOpen) {
+    setWasOpen(sheetOpen);
+    if (sheetOpen) setSheetMeal(mealForHour(new Date().getHours()));
   }
   const consumed = diaryTotals(entries);
   const deletingTotal = diaryTotals(entries.filter((entry) => entry.meal === deleting));

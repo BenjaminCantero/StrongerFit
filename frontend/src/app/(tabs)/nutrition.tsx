@@ -59,6 +59,7 @@ export default function NutritionRoute() {
     onPhoto={() => router.push({ pathname: '/food-photo', params: { date: diary.selectedDate } })}
     onBarcode={() => router.push({ pathname: '/barcode', params: { date: diary.selectedDate } })}
     mealPlanSummary={todayPlan ? `Guardada · Hoy ${formatKcal(todayPlan.totals.kcal)} kcal en 4 comidas` : null} />
-  <NutritionWelcome visible={welcomeOpen} onClose={closeWelcome} onStart={startFromWelcome} />
+  {/* Solo se monta abierta: cada apertura empieza en el paso 1 con estado nuevo. */}
+  {welcomeOpen && <NutritionWelcome visible onClose={closeWelcome} onStart={startFromWelcome} />}
   </>;
 }

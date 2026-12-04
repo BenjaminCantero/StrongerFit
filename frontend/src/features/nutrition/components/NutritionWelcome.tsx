@@ -27,16 +27,20 @@ export function NutritionWelcome({ visible, onClose, onStart }: { visible: boole
   const [celebrate, setCelebrate] = useState(0);
   const scroller = useRef<ScrollViewInstance>(null);
 
+  // Las páginas fuera de pantalla no deben leerse con lector de pantalla.
+  const hiddenUnless = (index: number) => index === step ? {} : { accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants' as const };
   function goTo(next: number) {
     scroller.current?.scrollTo({ x: next * width, animated: true });
     reach(next);
   }
   function reach(next: number) {
+    if (next < 0 || next > LAST) return;
     setStep(next);
     // La celebración se dispara al llegar por primera vez al último paso.
     if (next === LAST) setCelebrate((count) => count || 1);
   }
   function onScrollEnd(event: NativeSyntheticEvent<NativeScrollEvent>) {
+    // Respaldo: en web no siempre llega onMomentumScrollEnd, por eso también se escucha onScroll.
     reach(Math.round(event.nativeEvent.contentOffset.x / width));
   }
 
@@ -46,13 +50,13 @@ export function NutritionWelcome({ visible, onClose, onStart }: { visible: boole
         <View style={styles.top}>
           <AppButton variant="ghost" label="Saltar" onPress={onClose} />
         </View>
-        <ScrollView ref={scroller} horizontal pagingEnabled showsHorizontalScrollIndicator={false} onMomentumScrollEnd={onScrollEnd} style={styles.pager}>
-          <View style={[styles.page, { width }]}>
+        <ScrollView ref={scroller} horizontal pagingEnabled showsHorizontalScrollIndicator={false} onMomentumScrollEnd={onScrollEnd} onScroll={onScrollEnd} scrollEventThrottle={16} style={styles.pager}>
+          <View style={[styles.page, { width }]} {...hiddenUnless(0)}>
             <Logo size={72} />
-            <AppText variant="title" tone="hero" accessibilityRole="header">¡Bienvenido a tu alimentación!</AppText>
+            <AppText variant="title" tone="hero" accessibilityRole="header">¡Te damos la bienvenida a tu alimentación!</AppText>
             <AppText tone="hero">Aquí anotas lo que comes y te ayudamos a llegar a tu meta, sin complicarte.</AppText>
           </View>
-          <View style={[styles.page, { width }]}>
+          <View style={[styles.page, { width }]} {...hiddenUnless(1)}>
             <Ionicons name="add-circle-outline" size={56} color={colors.accent} />
             <AppText variant="title" tone="hero" accessibilityRole="header">Agregar es fácil</AppText>
             <AppText tone="hero">Puedes registrar una comida de {ways.length === 1 ? 'una forma' : `${ways.length} formas`}:</AppText>
@@ -63,7 +67,7 @@ export function NutritionWelcome({ visible, onClose, onStart }: { visible: boole
               </View>
             ))}
           </View>
-          <View style={[styles.page, { width }]}>
+          <View style={[styles.page, { width }]} {...hiddenUnless(2)}>
             <Ionicons name="flame-outline" size={56} color={colors.accent} />
             <AppText variant="title" tone="hero" accessibilityRole="header">Tus números, sin complicaciones</AppText>
             <AppText tone="hero">Las calorías son la energía de lo que comes. La proteína ayuda a tus músculos a recuperarse y crecer.</AppText>
@@ -74,7 +78,7 @@ export function NutritionWelcome({ visible, onClose, onStart }: { visible: boole
           </View>
         </ScrollView>
         <View style={styles.footer}>
-          <View style={styles.dots} accessible accessibilityLabel={`Paso ${step + 1} de 3`}>
+          <View style={styles.dots} accessible accessibilityLiveRegion="polite" accessibilityLabel={`Paso ${step + 1} de 3`}>
             {[0, 1, 2].map((index) => <View key={index} style={[styles.dot, index === step && styles.dotActive]} />)}
           </View>
           {step < LAST && <AppButton variant="accent" label="Siguiente" onPress={() => goTo(step + 1)} />}
