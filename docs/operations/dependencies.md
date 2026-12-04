@@ -18,3 +18,9 @@ Avisos identificados:
 - https://github.com/advisories/GHSA-mrhx-c7xc-m3w5
 - https://github.com/advisories/GHSA-gcqx-w48m-w2h4
 - https://github.com/advisories/GHSA-vcc3-ghjq-m6fr
+
+## react-native-body-highlighter
+
+`react-native-body-highlighter` 3.2.0 (licencia MIT, verificada en su `package.json` y
+`LICENSE`) dibuja el mapa anatómico de músculos de cada ejercicio sobre
+`react-native-svg`, que ya estaba instalado. Se instaló con `npx expo install`.

@@ -9,7 +9,7 @@ import { Screen } from '../../components/Screen';
 import { AppPressable } from '../../components/ui/AppPressable';
 import { AppText } from '../../components/ui/AppText';
 import { ChoiceChips } from '../../components/ui/ChoiceChips';
-import { MovementPictogram } from './components/MovementPictogram';
+import { MuscleMap } from './components/MuscleMap';
 import { colors, fontFamily, layout, radius, spacing } from '../../theme';
 
 const toggle = <T,>(current: T | null | undefined, value: T) => current === value ? null : value;
@@ -64,7 +64,7 @@ export function ExerciseCatalogScreen({ onOpen }: { onOpen: (exercise: Exercise)
       {results.length ? results.map((exercise) => <AppPressable key={exercise.id} accessibilityRole="button"
         accessibilityLabel={`${exercise.name}, ${exercise.muscleGroup}, ${difficultyLabels[exercise.difficulty]}`} accessibilityHint="Abrir ficha del ejercicio"
         onPress={() => onOpen(exercise)} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
-        <MovementPictogram pattern={exercise.pattern} />
+        <View style={styles.thumb}><MuscleMap exerciseId={exercise.id} size="sm" height={48} /></View>
         <View style={styles.rowText}>
           <AppText variant="strong">{exercise.name}</AppText>
           <AppText variant="caption" tone="muted">
@@ -96,6 +96,7 @@ const styles = StyleSheet.create({
   results: { gap: spacing.sm },
   row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md, borderRadius: radius.md, backgroundColor: colors.surfaceLow,
     minHeight: layout.touchTarget },
+  thumb: { width: 44, alignItems: 'center' },
   rowText: { flex: 1, gap: 2 },
   empty: { gap: spacing.xs, padding: spacing.lg, borderRadius: radius.md, backgroundColor: colors.surfaceLow },
   pressed: { opacity: 0.7 },

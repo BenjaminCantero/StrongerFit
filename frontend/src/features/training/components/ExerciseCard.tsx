@@ -11,6 +11,7 @@ import { formatWeight } from '../format';
 import { SetEditor } from './SetEditor';
 import { exerciseById } from '@strongerfit/training-engine';
 import { MovementPictogram } from './MovementPictogram';
+import { MuscleMap } from './MuscleMap';
 
 export function ExerciseCard({ exercise, paused, rest, onDetails, onComplete, onAddSet }: {
   exercise: SessionExercise; paused: boolean; rest?: ReactNode; onDetails: () => void;
@@ -26,6 +27,7 @@ export function ExerciseCard({ exercise, paused, rest, onDetails, onComplete, on
     <Card tone="low" style={styles.card}>
       <View style={styles.top}>
         {pattern && <MovementPictogram pattern={pattern} size={56} />}
+        {exercise.exerciseId && <MuscleMap exerciseId={exercise.exerciseId} size="sm" />}
         <View style={styles.heading}>
           <View style={styles.muscle}>
             <Ionicons name="barbell-outline" size={14} color={colors.muted} />

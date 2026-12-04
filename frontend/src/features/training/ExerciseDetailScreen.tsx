@@ -11,6 +11,7 @@ import { AppText } from '../../components/ui/AppText';
 import { Card } from '../../components/ui/Card';
 import { colors, layout, radius, spacing } from '../../theme';
 import { MovementPictogram } from './components/MovementPictogram';
+import { MuscleMap } from './components/MuscleMap';
 
 function Fact({ label, value }: { label: string; value: string }) {
   return <View style={styles.fact}>
@@ -40,6 +41,7 @@ export function ExerciseDetailScreen({ exercise, onOpen, targets, blocked, onRep
   const similar = exercise.substitutes.slice(0, 4).map((id) => catalog.find((item) => item.id === id)!);
   return <Screen>
     <MovementPictogram pattern={exercise.pattern} size={132} style={styles.hero} />
+    <MuscleMap exerciseId={exercise.id} size="lg" />
     <View style={styles.heading}>
       <AppText variant="caption" tone="brand">{exercise.muscleGroup}</AppText>
       <AppText variant="title" accessibilityRole="header">{exercise.name}</AppText>
