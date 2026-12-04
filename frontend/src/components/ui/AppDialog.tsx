@@ -16,7 +16,7 @@ export function AppDialog({ title, visible, onClose, children }: PropsWithChildr
       <KeyboardProvider>
       <KeyboardAvoider>
         <SafeAreaView style={styles.overlay}>
-          <AppPressable accessibilityRole="button" accessibilityLabel="Cerrar diálogo" onPress={onClose} style={StyleSheet.absoluteFill} />
+          <AppPressable accessibilityRole="button" accessibilityLabel="Cerrar diálogo" onPress={onClose} pressScale={false} style={StyleSheet.absoluteFill} />
           <View accessibilityViewIsModal role="dialog" aria-label={title} style={styles.panel}>
             <KeyboardAwareScrollView contentContainerStyle={styles.content}>
               <AppText variant="heading" accessibilityRole="header">{title}</AppText>
