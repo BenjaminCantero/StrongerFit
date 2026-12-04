@@ -1,11 +1,12 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
+import { withTimeout } from '../../lib/async';
 import { clearSessionDraft, readSessionDraft, writeSessionDraft } from '../../storage/sessionDraft';
 import { createDraft, parseDraft, type SessionDraft } from './domain/draft';
 import type { SessionState } from './domain/session';
 
 export async function loadSessionDraft() {
-  return parseDraft(await readSessionDraft().catch(() => null));
+  return parseDraft(await withTimeout(readSessionDraft(), 3000, null).catch(() => null));
 }
 
 // Guarda mientras la sesión sigue abierta y borra el borrador al finalizar.

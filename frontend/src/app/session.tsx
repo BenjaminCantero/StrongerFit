@@ -33,7 +33,7 @@ export default function SessionRoute() {
     loadSessionDraft().then((saved) => {
       const same = saved && JSON.stringify(saved.source) === JSON.stringify(requested);
       setDraft(saved && (resume || same) ? saved : null);
-    });
+    }).catch(() => setDraft(null));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [resume, day, preview]);
 
