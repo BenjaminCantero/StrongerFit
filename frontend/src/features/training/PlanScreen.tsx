@@ -42,9 +42,11 @@ function warningText(plan: Plan, warning: Plan['warnings'][number]) {
 type Props = {
   profile: ProfileData; onStart: (day: number) => void;
   draft: SessionDraft | null; onResume: () => void; onDiscard: () => void; onCatalog: () => void; onPrograms: () => void; onSuggestions: () => void;
+  // Reabre la bienvenida guiada desde el enlace "¿Cómo funciona?" del encabezado.
+  onShowWelcome?: () => void;
 };
 
-export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCatalog, onPrograms, onSuggestions }: Props) {
+export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCatalog, onPrograms, onSuggestions, onShowWelcome }: Props) {
   const plan = profile.trainingPlan;
   const [selected, setSelected] = useState(0);
   const [editing, setEditing] = useState<number | null>(null);
@@ -63,7 +65,13 @@ export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCat
     });
   };
 
+  const how = onShowWelcome && <AppButton variant="ghost" label="¿Cómo funciona?" icon="help-circle-outline" onPress={onShowWelcome} style={styles.how} />;
+
   if (!plan) return <Screen>
+    <View style={styles.header}>
+      <AppText variant="title" accessibilityRole="header">Entrenamiento</AppText>
+      {how}
+    </View>
     <Card>
       <AppText variant="heading" accessibilityRole="header">Prepara tu rutina semanal</AppText>
       <AppText tone="muted">Usaremos tus días, minutos, equipamiento y perfil de deportista. Podrás editar cada ejercicio antes de entrenar.</AppText>
@@ -91,6 +99,7 @@ export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCat
           ? `${program.perWeek} días por semana${program.perWeek > plan.days.length ? `, alternando ${plan.days.length} sesiones` : ''}`
           : `${plan.days.length} días · ${environmentLabels[plan.environment]} · ${labels.level[plan.input.level]}`}
       </AppText>
+      {how}
     </View>
 
     <AppPressable accessibilityRole="button" accessibilityLabel="Ver programas clásicos" accessibilityHint="5/3/1, GZCLP, Starting Strength y otros"
@@ -222,6 +231,8 @@ const styles = StyleSheet.create({
     backgroundColor: colors.brandSoft,
     marginBottom: 2,
   },
+  header: { gap: spacing.xs },
+  how: { alignSelf: 'flex-start', paddingHorizontal: 0 },
   resume: { gap: spacing.md, borderWidth: 1, borderColor: colors.brandMedium },
   resumeTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   days: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
