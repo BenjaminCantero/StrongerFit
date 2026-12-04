@@ -47,6 +47,18 @@ describe('scan-bundle (CA-30)', () => {
     expect(findViolations(text, 'a.hbc')).toEqual([]);
   });
 
+  it('flags UTF-16LE strings inside Hermes bytecode', () => {
+    const text = textForScan('a.hbc', Buffer.concat([Buffer.from([0x01]), Buffer.from('Comprobando conexión', 'utf16le'), Buffer.from([0x01])]));
+    expect(findViolations(text, 'a.hbc')).toEqual([expect.objectContaining({ label: 'development status screen' })]);
+  });
+
+  it('keeps printable runs of 6 characters and ignores 5', () => {
+    expect(textForScan('a.hbc', Buffer.from('\u0001abcde\u0001', 'latin1'))).toBe('');
+    expect(textForScan('a.hbc', Buffer.from('\u0001abcdef\u0001', 'latin1'))).toBe('abcdef');
+    expect(textForScan('a.hbc', Buffer.from('\u0001abcde\u0001', 'utf16le'))).toBe('');
+    expect(textForScan('a.hbc', Buffer.from('\u0001abcdef\u0001', 'utf16le'))).toBe('abcdef');
+  });
+
   it('flags printable strings inside Hermes bytecode', () => {
     const text = textForScan('a.hbc', Buffer.concat([Buffer.from([0]), Buffer.from('ver tarea H-3 aqui', 'latin1'), Buffer.from([0])]));
     expect(findViolations(text, 'a.hbc')).toEqual([expect.objectContaining({ label: 'schedule task id' })]);

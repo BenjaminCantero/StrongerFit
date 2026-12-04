@@ -28,10 +28,13 @@ export function findViolations(text, file) {
 // Los .hbc (bytecode de Hermes) llevan cabeceras y tablas de offsets cuyos bytes pueden
 // parecer un ID de tarea (p. ej. 48 2d 33 = "H-3"). Por eso solo se buscan en las cadenas
 // imprimibles de 6+ caracteres; el resto de archivos se lee entero como latin1.
+// Hermes guarda en UTF-16LE las cadenas con algún carácter no ASCII, así que también se extraen esas.
 export function textForScan(path, buffer) {
   const text = buffer.toString('latin1');
   if (!path.endsWith('.hbc')) return text;
-  return (text.match(/[\t\n\r\x20-\x7e]{6,}/g) ?? []).join('\n');
+  const ascii = text.match(/[\x20-\x7e]{6,}/g) ?? [];
+  const utf16 = (text.match(/(?:[\x20-\x7e]\x00){6,}/g) ?? []).map((run) => run.replace(/\x00/g, ''));
+  return [...ascii, ...utf16].join('\n');
 }
 
 function filesUnder(dir) {
