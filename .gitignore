@@ -31,3 +31,4 @@ dist-builds/
 *.jks
 *.keystore
 credentials.json
+.superpowers/
