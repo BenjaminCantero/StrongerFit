@@ -13,7 +13,7 @@ import { colors, layout, radius, spacing } from '../../theme';
 import { MovementPictogram } from './components/MovementPictogram';
 import { ExercisePhoto } from './components/ExercisePhoto';
 import { MuscleMap } from './components/MuscleMap';
-import { framesFor } from './domain/exercise-photos';
+import { photosFor } from './domain/exercise-photos';
 import { exerciseImages } from './exerciseImages';
 
 function Fact({ label, value }: { label: string; value: string }) {
@@ -43,7 +43,7 @@ export function ExerciseDetailScreen({ exercise, onOpen, targets, blocked, onRep
   const technique = techniqueFor(exercise.id);
   const similar = exercise.substitutes.slice(0, 4).map((id) => catalog.find((item) => item.id === id)!);
   return <Screen>
-    {framesFor(exerciseImages, exercise.id) ? <ExercisePhoto exerciseId={exercise.id} size="lg" />
+    {photosFor(exerciseImages, exercise.id) ? <ExercisePhoto exerciseId={exercise.id} size="lg" />
       : <MovementPictogram pattern={exercise.pattern} size={132} style={styles.hero} />}
     <MuscleMap exerciseId={exercise.id} size="lg" />
     <View style={styles.heading}>

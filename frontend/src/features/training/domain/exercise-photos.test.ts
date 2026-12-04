@@ -1,11 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { framesFor, photoLabel } from './exercise-photos';
+import { photoLabel, photosFor, sourceFor } from './exercise-photos';
 
 describe('exercise-photos', () => {
-  it('devuelve las dos fotos del ejercicio o undefined', () => {
-    const images = { 'bench-press': [1, 2] as const };
-    expect(framesFor(images, 'bench-press')).toEqual([1, 2]);
-    expect(framesFor(images, 'plank-shoulder-tap')).toBeUndefined();
+  const images = { 'bench-press': { frames: [1, 2] as const, thumb: 3 } };
+
+  it('devuelve las fotos del ejercicio o undefined', () => {
+    expect(photosFor(images, 'bench-press')).toEqual({ frames: [1, 2], thumb: 3 });
+    expect(photosFor(images, 'plank-shoulder-tap')).toBeUndefined();
+  });
+
+  it('sm usa la miniatura y lg los fotogramas completos', () => {
+    expect(sourceFor(images['bench-press'], 'sm')).toBe(3);
+    expect(sourceFor(images['bench-press'], 'lg')).toEqual([1, 2]);
   });
 
   it('describe la foto con nombre y posiciones', () => {

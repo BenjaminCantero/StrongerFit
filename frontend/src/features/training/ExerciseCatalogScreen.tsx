@@ -4,14 +4,15 @@ import {
   type Difficulty, type Equipment, type Exercise, type ExerciseFilters, type Muscle,
 } from '@strongerfit/training-engine';
 import { useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
-import { Screen } from '../../components/Screen';
+import { FlatList, Platform, StyleSheet, TextInput, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { KeyboardAvoider, KeyboardAwareScrollView } from '../../components/KeyboardAware';
 import { AppPressable } from '../../components/ui/AppPressable';
 import { AppText } from '../../components/ui/AppText';
 import { ChoiceChips } from '../../components/ui/ChoiceChips';
 import { ExercisePhoto } from './components/ExercisePhoto';
 import { MuscleMap } from './components/MuscleMap';
-import { framesFor } from './domain/exercise-photos';
+import { photosFor } from './domain/exercise-photos';
 import { exerciseImages } from './exerciseImages';
 import { colors, fontFamily, layout, radius, spacing } from '../../theme';
 
@@ -25,7 +26,7 @@ export function ExerciseCatalogScreen({ onOpen }: { onOpen: (exercise: Exercise)
   const results = searchExercises(query, filters);
   const active = [filters.muscle, filters.equipment, filters.difficulty].filter(Boolean).length;
 
-  return <Screen>
+  const header = <View style={styles.header}>
     <View style={styles.heading}>
       <AppText variant="title" accessibilityRole="header">Catálogo de ejercicios</AppText>
       <AppText variant="caption" tone="muted">{catalog.length} ejercicios propios con pictogramas del patrón de movimiento. Contenido pendiente de revisión profesional.</AppText>
@@ -60,33 +61,51 @@ export function ExerciseCatalogScreen({ onOpen }: { onOpen: (exercise: Exercise)
         onChange={(difficulty) => setFilters((current) => ({ ...current, difficulty: toggle(current.difficulty, difficulty) }))} />
     </View>}
 
-    <View style={styles.results}>
-      <AppText variant="caption" tone="muted" accessibilityLiveRegion="polite">
-        {results.length === 1 ? '1 resultado' : `${results.length} resultados`}
-      </AppText>
-      {results.length ? results.map((exercise) => <AppPressable key={exercise.id} accessibilityRole="button"
-        accessibilityLabel={`${exercise.name}, ${exercise.muscleGroup}, ${difficultyLabels[exercise.difficulty]}`} accessibilityHint="Abrir ficha del ejercicio"
-        onPress={() => onOpen(exercise)} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
-        <View style={styles.thumb}>{framesFor(exerciseImages, exercise.id)
-          ? <ExercisePhoto exerciseId={exercise.id} size="sm" /> : <MuscleMap exerciseId={exercise.id} size="sm" height={48} />}</View>
-        <View style={styles.rowText}>
-          <AppText variant="strong">{exercise.name}</AppText>
-          <AppText variant="caption" tone="muted">
-            {exercise.muscleGroup} · {exercise.equipment.map((item) => equipmentLabels[item]).join(' o ')} · {difficultyLabels[exercise.difficulty]}
-          </AppText>
-        </View>
-        <Ionicons name="chevron-forward" size={18} color={colors.brand} />
-      </AppPressable>) : <View style={styles.empty}>
+    <AppText variant="caption" tone="muted" accessibilityLiveRegion="polite">
+      {results.length === 1 ? '1 resultado' : `${results.length} resultados`}
+    </AppText>
+  </View>;
+
+  // La lista virtualizada es el scroller: solo se montan las filas (y sus miniaturas) cercanas a la ventana.
+  return <SafeAreaView style={styles.safeArea} edges={['left', 'right']}>
+    <KeyboardAvoider>
+      <FlatList data={results} keyExtractor={(exercise) => exercise.id} ListHeaderComponent={header}
+        renderItem={({ item }) => <ExerciseRow exercise={item} onOpen={onOpen} />}
+        ListEmptyComponent={<View style={styles.empty}>
         <AppText tone="muted">No encontramos ejercicios con esa búsqueda.</AppText>
         {(active > 0 || !!query) && <AppPressable accessibilityRole="button" onPress={() => { setFilters({}); setQuery(''); }} style={styles.clearFilters}>
           <AppText variant="label" tone="brand">Quitar búsqueda y filtros</AppText>
         </AppPressable>}
       </View>}
-    </View>
-  </Screen>;
+        renderScrollComponent={(props) => <KeyboardAwareScrollView {...props} />}
+        initialNumToRender={10} windowSize={5} maxToRenderPerBatch={8} removeClippedSubviews={Platform.OS === 'android'}
+        showsVerticalScrollIndicator={false} contentContainerStyle={styles.content} />
+    </KeyboardAvoider>
+  </SafeAreaView>;
+}
+
+// Fila del catálogo (sin altura fija: el texto puede ajustarse, por eso no hay getItemLayout).
+function ExerciseRow({ exercise, onOpen }: { exercise: Exercise; onOpen: (exercise: Exercise) => void }) {
+  return <AppPressable accessibilityRole="button"
+      accessibilityLabel={`${exercise.name}, ${exercise.muscleGroup}, ${difficultyLabels[exercise.difficulty]}`} accessibilityHint="Abrir ficha del ejercicio"
+      onPress={() => onOpen(exercise)} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+      <View style={styles.thumb}>{photosFor(exerciseImages, exercise.id)
+        ? <ExercisePhoto exerciseId={exercise.id} size="sm" /> : <MuscleMap exerciseId={exercise.id} size="sm" height={48} />}</View>
+      <View style={styles.rowText}>
+        <AppText variant="strong">{exercise.name}</AppText>
+        <AppText variant="caption" tone="muted">
+          {exercise.muscleGroup} · {exercise.equipment.map((item) => equipmentLabels[item]).join(' o ')} · {difficultyLabels[exercise.difficulty]}
+        </AppText>
+      </View>
+      <Ionicons name="chevron-forward" size={18} color={colors.brand} />
+  </AppPressable>;
 }
 
 const styles = StyleSheet.create({
+  safeArea: { flex: 1, backgroundColor: colors.canvas },
+  // Mismo recuadro que <Screen>; el gap separa cabecera y filas (spacing.sm).
+  content: { width: '100%', maxWidth: layout.contentWidth, alignSelf: 'center', padding: spacing.lg, paddingTop: spacing.xl, paddingBottom: spacing.section, gap: spacing.sm },
+  header: { gap: spacing.xl, marginBottom: spacing.sm },
   heading: { gap: spacing.xs },
   search: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, backgroundColor: colors.surface, borderRadius: radius.md, paddingLeft: spacing.md },
   input: { flex: 1, minWidth: 0, minHeight: layout.touchTarget, paddingVertical: spacing.md, fontFamily: fontFamily.body, fontSize: 14, color: colors.ink },
