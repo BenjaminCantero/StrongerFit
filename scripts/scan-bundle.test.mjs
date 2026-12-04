@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { findViolations, scanDirectory } from './scan-bundle.mjs';
+import { findViolations, scanDirectory, textForScan } from './scan-bundle.mjs';
 
 describe('scan-bundle (CA-30)', () => {
   it('accepts a clean bundle', () => {
@@ -40,5 +40,15 @@ describe('scan-bundle (CA-30)', () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+
+  it('ignores ID-shaped bytes inside Hermes bytecode', () => {
+    const text = textForScan('a.hbc', Buffer.from([0x00, 0x48, 0x2d, 0x33, 0x00]));
+    expect(findViolations(text, 'a.hbc')).toEqual([]);
+  });
+
+  it('flags printable strings inside Hermes bytecode', () => {
+    const text = textForScan('a.hbc', Buffer.concat([Buffer.from([0]), Buffer.from('ver tarea H-3 aqui', 'latin1'), Buffer.from([0])]));
+    expect(findViolations(text, 'a.hbc')).toEqual([expect.objectContaining({ label: 'schedule task id' })]);
   });
 });

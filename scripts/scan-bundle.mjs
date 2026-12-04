@@ -25,6 +25,15 @@ export function findViolations(text, file) {
   });
 }
 
+// Los .hbc (bytecode de Hermes) llevan cabeceras y tablas de offsets cuyos bytes pueden
+// parecer un ID de tarea (p. ej. 48 2d 33 = "H-3"). Por eso solo se buscan en las cadenas
+// imprimibles de 6+ caracteres; el resto de archivos se lee entero como latin1.
+export function textForScan(path, buffer) {
+  const text = buffer.toString('latin1');
+  if (!path.endsWith('.hbc')) return text;
+  return (text.match(/[\t\n\r\x20-\x7e]{6,}/g) ?? []).join('\n');
+}
+
 function filesUnder(dir) {
   return readdirSync(dir).flatMap((name) => {
     const path = join(dir, name);
@@ -36,7 +45,7 @@ export function scanDirectory(dir) {
   const files = filesUnder(dir).filter((path) => scanned.test(path));
   let sawMarker = false;
   const violations = files.flatMap((path) => {
-    const text = readFileSync(path, 'latin1');
+    const text = textForScan(path, readFileSync(path));
     if (text.includes(marker)) sawMarker = true;
     return findViolations(text, relative(dir, path));
   });
