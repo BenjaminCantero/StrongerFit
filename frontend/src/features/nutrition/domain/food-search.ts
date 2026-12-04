@@ -35,8 +35,6 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ['tocino', 'bacon'],
   ['yogur', 'yogurt'],
   ['cilantro', 'culantro'],
-  ['ciruela', 'pasa'],
-  ['frambuesa', 'mora'],
 ];
 
 const vowels = 'aeiou';
