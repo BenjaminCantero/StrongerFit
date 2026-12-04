@@ -1,5 +1,6 @@
 import { AppPressable } from './AppPressable';
 import type { PropsWithChildren } from 'react';
+import { KeyboardProvider } from 'react-native-keyboard-controller';
 import { Modal, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, radius, spacing } from '../../theme';
@@ -10,7 +11,9 @@ export function AppDialog({ title, visible, onClose, children }: PropsWithChildr
   title: string; visible: boolean; onClose: () => void;
 }>) {
   return (
-    <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
+    <Modal visible={visible} transparent statusBarTranslucent navigationBarTranslucent animationType="fade" onRequestClose={onClose}>
+      {/* El Modal es otra ventana en Android: necesita su propio provider para recibir los eventos del teclado. */}
+      <KeyboardProvider>
       <KeyboardAvoider>
         <SafeAreaView style={styles.overlay}>
           <AppPressable accessibilityRole="button" accessibilityLabel="Cerrar diálogo" onPress={onClose} style={StyleSheet.absoluteFill} />
@@ -22,6 +25,7 @@ export function AppDialog({ title, visible, onClose, children }: PropsWithChildr
           </View>
         </SafeAreaView>
       </KeyboardAvoider>
+      </KeyboardProvider>
     </Modal>
   );
 }

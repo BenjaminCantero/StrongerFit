@@ -6,6 +6,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useState, type PropsWithChildren } from 'react';
 import { useFonts } from 'expo-font';
 import { ActivityIndicator, View } from 'react-native';
+import { KeyboardProvider } from 'react-native-keyboard-controller';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { colors } from '../theme';
 import { appFonts } from '../theme/fonts';
@@ -56,12 +57,14 @@ export default function RootLayout() {
 
   return (
     <SafeAreaProvider>
+      <KeyboardProvider>
       <DataProvider client={queryClient} userId={userId}>
         <SessionContext.Provider value={{ userId }}>
           <StatusBar style="dark" />
           <AppStack configured={auth.configured} userId={userId} />
         </SessionContext.Provider>
       </DataProvider>
+      </KeyboardProvider>
     </SafeAreaProvider>
   );
 }
