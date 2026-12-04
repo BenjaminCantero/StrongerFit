@@ -9,6 +9,10 @@ import { diaryTotals, type DiaryEntry } from '../domain/diary';
 import type { MealId } from '../domain/food-entry';
 import { formatGrams, formatKcal, mealLabels } from '../presentation';
 
+const mealExamples: Record<MealId, string> = {
+  breakfast: 'pan con palta', lunch: 'arroz con pollo', snack: 'yogur con fruta', dinner: 'ensalada con huevo',
+};
+
 const mealIcons: Record<MealId, ComponentProps<typeof Ionicons>['name']> = {
   breakfast: 'sunny-outline', lunch: 'restaurant-outline', snack: 'cafe-outline', dinner: 'moon-outline',
 };
@@ -61,7 +65,7 @@ export function DiaryMealCard({ meal, entries, onAdd, onEdit, onDelete }: {
         </View>}
       </> : <View style={styles.empty}>
         <Ionicons name={meal === 'dinner' ? 'moon-outline' : 'leaf-outline'} size={23} color={colors.muted} />
-        <AppText variant="caption" tone="muted" style={styles.emptyText}>Los alimentos que registres en {mealLabels[meal].toLowerCase()} aparecerán aquí.</AppText>
+        <AppText variant="caption" tone="muted" style={styles.emptyText}>Ej.: {mealExamples[meal]} · Toca + para agregar</AppText>
       </View>}
       <AppButton label={entries.length ? 'Añadir alimento' : `Registrar ${mealLabels[meal]}`} icon="add-outline" variant="secondary" onPress={onAdd} style={styles.add} />
     </Card>

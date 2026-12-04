@@ -43,7 +43,7 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
   if (!targets) return <Screen>
     <Card tone="low">
       <AppText variant="heading" accessibilityRole="header">Primero, tu meta</AppText>
-      <AppText tone="muted">La minuta se arma con tu meta de energía y macronutrientes. Calcúlala y vuelve aquí.</AppText>
+      <AppText tone="muted">Tu plan de comidas se arma con tu meta de energía y tus nutrientes. Calcúlala y vuelve aquí.</AppText>
       <AppButton label="Calcular mi meta" icon="calculator-outline" onPress={onGoals} />
     </Card>
   </Screen>;
@@ -75,7 +75,7 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
     <Card tone="low">
       <View style={styles.headerTop}>
         <View style={styles.headerText}>
-          <AppText variant="heading" accessibilityRole="header">Minuta semanal</AppText>
+          <AppText variant="heading" accessibilityRole="header">Plan de comidas de la semana</AppText>
           <AppText variant="caption" tone="muted">Meta{plan?.dayTypes ? ' promedio' : ''}: {formatKcal(targets.kcal)} kcal · {formatKcal(targets.protein)} g proteína · tolerancia ±10 %</AppText>
           {plan && <AppText variant="caption" tone="muted">{plan.days[0]!.meals.length} comidas al día{plan.dayTypes ? ' · más energía los días que entrenas' : ''}</AppText>}
         </View>
@@ -86,7 +86,7 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
         {restrictions.names.map((name) => <View key={name} style={styles.tag}><AppText variant="caption">Sin {name}</AppText></View>)}
       </View>}
       {!!restrictions?.unmatched.length && <AppText variant="caption" style={styles.warning}>
-        No reconocimos «{restrictions.unmatched.join('», «')}» en el catálogo. Revisa la minuta antes de seguirla.
+        No reconocimos «{restrictions.unmatched.join('», «')}» en el catálogo. Revisa el plan antes de seguirla.
       </AppText>}
       {hasHealthRisk(profile) && <AppText variant="caption" tone="muted">Según tu cuestionario, la meta no aplica déficit. Para un plan alimentario, consulta a un profesional de nutrición.</AppText>}
       {!plan && !blocked && <AppText tone="muted">Combinamos alimentos y porciones del catálogo según tu meta de energía y proteína, tus exclusiones, tu enfoque alimentario y tus preferencias. Podrás cambiar cada alimento.</AppText>}
@@ -96,15 +96,15 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
       </View>)}
       {proposal ? <View style={styles.actions}>
         <AppText variant="label" tone="brand">Propuesta sin guardar</AppText>
-        <AppButton label="Guardar minuta" icon="checkmark-outline" onPress={() => { onSave(proposal); setProposal(null); setNotice('Minuta guardada.'); }} />
+        <AppButton label="Guardar plan" icon="checkmark-outline" onPress={() => { onSave(proposal); setProposal(null); setNotice('Plan guardado.'); }} />
         <AppButton label="Descartar" variant="secondary" onPress={() => { setProposal(null); setNotice(''); }} />
-      </View> : <AppButton label={profile.mealPlan ? 'Generar nueva propuesta' : 'Generar minuta'} icon="sparkles-outline"
+      </View> : <AppButton label={profile.mealPlan ? 'Generar nueva propuesta' : 'Generar plan de comidas'} icon="sparkles-outline"
         variant={profile.mealPlan ? 'secondary' : 'primary'} onPress={generate} />}
       {!!notice && <AppText accessibilityLiveRegion="polite" variant="label" tone="brand">{notice}</AppText>}
     </Card>
 
     {blocked && <Card style={styles.blocked}>
-      <AppText variant="header">No pudimos armar la minuta</AppText>
+      <AppText variant="header">No pudimos armar el plan de comidas</AppText>
       <AppText tone="muted">Tus restricciones dejan sin opciones: {blocked.map((item) => `${roleLabels[item.role].toLowerCase()} en ${planMealLabels[item.meal].toLowerCase()}`).join(', ')}. No ignoramos alergias ni exclusiones.</AppText>
       <AppButton label="Revisar exclusiones" variant="secondary" onPress={onProfile} />
     </Card>}

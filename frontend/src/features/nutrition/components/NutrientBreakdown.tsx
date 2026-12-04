@@ -38,11 +38,11 @@ export function NutrientBreakdown({ nutrients, meal }: { nutrients: Nutrients; m
             <View style={[styles.macroIcon, { backgroundColor: macro.background }]}><Ionicons name={macro.icon} size={18} color={macro.color} /></View>
             <AppText variant="heading">{formatMacro(nutrients[macro.key])}</AppText>
             <AppText variant="caption" tone="muted">gramos</AppText>
-            <View style={styles.bar}><ProgressBar value={Math.round(nutrients[macro.key] * macro.factor)} target={Math.round(macroEnergy)} color={macro.color} label={`Aporte de ${macro.label.toLowerCase()} a la energía de los macros`} /></View>
+            <View style={styles.bar}><ProgressBar value={Math.round(nutrients[macro.key] * macro.factor)} target={Math.round(macroEnergy)} color={macro.color} label={`Aporte de ${macro.label.toLowerCase()} a la energía`} /></View>
           </View>
         ))}
       </View>
-      <AppText variant="caption" tone="muted">Las barras comparan la energía de los macros con la convención 4/4/9 kcal por gramo.</AppText>
+      <AppText variant="caption" tone="muted">Las barras comparan la energía de cada nutriente con la convención 4/4/9 kcal por gramo.</AppText>
     </View>
   );
 }

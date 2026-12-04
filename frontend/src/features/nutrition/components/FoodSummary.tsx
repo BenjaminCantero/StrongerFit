@@ -25,7 +25,7 @@ export function FoodSummary({ food }: { food: Food }) {
         <Ionicons name="information-circle-outline" size={16} color={colors.brand} />
         <AppText variant="caption" tone="muted" style={styles.noteText}>{food.provenance?.source === 'USDA FoodData Central'
           ? `Fuente: USDA FoodData Central · ${food.provenance.dataset} ${food.provenance.version} · FDC ${food.provenance.fdcId} · ${food.provenance.license}. Importado: ${food.provenance.importedAt}.`
-          : 'Fuente: catálogo propio de StrongerFit. Valores aproximados, no verificados. Disponible para registro manual; excluido de minutas automáticas.'}</AppText>
+          : 'Fuente: catálogo propio de StrongerFit. Valores aproximados, no verificados. Disponible para registro manual; excluido de los planes de comidas automáticos.'}</AppText>
       </View>
     </Card>
   );

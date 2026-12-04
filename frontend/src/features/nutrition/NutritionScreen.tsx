@@ -1,19 +1,21 @@
 import { AppPressable } from '../../components/ui/AppPressable';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useState, type ReactNode } from 'react';
-import { features } from '../../shared/features';
 import { StyleSheet, View } from 'react-native';
 import { Screen } from '../../components/Screen';
 import { AppButton } from '../../components/ui/AppButton';
+import { Card } from '../../components/ui/Card';
 import { AppDialog } from '../../components/ui/AppDialog';
 import { AppText } from '../../components/ui/AppText';
 import { PreviewNotice } from '../../components/ui/PreviewNotice';
 import { colors, layout, radius, spacing } from '../../theme';
+import { AddFoodSheet } from './components/AddFoodSheet';
 import { DiaryBalance } from './components/DiaryBalance';
 import { DiaryDateSelector } from './components/DiaryDateSelector';
 import { DiaryMealCard } from './components/DiaryMealCard';
 import { diaryTotals, type DiaryEntry } from './domain/diary';
 import type { MealId, Nutrients } from './domain/food-entry';
+import { mealForHour } from './domain/meal-time';
 import { formatDiaryDate, formatKcal, mealLabels } from './presentation';
 
 const meals: MealId[] = ['breakfast', 'lunch', 'snack', 'dinner'];
@@ -24,11 +26,23 @@ type Props = {
   onAdjustGoals: () => void; onMealPlan: () => void; onPhoto: () => void; onBarcode: () => void; mealPlanSummary: string | null;
   // Aviso de una escritura fallida del diario (SY-04).
   writeNotice?: ReactNode;
+  // Control externo de la hoja de agregar (p. ej. el CTA de la bienvenida): si se pasa, la hoja es controlada.
+  // `onAddSheetChange` avisa cada apertura o cierre; la comida sugerida sale de la hora local.
+  addSheetOpen?: boolean; onAddSheetChange?: (open: boolean) => void;
 };
 
-export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice }: Props) {
+export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange }: Props) {
   const [deleting, setDeleting] = useState<MealId | null>(null);
   const [notice, setNotice] = useState('');
+  const [sheetOpenInternal, setSheetOpenInternal] = useState(false);
+  const [sheetMeal, setSheetMeal] = useState<MealId>('breakfast');
+  const sheetOpen = addSheetOpen ?? sheetOpenInternal;
+  function setSheetOpen(open: boolean) {
+    // La comida sugerida se calcula con la hora local cada vez que se abre.
+    if (open) setSheetMeal(mealForHour(new Date().getHours()));
+    setSheetOpenInternal(open);
+    onAddSheetChange?.(open);
+  }
   const consumed = diaryTotals(entries);
   const deletingTotal = diaryTotals(entries.filter((entry) => entry.meal === deleting));
 
@@ -42,37 +56,33 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
       {writeNotice}
       <View style={styles.header}>
         <AppText variant="title" accessibilityRole="header">Alimentación</AppText>
-        <AppText variant="caption" tone="muted">Registra tus comidas, revisa tus macros y organiza tu semana.</AppText>
+        <AppText variant="caption" tone="muted">Registra lo que comes, mira cómo vas y organiza tu semana.</AppText>
       </View>
+      <Card tone="hero" style={styles.hero}>
+        <AppText variant="heading" tone="hero">¿Qué comiste?</AppText>
+        <AppButton variant="accent" label="Agregar comida" icon="add-outline" onPress={() => setSheetOpen(true)} />
+      </Card>
       <DiaryDateSelector date={date} onPrevious={() => moveDate(-1)} onNext={() => moveDate(1)} onToday={() => { setNotice(''); onToday(); }} />
       {isPreview && <PreviewNotice>Vista previa · Diario de ejemplo y cambios solo en memoria</PreviewNotice>}
-      <AppPressable accessibilityRole="button" accessibilityLabel="Abrir minuta semanal" onPress={onMealPlan}
+      <AppPressable accessibilityRole="button" accessibilityLabel="Abrir plan de comidas de la semana" onPress={onMealPlan}
         style={({ pressed }) => [styles.plan, pressed && styles.pressed]}>
         <View style={styles.planIcon}><Ionicons name="calendar-outline" size={22} color={colors.brand} /></View>
         <View style={styles.planText}>
-          <AppText variant="header">Minuta semanal</AppText>
+          <AppText variant="header">Plan de comidas de la semana</AppText>
           <AppText variant="caption" tone="muted">{mealPlanSummary ?? 'Genera una propuesta de comidas para la semana'}</AppText>
         </View>
         <Ionicons name="chevron-forward" size={20} color={colors.muted} />
       </AppPressable>
-      {(features.barcode || features.foodPhoto) && <View style={styles.quick}>
-        {features.barcode && <AppPressable accessibilityRole="button" accessibilityLabel="Escanear código de barras de un producto" onPress={onBarcode}
-          style={({ pressed }) => [styles.tile, pressed && styles.pressed]}>
-          <View style={styles.planIcon}><Ionicons name="barcode-outline" size={22} color={colors.brand} /></View>
-          <AppText variant="header">Código de barras</AppText>
-          <AppText variant="caption" tone="muted">Productos envasados</AppText>
-        </AppPressable>}
-        {features.foodPhoto && <AppPressable accessibilityRole="button" accessibilityLabel="Registrar comida con una foto" onPress={onPhoto}
-          style={({ pressed }) => [styles.tile, pressed && styles.pressed]}>
-          <View style={styles.planIcon}><Ionicons name="camera-outline" size={22} color={colors.brand} /></View>
-          <AppText variant="header">Foto del plato</AppText>
-          <AppText variant="caption" tone="muted">Estimación de calorías</AppText>
-        </AppPressable>}
-      </View>}
       <DiaryBalance consumed={consumed} targets={targets} onAdjust={onAdjustGoals} />
       {!!notice && <AppText accessibilityLiveRegion="polite" variant="label" tone="brand">{notice}</AppText>}
+      {entries.length === 0 && <AppText tone="muted">Aún no registras nada hoy. Empieza por tu desayuno.</AppText>}
       {meals.map((meal) => <DiaryMealCard key={`${date}-${meal}`} meal={meal} entries={entries.filter((entry) => entry.meal === meal)}
         onAdd={() => onAdd(meal)} onEdit={onEdit} onDelete={() => setDeleting(meal)} />)}
+
+      <AddFoodSheet visible={sheetOpen} meal={sheetMeal} onMealChange={setSheetMeal} onClose={() => setSheetOpen(false)}
+        onSearch={(meal) => { setSheetOpen(false); onAdd(meal); }}
+        onBarcode={() => { setSheetOpen(false); onBarcode(); }}
+        onPhoto={() => { setSheetOpen(false); onPhoto(); }} />
 
       <AppDialog title="¿Eliminar registro?" visible={deleting !== null} onClose={() => setDeleting(null)}>
         <Ionicons name="trash-outline" size={32} color={colors.error} />
@@ -102,18 +112,7 @@ const styles = StyleSheet.create({
   },
   planIcon: { width: 42, height: 42, borderRadius: radius.md, backgroundColor: colors.brandSoft, alignItems: 'center', justifyContent: 'center' },
   planText: { flex: 1, gap: spacing.xs },
-  quick: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
-  tile: {
-    flexGrow: 1,
-    flexBasis: 140,
-    backgroundColor: colors.white,
-    borderWidth: 1,
-    borderColor: colors.surfaceHigh,
-    borderRadius: radius.lg,
-    padding: spacing.lg,
-    gap: spacing.xs,
-    minHeight: layout.touchTarget,
-  },
+  hero: { gap: spacing.md },
   pressed: { opacity: 0.8 },
   deleteButton: { backgroundColor: colors.error },
 });

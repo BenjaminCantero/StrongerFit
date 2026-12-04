@@ -34,7 +34,7 @@ export function FoodPhotoScreen({ analyzer, ...props }: Props) {
       <Card>
         <Ionicons name="camera-outline" size={32} color={colors.muted} />
         <AppText variant="heading">El análisis por foto aún no está disponible</AppText>
-        <AppText tone="muted">Pronto podrás fotografiar tu plato y obtener una estimación de calorías y macros para revisarla antes de registrar.</AppText>
+        <AppText tone="muted">Pronto podrás fotografiar tu plato y obtener una estimación de calorías y nutrientes para revisarla antes de registrar.</AppText>
         <AppButton label="Volver a Alimentación" onPress={props.onExit} />
       </Card>
     </Screen>

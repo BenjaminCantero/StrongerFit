@@ -155,8 +155,8 @@ function AppStack({ configured, userId }: { configured: boolean; userId: string 
         <Stack.Screen name="session" options={{ headerShown: true, title: 'Sesión de entrenamiento',
           header: ({ options }) => <AppHeader title={options.title ?? 'Sesión de entrenamiento'}
             backLabel="Volver" onBack={() => router.canGoBack() ? router.back() : router.navigate('/')} /> }} />
-        <Stack.Screen name="meal-plan" options={{ headerShown: true, title: 'Minuta semanal',
-          header: ({ options }) => <AppHeader title={options.title ?? 'Minuta semanal'}
+        <Stack.Screen name="meal-plan" options={{ headerShown: true, title: 'Plan de comidas de la semana',
+          header: ({ options }) => <AppHeader title={options.title ?? 'Plan de comidas de la semana'}
             backLabel="Volver" onBack={() => router.canGoBack() ? router.back() : router.navigate('/nutrition')} /> }} />
         <Stack.Screen name="sleep" options={{ headerShown: true, title: 'Sueño',
           header: ({ options }) => <AppHeader title={options.title ?? 'Sueño'}

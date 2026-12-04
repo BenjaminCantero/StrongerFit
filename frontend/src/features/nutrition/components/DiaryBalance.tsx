@@ -3,14 +3,16 @@ import { StyleSheet, View, useWindowDimensions } from 'react-native';
 import { AppPressable } from '../../../components/ui/AppPressable';
 import { AppText } from '../../../components/ui/AppText';
 import { Card } from '../../../components/ui/Card';
+import { InfoTip } from '../../../components/ui/InfoTip';
 import { ProgressBar } from '../../../components/ui/ProgressBar';
 import { colors, layout, radius, spacing } from '../../../theme';
 import type { Nutrients } from '../domain/food-entry';
+import { HELP } from '../help';
 import { formatKcal } from '../presentation';
 
-const macros = [
+const nutrients = [
   { key: 'protein', name: 'Proteínas', color: colors.brand },
-  { key: 'carbs', name: 'Carbos', color: colors.gold },
+  { key: 'carbs', name: 'Carbohidratos', color: colors.gold },
   { key: 'fat', name: 'Grasas', color: colors.muted },
 ] as const;
 
@@ -24,7 +26,7 @@ export function DiaryBalance({ consumed, targets, onAdjust }: { consumed: Nutrie
       <View style={styles.header}>
         <View style={styles.headerText}>
           <AppText variant="heading" accessibilityRole="header">Balance diario</AppText>
-          <AppText variant="caption" tone="muted">Estimación calculada desde tus registros</AppText>
+          <AppText variant="caption" tone="muted">Tus nutrientes de hoy, calculados desde lo que registras</AppText>
         </View>
         <AppPressable accessibilityRole="button" onPress={onAdjust} style={({ pressed }) => [styles.adjust, pressed && styles.pressed]}>
           <Ionicons name="options-outline" size={16} color={colors.brandText} />
@@ -34,7 +36,10 @@ export function DiaryBalance({ consumed, targets, onAdjust }: { consumed: Nutrie
       <View style={styles.energy}>
         <View style={styles.energyNumbers}>
           <AppText variant="metric">{formatKcal(consumed.kcal)}<AppText variant="caption" tone="muted">{targets ? ` / ${formatKcal(targets.kcal)} kcal` : ' kcal'}</AppText></AppText>
-          <AppText variant="label" tone="brand">{percent !== null ? `${percent}% de la meta` : 'Meta sin definir'}</AppText>
+          <View style={styles.kcalLabel}>
+            <AppText variant="label" tone="brand">{percent !== null ? `${percent}% de la meta` : 'Meta sin definir'}</AppText>
+            <InfoTip title={HELP.kcal.title} body={HELP.kcal.body} />
+          </View>
         </View>
         {targets && <ProgressBar value={consumed.kcal} target={targets.kcal} label="Energía diaria en kcal" />}
         <View style={styles.legend}>
@@ -42,11 +47,12 @@ export function DiaryBalance({ consumed, targets, onAdjust }: { consumed: Nutrie
           {remaining !== null && <AppText variant="caption" tone="muted">{remaining >= 0 ? 'Restantes' : 'Sobre la meta'}: {formatKcal(Math.abs(remaining))} kcal</AppText>}
         </View>
       </View>
-      <View style={[styles.macros, stacked && styles.stacked]}>
-        {macros.map(({ key, name, color }) => (
+      <View style={[styles.nutrients, stacked && styles.stacked]}>
+        {nutrients.map(({ key, name, color }) => (
           <View key={key} style={[styles.macro, stacked && styles.stackedMacro]}>
             <View style={styles.macroTop}>
               <AppText variant="label" style={styles.macroName}>{name}</AppText>
+              <InfoTip title={HELP[key].title} body={HELP[key].body} />
               <View style={[styles.dot, { backgroundColor: color }]} />
             </View>
             <AppText variant="strong">{formatKcal(consumed[key])}<AppText variant="caption" tone="muted">{targets ? ` /\u00A0${formatKcal(targets[key])}\u00A0g` : '\u00A0g'}</AppText></AppText>
@@ -67,11 +73,12 @@ const styles = StyleSheet.create({
   energy: { gap: spacing.md, padding: spacing.md, borderRadius: radius.md, backgroundColor: colors.canvas },
   energyNumbers: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: spacing.sm },
   legend: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', gap: spacing.xs },
-  macros: { flexDirection: 'row', gap: spacing.sm },
+  nutrients: { flexDirection: 'row', gap: spacing.sm },
   stacked: { flexDirection: 'column' },
   stackedMacro: { flex: 0 },
   macro: { flex: 1, minWidth: 0, padding: spacing.sm, borderRadius: radius.md, backgroundColor: colors.canvas, gap: spacing.sm },
-  macroTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.xs },
+  macroTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.xs, marginVertical: -12 },
   macroName: { flexShrink: 1, fontSize: 11 },
+  kcalLabel: { flexDirection: 'row', alignItems: 'center', marginVertical: -12 },
   dot: { width: 6, height: 6, borderRadius: radius.pill },
 });
