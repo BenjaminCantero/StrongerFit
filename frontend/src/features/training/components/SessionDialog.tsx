@@ -13,7 +13,7 @@ export function SessionDialog({ title, visible, onClose, children }: PropsWithCh
   return (
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
       <View style={styles.overlay}>
-        <AppPressable accessibilityRole="button" accessibilityLabel="Cerrar diálogo" onPress={onClose} style={StyleSheet.absoluteFill} />
+        <AppPressable accessibilityRole="button" accessibilityLabel="Cerrar diálogo" onPress={onClose} pressScale={false} style={StyleSheet.absoluteFill} />
         <View accessibilityViewIsModal role="dialog" aria-label={title}
           style={[styles.sheet, { paddingBottom: Math.max(insets.bottom, spacing.xl) }]}>
           <View style={styles.top}>

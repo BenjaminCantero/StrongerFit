@@ -26,6 +26,7 @@ function ReducedBadge() {
   return visible ? <View style={styles.badge}><Ionicons name="checkmark" size={20} color={colors.ink} /></View> : null;
 }
 
+// `trigger` es un contador de eventos que empieza en 0: cualquier valor distinto de 0 se reproduce al montar.
 // Celebración breve (serie completada, meta de proteína, récord). Cambia `trigger` para dispararla.
 export function Celebrate({ trigger, size = 96 }: { trigger: number; size?: number }) {
   const reduced = useReducedMotion();

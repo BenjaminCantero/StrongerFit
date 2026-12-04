@@ -9,6 +9,7 @@ type Props = Omit<ComponentProps<typeof Pressable>, 'className'> & { pressScale?
 
 // Los estilos con callback de pressed se resuelven aquí: NativeWind los descartaría y
 // Reanimated no los acepta. cssInterop={false} mantiene el bypass de NativeWind.
+// En web `hovered` siempre es `false`; y mientras la escala está activa se reemplaza el `transform` propio (usa `pressScale={false}` para conservarlo).
 // Al presionar, el control se hunde levemente (salvo con "reducir movimiento").
 export function AppPressable({ style, pressScale = PRESS_SCALE, onPressIn, onPressOut, ...props }: Props) {
   const reduced = useReducedMotion();

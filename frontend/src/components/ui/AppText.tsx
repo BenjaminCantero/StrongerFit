@@ -30,5 +30,5 @@ const tones = StyleSheet.create({
   brand: { color: colors.brandText },
   white: { color: colors.white },
   hero: { color: colors.heroText },
-  accent: { color: colors.accent },
+  accent: { color: colors.accent }, // solo para superficies oscuras (`hero`)
 });

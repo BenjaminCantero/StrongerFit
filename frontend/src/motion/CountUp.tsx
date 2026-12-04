@@ -18,9 +18,10 @@ export function CountUp({ value, decimals = 0, suffix = '', ...text }: TextProps
     const origin = from.current;
     let frame = requestAnimationFrame(function tick() {
       const t = (Date.now() - start) / duration.slow;
-      setShown(countAt(origin, value, t, decimals));
+      const next = countAt(origin, value, t, decimals);
+      from.current = next; // un cambio a mitad de cuenta reinicia desde el número en pantalla
+      setShown(next);
       if (t < 1) frame = requestAnimationFrame(tick);
-      else from.current = value;
     });
     return () => cancelAnimationFrame(frame);
   }, [value, decimals, reduced]);

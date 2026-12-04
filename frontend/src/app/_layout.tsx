@@ -30,9 +30,10 @@ export const unstable_settings = {
   anchor: 'welcome',
 };
 
+// Mismo verde oscuro que el splash nativo, para que el relevo no parpadee de oscuro a claro.
 function Splash({ label }: { label: string }) {
-  return <View style={{ flex: 1, backgroundColor: colors.canvas, alignItems: 'center', justifyContent: 'center' }}>
-    <ActivityIndicator color={colors.brand} accessibilityLabel={label} />
+  return <View style={{ flex: 1, backgroundColor: '#14291E', alignItems: 'center', justifyContent: 'center' }}>
+    <ActivityIndicator color={colors.accent} accessibilityLabel={label} />
   </View>;
 }
 
