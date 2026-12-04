@@ -9,14 +9,15 @@ type Props = {
   label: string;
   onPress: () => void;
   icon?: ComponentProps<typeof Ionicons>['name'];
-  variant?: 'primary' | 'secondary' | 'danger' | 'ghost';
+  variant?: 'primary' | 'secondary' | 'danger' | 'ghost' | 'accent';
   disabled?: boolean;
   style?: StyleProp<ViewStyle>;
 };
 
 export function AppButton({ label, onPress, icon, variant = 'primary', disabled, style }: Props) {
   const [focused, setFocused] = useState(false);
-  const foreground = variant === 'primary' ? colors.white : variant === 'danger' ? colors.error : colors.muted;
+  const foreground = variant === 'primary' ? colors.white : variant === 'accent' ? colors.ink
+    : variant === 'danger' ? colors.error : colors.muted;
 
   return (
     <AppPressable accessibilityRole="button" accessibilityState={{ disabled: !!disabled }}
@@ -36,6 +37,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm,
   },
   primary: { backgroundColor: colors.brand },
+  accent: { backgroundColor: colors.accent },
   secondary: { backgroundColor: colors.sand },
   danger: { backgroundColor: colors.surfaceHigh },
   ghost: { backgroundColor: 'transparent' },
