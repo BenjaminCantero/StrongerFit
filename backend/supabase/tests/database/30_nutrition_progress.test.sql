@@ -63,6 +63,15 @@ select throws_ok(
      values (gen_random_uuid(), '2026-11-24', 'lunch', 'x', 'X', 150, 100, 1, 1, 1, '', 'v', 'CC0-1.0', 'alimentos-0.3') $$,
   '23514', null, 'Sin procedencia no se registra (BR-07)'
 );
+
+-- Unidad de la cantidad: g por defecto, solo g o ml.
+select has_column('public', 'food_logs', 'unit', 'food_logs tiene unidad');
+select col_default_is('public', 'food_logs', 'unit', 'g', 'la unidad por defecto es g');
+select throws_ok(
+  $$ insert into public.food_logs (entry_id, logged_on, meal, food_id, food_name, grams, kcal, protein_g, carbs_g, fat_g, source, source_version, license, catalog_version, unit)
+     values (gen_random_uuid(), '2026-11-24', 'lunch', 'x', 'X', 100, 1, 1, 1, 1, 'x', '1', 'x', '1', 'oz') $$,
+  '23514', null, 'solo g o ml'
+);
 select is(tests.affected($$ update public.food_logs set grams = 200, kcal = 330 $$), 1, 'A edita su registro');
 select is(tests.affected($$ delete from public.food_logs $$), 1, 'A borra su registro');
 select is((select count(*)::int from public.audit_events where table_name = 'food_logs'), 2, 'Edición y borrado quedan auditados');
