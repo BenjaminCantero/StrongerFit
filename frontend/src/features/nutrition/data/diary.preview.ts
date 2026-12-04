@@ -7,7 +7,7 @@ export function createPreviewDiary(date = todayDateKey()): DiaryState {
   function add(meal: MealId, quantities: [string, number][]) {
     const items = quantities.map(([id, grams]) => {
       const food = foodsPreview.find((item) => item.id === id)!;
-      return { foodId: id, name: food.name, grams, nutrients: nutrientsForGrams(food, grams) };
+      return { foodId: id, name: food.name, grams, unit: 'g' as const, nutrients: nutrientsForGrams(food, grams) };
     });
     const entry: FoodEntry = { id: 0, meal, items, nutrients: sumNutrients(items.map((item) => item.nutrients)) };
     state = diaryReducer(state, { type: 'add', date, entry });

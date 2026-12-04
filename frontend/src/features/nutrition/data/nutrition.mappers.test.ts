@@ -22,12 +22,19 @@ describe('procedencia (BR-07)', () => {
 const entry: FoodEntry = {
   id: 7, meal: 'lunch', nutrients: { kcal: 400, protein: 35, carbs: 40, fat: 10 },
   items: [
-    { foodId: catalogFood.id, name: 'Principal', grams: 150, nutrients: { kcal: 300, protein: 30, carbs: 20, fat: 8 } },
-    { foodId: 'off:7801234', name: 'Acompañamiento', grams: 50.5, nutrients: { kcal: 100, protein: 5, carbs: 20, fat: 2 } },
+    { foodId: catalogFood.id, name: 'Principal', grams: 150, unit: 'g', nutrients: { kcal: 300, protein: 30, carbs: 20, fat: 8 } },
+    { foodId: 'off:7801234', name: 'Acompañamiento', grams: 50.5, unit: 'ml', nutrients: { kcal: 100, protein: 5, carbs: 20, fat: 2 } },
   ],
 };
 
 describe('diario', () => {
+  it('la unidad ml sobrevive al viaje de ida y vuelta', () => {
+    const rows = foodLogRows(entry, '2026-11-26', 'e1');
+    expect(rows.map((row) => row.unit)).toEqual(['g', 'ml']);
+    const back = diaryFromRows(rows.map((row, index): Tables['food_logs']['Row'] => ({ ...row, id: `r${index}`, user_id: 'u', created_at: '2026-11-26T10:00:00Z', updated_at: '' })), () => 1);
+    expect(back[0]?.items.map((item) => item.unit)).toEqual(['g', 'ml']);
+  });
+
   it('un registro se guarda como una fila por alimento, en orden', () => {
     const rows = foodLogRows(entry, '2026-11-26', 'e1');
     expect(rows.map((row) => [row.position, row.food_id, row.grams, row.kcal])).toEqual([[0, catalogFood.id, 150, 300], [1, 'off:7801234', 50.5, 100]]);

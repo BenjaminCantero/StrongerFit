@@ -47,7 +47,7 @@ export function proposeMealPlan(profile: ProfileData, targets: Nutrients, now: D
 export function mealEntry(meal: Pick<PlannedMeal, 'meal' | 'items' | 'nutrients'>): FoodEntry {
   // El diario tiene cuatro comidas: las colaciones se registran en la once/merienda.
   return { id: 0, meal: catalogSlot[meal.meal], nutrients: meal.nutrients,
-    items: meal.items.map(({ foodId, name, grams, nutrients }) => ({ foodId, name, grams, nutrients })) };
+    items: meal.items.map(({ foodId, name, grams, nutrients }) => ({ foodId, name, grams, unit: 'g' as const, nutrients })) };
 }
 
 // Si el perfil declaró riesgo, la meta ya no tiene déficit (BR-19); se informa la derivación.

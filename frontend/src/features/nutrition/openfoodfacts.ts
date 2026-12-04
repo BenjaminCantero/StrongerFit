@@ -3,7 +3,8 @@ import { parseProductResponse, type ProductLookup } from './domain/barcode';
 
 // API pública de lectura de Open Food Facts (datos ODbL; atribución en la pantalla).
 // Límite publicado: 100 consultas de producto por minuto y por IP.
-const FIELDS = ['code', 'product_name', 'product_name_es', 'brands', 'serving_quantity', 'image_front_small_url', 'nutriments'].join(',');
+const FIELDS = ['code', 'product_name', 'product_name_es', 'brands', 'serving_quantity', 'image_front_small_url', 'nutriments',
+  'product_quantity_unit', 'quantity', 'serving_size', 'categories_tags'].join(',');
 const USER_AGENT = 'StrongerFit/0.1.0 (https://github.com/BenjaminCantero/StrongerFit)';
 const TIMEOUT_MS = 10_000;
 

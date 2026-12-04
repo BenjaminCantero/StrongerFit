@@ -29,7 +29,7 @@ const round1 = (value: number) => Math.round(value * 10) / 10;
 export function foodLogRows(entry: FoodEntry, date: string, entryId: string) {
   return entry.items.map((item, position) => ({
     entry_id: entryId, logged_on: date, meal: entry.meal, position, food_id: item.foodId, food_name: item.name.slice(0, 120),
-    grams: round1(item.grams), kcal: round1(item.nutrients.kcal), protein_g: round1(item.nutrients.protein),
+    grams: round1(item.grams), unit: item.unit, kcal: round1(item.nutrients.kcal), protein_g: round1(item.nutrients.protein),
     carbs_g: round1(item.nutrients.carbs), fat_g: round1(item.nutrients.fat), catalog_version: FOOD_CATALOG_VERSION,
     ...foodSource(item.foodId),
   }));
@@ -41,7 +41,7 @@ export function diaryFromRows(rows: FoodLogRow[], idFor: (entryId: string) => nu
   for (const row of sorted) groups.set(row.entry_id, [...(groups.get(row.entry_id) ?? []), row]);
   return [...groups.entries()].map(([entryId, group]) => {
     const items = [...group].sort((a, b) => a.position - b.position).map((row) => ({
-      foodId: row.food_id, name: row.food_name, grams: Number(row.grams),
+      foodId: row.food_id, name: row.food_name, grams: Number(row.grams), unit: row.unit === 'ml' ? ('ml' as const) : ('g' as const),
       nutrients: { kcal: Number(row.kcal), protein: Number(row.protein_g), carbs: Number(row.carbs_g), fat: Number(row.fat_g) },
     }));
     return { id: idFor(entryId), entryId, date: group[0]!.logged_on, meal: group[0]!.meal as MealId, items,

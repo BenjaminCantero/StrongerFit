@@ -47,7 +47,7 @@ const finished = (): SessionState => ({
 const food = foodCatalog[0]!;
 const entry: FoodEntry = {
   id: 0, meal: 'lunch', nutrients: { kcal: 150, protein: 10, carbs: 10, fat: 1 },
-  items: [{ foodId: food.id, name: food.name, grams: 150, nutrients: { kcal: 150, protein: 10, carbs: 10, fat: 1 } }],
+  items: [{ foodId: food.id, name: food.name, grams: 150, unit: 'g', nutrients: { kcal: 150, protein: 10, carbs: 10, fat: 1 } }],
 };
 
 // Los IDs locales del diario los asigna la app; se usa el mismo generador en ambas lecturas

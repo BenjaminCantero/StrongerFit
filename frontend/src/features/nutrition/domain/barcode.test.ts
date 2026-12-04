@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { barcodeReducer, isValidBarcode, parseGrams, parseProductResponse, productEntry, type BarcodeState, type ScannedProduct } from './barcode';
+import { barcodeReducer, detectUnit, isValidBarcode, parseGrams, parseProductResponse, productEntry, type BarcodeState, type ScannedProduct } from './barcode';
 import { createEmptyDiary, diaryReducer } from './diary';
 
 // Respuesta real (recortada) de /api/v2/product/3017620422003, consultada el 2026-11-04.
@@ -80,5 +80,41 @@ describe('código de barras', () => {
     expect(productEntry({ ...product, name: 'Crema de avellanas', brand: 'Ferrero' }, 15, 'breakfast').items[0]!.name).toBe('Crema de avellanas (Ferrero)');
     const diary = diaryReducer(createEmptyDiary('2026-11-04'), { type: 'add', date: '2026-11-04', entry });
     expect(diary.entries).toHaveLength(1);
+  });
+});
+
+describe('detectUnit', () => {
+  it('reads the declared quantity unit', () => {
+    expect(detectUnit({ product_quantity_unit: 'ml' })).toBe('ml');
+    expect(detectUnit({ product_quantity_unit: 'CL' })).toBe('ml');
+    expect(detectUnit({ product_quantity_unit: 'g' })).toBe('g');
+  });
+  it('reads quantity and serving text', () => {
+    expect(detectUnit({ quantity: '1,5 L' })).toBe('ml');
+    expect(detectUnit({ serving_size: '250 ml' })).toBe('ml');
+    expect(detectUnit({ quantity: '500 g' })).toBe('g');
+  });
+  it('treats beverages as liquid', () => {
+    expect(detectUnit({ categories_tags: ['en:beverages', 'en:sodas'] })).toBe('ml');
+  });
+  it('defaults to grams when nothing says otherwise', () => {
+    expect(detectUnit({})).toBe('g');
+    expect(detectUnit({ quantity: 'pack familiar' })).toBe('g');
+  });
+  it('parseProductResponse carries the detected unit', () => {
+    const lookup = parseProductResponse({ ...nutella, product: { ...nutella.product, product_quantity_unit: 'ml' } });
+    expect(lookup.status === 'found' && lookup.product.unit).toBe('ml');
+  });
+});
+
+describe('barcodeReducer unit', () => {
+  it('starts with the detected unit and lets the person change it', () => {
+    // EAN-13 con dígito verificador válido.
+    const code = '7801234567894';
+    const product = { code, name: 'Jugo', brand: null, per100g: { kcal: 40, protein: 0, carbs: 10, fat: 0 }, servingGrams: 200, imageUrl: null, unit: 'ml' as const };
+    let state = barcodeReducer({ phase: 'looking-up', code }, { type: 'resolved', code, lookup: { status: 'found', product } });
+    expect(state).toMatchObject({ phase: 'found', unit: 'ml', grams: '200' });
+    state = barcodeReducer(state, { type: 'set-unit', unit: 'g' });
+    expect(state).toMatchObject({ phase: 'found', unit: 'g', grams: '200' });
   });
 });

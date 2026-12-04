@@ -44,7 +44,7 @@ export function DiaryMealCard({ meal, entries, onAdd, onEdit, onDelete }: {
               <View style={styles.dot} />
               <View style={styles.itemName}>
                 <AppText>{item.name}</AppText>
-                <AppText variant="caption" tone="muted">{formatGrams(item.grams)} g</AppText>
+                <AppText variant="caption" tone="muted">{formatGrams(item.grams)} {item.unit}</AppText>
               </View>
               <AppText variant="label">{formatKcal(item.nutrients.kcal)} kcal</AppText>
             </View>

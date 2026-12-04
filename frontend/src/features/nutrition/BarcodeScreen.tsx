@@ -5,6 +5,7 @@ import { useEffect, useReducer, useRef, useState } from 'react';
 import { ActivityIndicator, Image, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Screen } from '../../components/Screen';
+import { ChoiceChips } from '../../components/ui/ChoiceChips';
 import { AppButton } from '../../components/ui/AppButton';
 import { AppText } from '../../components/ui/AppText';
 import { Card } from '../../components/ui/Card';
@@ -61,7 +62,7 @@ export function BarcodeScreen({ lookup, initialMeal, onSave, onManual, onExit }:
     const grams = parseGrams(state.grams);
     if (grams === null) return;
     saved.current = true;
-    onSave(productEntry(state.product, grams, meal));
+    onSave(productEntry(state.product, grams, meal, state.unit));
   }
 
   const found = state.phase === 'found';
@@ -116,18 +117,20 @@ export function BarcodeScreen({ lookup, initialMeal, onSave, onManual, onExit }:
             </View>
           </View>
           <AppText variant="caption" tone="muted">
-            Por 100 g: {formatKcal(state.product.per100g.kcal)} kcal · P {formatMacro(state.product.per100g.protein)} g · C {formatMacro(state.product.per100g.carbs)} g · G {formatMacro(state.product.per100g.fat)} g
+            Por 100 {state.unit}: {formatKcal(state.product.per100g.kcal)} kcal · P {formatMacro(state.product.per100g.protein)} g · C {formatMacro(state.product.per100g.carbs)} g · G {formatMacro(state.product.per100g.fat)} g
           </AppText>
         </Card>
 
         <Card tone="low">
-          <FormField label="Cantidad" unit="g" value={state.grams} onChange={(value) => send({ type: 'set-grams', value })}
-            keyboardType="decimal-pad" inputMode="decimal" error={grams === null ? 'Usa una cantidad entre 1 y 2000 g.' : undefined} />
+          <ChoiceChips label="Unidad" options={{ g: 'Gramos (g)', ml: 'Mililitros (ml)' }} value={state.unit}
+            onChange={(unit) => send({ type: 'set-unit', unit })} />
+          <FormField label="Cantidad" unit={state.unit} value={state.grams} onChange={(value) => send({ type: 'set-grams', value })}
+            keyboardType="decimal-pad" inputMode="decimal" error={grams === null ? `Usa una cantidad entre 1 y 2000 ${state.unit}.` : undefined} />
           <View style={styles.chips}>
-            <AppButton label="−10 g" variant="secondary" onPress={() => send({ type: 'adjust-grams', delta: -10 })} style={styles.flex} />
-            <AppButton label="+10 g" variant="secondary" onPress={() => send({ type: 'adjust-grams', delta: 10 })} style={styles.flex} />
+            <AppButton label={`−10 ${state.unit}`} variant="secondary" onPress={() => send({ type: 'adjust-grams', delta: -10 })} style={styles.flex} />
+            <AppButton label={`+10 ${state.unit}`} variant="secondary" onPress={() => send({ type: 'adjust-grams', delta: 10 })} style={styles.flex} />
           </View>
-          {state.product.servingGrams && <AppButton label={`1 porción (${formatMacro(state.product.servingGrams).replace(/,0$/, '')} g)`} variant="ghost"
+          {state.product.servingGrams && <AppButton label={`1 porción (${formatMacro(state.product.servingGrams).replace(/,0$/, '')} ${state.unit})`} variant="ghost"
             onPress={() => send({ type: 'set-grams', value: String(state.product.servingGrams) })} />}
         </Card>
 

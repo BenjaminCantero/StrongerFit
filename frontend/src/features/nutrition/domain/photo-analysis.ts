@@ -95,6 +95,6 @@ export function canRegisterPhotoMeal(state: PhotoMealState): boolean {
 // El diario asigna id y fecha; aquí solo se arma el registro con los gramos revisados.
 export function photoMealToEntry(state: PhotoMealState): FoodEntry | null {
   if (!canRegisterPhotoMeal(state)) return null;
-  const items = state.items.map((item) => ({ foodId: `photo:${item.id}`, name: item.name, grams: item.grams, nutrients: detectedNutrients(item) }));
+  const items = state.items.map((item) => ({ foodId: `photo:${item.id}`, name: item.name, grams: item.grams, unit: 'g' as const, nutrients: detectedNutrients(item) }));
   return { id: 0, meal: state.meal, items, nutrients: sumNutrients(items.map((item) => item.nutrients)) };
 }

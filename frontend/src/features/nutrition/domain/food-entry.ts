@@ -2,6 +2,8 @@ import type { FoodProvenance } from '@strongerfit/nutrition-engine';
 
 export type Nutrients = { kcal: number; protein: number; carbs: number; fat: number };
 export type MealId = 'breakfast' | 'lunch' | 'snack' | 'dinner';
+// Unidad de la cantidad registrada: gramos para sólidos, mililitros para líquidos.
+export type QuantityUnit = 'g' | 'ml';
 export type QuantityMode = 'grams' | 'portions';
 export type Food = {
   id: string;
@@ -24,7 +26,7 @@ export type FoodDraft = {
 export type FoodEntry = {
   id: number;
   meal: MealId;
-  items: { foodId: string; name: string; grams: number; nutrients: Nutrients }[];
+  items: { foodId: string; name: string; grams: number; unit: QuantityUnit; nutrients: Nutrients }[];
   nutrients: Nutrients;
 };
 export type FoodEntryState = {
@@ -158,7 +160,7 @@ export function foodEntryReducer(state: FoodEntryState, action: FoodEntryAction)
     case 'confirm': {
       if (!canConfirm(state)) return state;
       const items = [{ food, grams: draft.grams! }, ...selectedSides(state).map((side) => ({ food: side, grams: side.servingGrams }))]
-        .map(({ food: item, grams }) => ({ foodId: item.id, name: item.name, grams, nutrients: nutrientsForGrams(item, grams) }));
+        .map(({ food: item, grams }) => ({ foodId: item.id, name: item.name, grams, unit: 'g' as const, nutrients: nutrientsForGrams(item, grams) }));
       const entry: FoodEntry = { id: state.entries.length + 1, meal: draft.meal, items, nutrients: draftTotals(state) };
       return { ...state, entries: [...state.entries, entry], lastEntry: entry };
     }

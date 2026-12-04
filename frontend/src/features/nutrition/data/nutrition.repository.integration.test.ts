@@ -28,8 +28,8 @@ async function onboard(client: SupabaseClient<Database>) {
 const food = foodCatalog[0]!;
 const entry = (grams: number): FoodEntry => ({
   id: 0, meal: 'lunch', nutrients: { kcal: grams, protein: 10, carbs: 10, fat: 1 },
-  items: [{ foodId: food.id, name: food.name, grams, nutrients: { kcal: grams, protein: 10, carbs: 10, fat: 1 } },
-    { foodId: 'off:7801234', name: 'Pan', grams: 30, nutrients: { kcal: 80, protein: 3, carbs: 15, fat: 1 } }],
+  items: [{ foodId: food.id, name: food.name, grams, unit: 'g', nutrients: { kcal: grams, protein: 10, carbs: 10, fat: 1 } },
+    { foodId: 'off:7801234', name: 'Pan', grams: 30, unit: 'g', nutrients: { kcal: 80, protein: 3, carbs: 15, fat: 1 } }],
 });
 let next = 1;
 const ids = new Map<string, number>();
