@@ -203,7 +203,7 @@ export function HealthStep({ draft, errors, set, summary }: StepProps & { summar
       <CheckRow title="Ninguna aplica" checked={draft.noHealthFlags}
         onToggle={() => { set('noHealthFlags', !draft.noHealthFlags); set('healthFlags', []); }} />
       {!!errors.healthFlags && <AppText accessibilityRole="alert" variant="caption" style={styles.error}>{errors.healthFlags}</AppText>}
-      {risk && <Note icon="medkit-outline" tone="warning">Te recomendamos consultar con un profesional de la salud antes de comenzar. Mientras tanto, la app no te propondrá déficit calórico ni minutas restrictivas.</Note>}
+      {risk && <Note icon="medkit-outline" tone="warning">Te recomendamos consultar con un profesional de la salud antes de comenzar. Mientras tanto, la app no te propondrá déficit calórico ni planes de comida restrictivos.</Note>}
     </SectionCard>
 
     <SectionCard title="Tus elecciones">

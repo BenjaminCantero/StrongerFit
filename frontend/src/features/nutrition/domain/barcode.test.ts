@@ -94,6 +94,11 @@ describe('detectUnit', () => {
     expect(detectUnit({ serving_size: '250 ml' })).toBe('ml');
     expect(detectUnit({ quantity: '500 g' })).toBe('g');
   });
+  it('prefers a declared weight over the beverage category', () => {
+    expect(detectUnit({ product_quantity_unit: 'g', categories_tags: ['en:beverages'] })).toBe('g');
+    expect(detectUnit({ quantity: '200 g', categories_tags: ['en:beverages'] })).toBe('g');
+  });
+
   it('treats beverages as liquid', () => {
     expect(detectUnit({ categories_tags: ['en:beverages', 'en:sodas'] })).toBe('ml');
   });

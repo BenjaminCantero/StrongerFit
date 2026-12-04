@@ -29,7 +29,7 @@ const round1 = (value: number) => Math.round(value * 10) / 10;
 export function foodLogRows(entry: FoodEntry, date: string, entryId: string) {
   return entry.items.map((item, position) => ({
     entry_id: entryId, logged_on: date, meal: entry.meal, position, food_id: item.foodId, food_name: item.name.slice(0, 120),
-    grams: round1(item.grams), unit: item.unit, kcal: round1(item.nutrients.kcal), protein_g: round1(item.nutrients.protein),
+    grams: round1(item.grams), unit: item.unit ?? 'g', kcal: round1(item.nutrients.kcal), protein_g: round1(item.nutrients.protein),
     carbs_g: round1(item.nutrients.carbs), fat_g: round1(item.nutrients.fat), catalog_version: FOOD_CATALOG_VERSION,
     ...foodSource(item.foodId),
   }));

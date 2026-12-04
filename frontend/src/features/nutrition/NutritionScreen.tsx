@@ -13,7 +13,7 @@ import { AddFoodSheet } from './components/AddFoodSheet';
 import { DiaryBalance } from './components/DiaryBalance';
 import { DiaryDateSelector } from './components/DiaryDateSelector';
 import { DiaryMealCard } from './components/DiaryMealCard';
-import { diaryTotals, type DiaryEntry } from './domain/diary';
+import { diaryTotals, todayDateKey, type DiaryEntry } from './domain/diary';
 import type { MealId, Nutrients } from './domain/food-entry';
 import { mealForHour } from './domain/meal-time';
 import { formatDiaryDate, formatKcal, mealLabels } from './presentation';
@@ -82,7 +82,7 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
       </AppPressable>
       <DiaryBalance consumed={consumed} targets={targets} onAdjust={onAdjustGoals} />
       {!!notice && <AppText accessibilityLiveRegion="polite" variant="label" tone="brand">{notice}</AppText>}
-      {entries.length === 0 && <AppText tone="muted">Aún no registras nada hoy. Empieza por tu desayuno.</AppText>}
+      {entries.length === 0 && <AppText tone="muted">{date === todayDateKey() ? 'Aún no registras nada hoy. Toca «Agregar comida» para empezar.' : 'No hay registros este día.'}</AppText>}
       {meals.map((meal) => <DiaryMealCard key={`${date}-${meal}`} meal={meal} entries={entries.filter((entry) => entry.meal === meal)}
         onAdd={() => onAdd(meal)} onEdit={onEdit} onDelete={() => setDeleting(meal)} />)}
 

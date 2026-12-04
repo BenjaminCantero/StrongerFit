@@ -86,7 +86,7 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
         {restrictions.names.map((name) => <View key={name} style={styles.tag}><AppText variant="caption">Sin {name}</AppText></View>)}
       </View>}
       {!!restrictions?.unmatched.length && <AppText variant="caption" style={styles.warning}>
-        No reconocimos «{restrictions.unmatched.join('», «')}» en el catálogo. Revisa el plan antes de seguirla.
+        No reconocimos «{restrictions.unmatched.join('», «')}» en el catálogo. Revisa el plan antes de seguirlo.
       </AppText>}
       {hasHealthRisk(profile) && <AppText variant="caption" tone="muted">Según tu cuestionario, la meta no aplica déficit. Para un plan alimentario, consulta a un profesional de nutrición.</AppText>}
       {!plan && !blocked && <AppText tone="muted">Combinamos alimentos y porciones del catálogo según tu meta de energía y proteína, tus exclusiones, tu enfoque alimentario y tus preferencias. Podrás cambiar cada alimento.</AppText>}

@@ -43,11 +43,11 @@ export function NutritionCard({ exclusions, dietFocus, preferences, trainingDayT
               <AppText variant="label" style={styles.chipText}>Sin {item}</AppText>
             </View>)}
           </View> : <AppText tone="muted">Sin exclusiones declaradas.</AppText>}
-          <AppText variant="caption" tone="muted">Se aplican como restricción obligatoria a la minuta semanal.</AppText>
+          <AppText variant="caption" tone="muted">Se aplican como restricción obligatoria al plan de comidas de la semana.</AppText>
         </View>
 
         <View style={styles.group}>
-          <AppText variant="label" tone="muted">Minuta</AppText>
+          <AppText variant="label" tone="muted">Plan de comidas</AppText>
           <AppText>{preferences.mealsPerDay} comidas al día{trainingDayTargets ? ' · más energía los días que entrenas' : ''}</AppText>
           <AppText variant="caption" tone="muted">Preferidos: {preferences.preferred.length ? names(preferences.preferred) : 'ninguno'}</AppText>
           <AppText variant="caption" tone="muted">No te gustan: {preferences.disliked.length ? names(preferences.disliked) : 'ninguno'}</AppText>

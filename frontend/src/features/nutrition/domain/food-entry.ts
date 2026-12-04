@@ -26,7 +26,7 @@ export type FoodDraft = {
 export type FoodEntry = {
   id: number;
   meal: MealId;
-  items: { foodId: string; name: string; grams: number; unit: QuantityUnit; nutrients: Nutrients }[];
+  items: { foodId: string; name: string; grams: number; unit?: QuantityUnit; nutrients: Nutrients }[]; // `unit` ausente = entrada guardada antes de existir la unidad: se trata como 'g'.
   nutrients: Nutrients;
 };
 export type FoodEntryState = {

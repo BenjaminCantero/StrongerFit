@@ -38,10 +38,14 @@ const number = (value: unknown): number | null => {
 const text = (value: unknown): string | null => typeof value === 'string' && value.trim() ? value.trim() : null;
 
 // Líquido si el envase, la porción o la categoría lo indican; si no, gramos.
+const SOLID = /\d\s*(g|kg|mg)\b/i;
 const LIQUID = /\d\s*(ml|cl|l)\b/i;
 export function detectUnit(product: Record<string, unknown>): QuantityUnit {
   const declared = typeof product.product_quantity_unit === 'string' ? product.product_quantity_unit.trim().toLowerCase() : '';
   if (['ml', 'cl', 'l'].includes(declared)) return 'ml';
+  // Un peso declarado manda sobre la categoría (p. ej. bebida en polvo vendida en gramos).
+  if (['g', 'kg', 'mg'].includes(declared)) return 'g';
+  if ([product.quantity, product.serving_size].some((value) => typeof value === 'string' && SOLID.test(value) && !LIQUID.test(value))) return 'g';
   if ([product.quantity, product.serving_size].some((value) => typeof value === 'string' && LIQUID.test(value))) return 'ml';
   const categories = Array.isArray(product.categories_tags) ? product.categories_tags : [];
   return categories.includes('en:beverages') ? 'ml' : 'g';

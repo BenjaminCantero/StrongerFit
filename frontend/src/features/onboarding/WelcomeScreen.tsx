@@ -15,7 +15,7 @@ const values = [
   {
     icon: 'restaurant-outline' as const,
     title: 'Nutrición clara',
-    text: 'Registro diario, metas de macros y minuta semanal adaptable.',
+    text: 'Registro diario, metas de nutrientes y plan de comidas de la semana adaptable.',
   },
   {
     icon: 'trending-up-outline' as const,
