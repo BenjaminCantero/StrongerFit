@@ -53,7 +53,7 @@ export function FeatureWelcome({ steps, ctaLabel, ctaIcon, showLogo, onClose, on
         </View>
         <ScrollView ref={scroller} horizontal pagingEnabled showsHorizontalScrollIndicator={false} onMomentumScrollEnd={onScrollEnd} onScroll={onScrollEnd} scrollEventThrottle={16} style={styles.pager}>
           {steps.map((item, index) => (
-            <View key={item.title} style={[styles.page, { width }]} {...hiddenUnless(index)}>
+            <View key={index} style={[styles.page, { width }]} {...hiddenUnless(index)}>
               {index === 0 && showLogo ? <Logo size={72} /> : item.icon && <Ionicons name={item.icon} size={56} color={colors.accent} />}
               <AppText variant="title" tone="hero" accessibilityRole="header">{item.title}</AppText>
               <AppText tone="hero">{item.body}</AppText>
@@ -74,7 +74,7 @@ export function FeatureWelcome({ steps, ctaLabel, ctaIcon, showLogo, onClose, on
         </ScrollView>
         <View style={styles.footer}>
           <View style={styles.dots} accessible accessibilityLiveRegion="polite" accessibilityLabel={`Paso ${step + 1} de ${steps.length}`}>
-            {steps.map((item, index) => <View key={item.title} style={[styles.dot, index === step && styles.dotActive]} />)}
+            {steps.map((_, index) => <View key={index} style={[styles.dot, index === step && styles.dotActive]} />)}
           </View>
           {step < last && <AppButton variant="accent" label="Siguiente" onPress={() => goTo(step + 1)} />}
         </View>

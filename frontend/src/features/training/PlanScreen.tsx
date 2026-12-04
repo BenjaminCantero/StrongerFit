@@ -43,7 +43,7 @@ type Props = {
   profile: ProfileData; onStart: (day: number) => void;
   draft: SessionDraft | null; onResume: () => void; onDiscard: () => void; onCatalog: () => void; onPrograms: () => void; onSuggestions: () => void;
   // Reabre la bienvenida guiada desde el enlace "¿Cómo funciona?" del encabezado.
-  onShowWelcome?: () => void;
+  onShowWelcome: () => void;
 };
 
 export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCatalog, onPrograms, onSuggestions, onShowWelcome }: Props) {
@@ -65,7 +65,7 @@ export function PlanScreen({ profile, onStart, draft, onResume, onDiscard, onCat
     });
   };
 
-  const how = onShowWelcome && <AppButton variant="ghost" label="¿Cómo funciona?" icon="help-circle-outline" onPress={onShowWelcome} style={styles.how} />;
+  const how = <AppButton variant="ghost" label="¿Cómo funciona?" icon="help-circle-outline" onPress={onShowWelcome} style={styles.how} />;
 
   if (!plan) return <Screen>
     <View style={styles.header}>
@@ -232,7 +232,7 @@ const styles = StyleSheet.create({
     marginBottom: 2,
   },
   header: { gap: spacing.xs },
-  how: { alignSelf: 'flex-start', paddingHorizontal: 0 },
+  how: { alignSelf: 'flex-start', paddingHorizontal: 0, minHeight: layout.touchTarget },
   resume: { gap: spacing.md, borderWidth: 1, borderColor: colors.brandMedium },
   resumeTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   days: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },

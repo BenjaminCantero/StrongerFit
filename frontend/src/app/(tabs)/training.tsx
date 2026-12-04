@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'expo-router';
 import { PlanScreen } from '../../features/training/PlanScreen';
 import { useSessionDraft } from '../../features/training/useSessionDraft';
@@ -13,21 +13,24 @@ export default function TrainingRoute() {
   const { draft, discard } = useSessionDraft();
   const previewMode = usePreviewMode();
   const [welcomeOpen, setWelcomeOpen] = useState(false);
+  // Se activa si el usuario abre la bienvenida a mano: la lectura pendiente ya no debe abrirla.
+  const manual = useRef(false);
   // Se lee la marca guardada antes de abrir la bienvenida, para no mostrarla un instante a quien ya la vio.
   // Con datos de ejemplo (vista previa de desarrollo) no se abre sola.
   useEffect(() => {
     if (previewMode) return;
     let active = true;
-    void hasSeenWelcome().then((seen) => { if (active && !seen) setWelcomeOpen(true); });
+    // Si la lectura falla no se abre sola.
+    hasSeenWelcome().then((seen) => { if (active && !manual.current && !seen) setWelcomeOpen(true); }).catch(() => {});
     return () => { active = false; };
   }, [previewMode]);
   function closeWelcome() {
     setWelcomeOpen(false);
-    void markWelcomeSeen();
+    markWelcomeSeen().catch(() => {});
   }
   return <>
   <PlanScreen profile={profile} draft={draft} onDiscard={discard} onCatalog={() => router.push('/exercises')} onPrograms={() => router.push('/programs')}
-    onSuggestions={() => router.push('/routine-suggestions')} onShowWelcome={() => setWelcomeOpen(true)}
+    onSuggestions={() => router.push('/routine-suggestions')} onShowWelcome={() => { manual.current = true; setWelcomeOpen(true); }}
     onResume={() => router.push({ pathname: '/session', params: { resume: '1' } })}
     onStart={(day) => router.push({ pathname: '/session', params: { day: String(day) } })} />
   {/* Solo se monta abierta: cada apertura empieza en el paso 1 con estado nuevo. */}

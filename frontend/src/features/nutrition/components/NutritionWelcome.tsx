@@ -15,6 +15,6 @@ const steps: WelcomeStep[] = [
 
 // Bienvenida de Alimentación: solo configura la bienvenida genérica.
 // `onClose` corre al saltar o cerrar; `onStart` desde el botón final. El padre marca la bienvenida como vista.
-export function NutritionWelcome({ onClose, onStart }: { visible?: boolean; onClose: () => void; onStart: () => void }) {
+export function NutritionWelcome({ onClose, onStart }: { onClose: () => void; onStart: () => void }) {
   return <FeatureWelcome steps={steps} ctaLabel="Registrar mi primera comida" ctaIcon="add-outline" showLogo onClose={onClose} onStart={onStart} />;
 }

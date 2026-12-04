@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { NutritionScreen } from '../../features/nutrition/NutritionScreen';
 import { entriesForDate, shiftDate, todayDateKey, type DiaryEntry } from '../../features/nutrition/domain/diary';
@@ -24,18 +24,21 @@ export default function NutritionRoute() {
   const todayPlan = profile.mealPlan?.days[weekdayIndex(todayDateKey())];
   const showSamples = previewMode && !empty;
   const [welcomeOpen, setWelcomeOpen] = useState(false);
+  // Se activa si el usuario abre la bienvenida a mano: la lectura pendiente ya no debe abrirla.
+  const manual = useRef(false);
   const [addSheetOpen, setAddSheetOpen] = useState(false);
   // Se lee la marca guardada antes de abrir la bienvenida, para no mostrarla un instante a quien ya la vio.
   // Con datos de ejemplo (vista previa de desarrollo) no se abre sola.
   useEffect(() => {
     if (showSamples) return;
     let active = true;
-    void hasSeenWelcome().then((seen) => { if (active && !seen) setWelcomeOpen(true); });
+    // Si la lectura falla no se abre sola.
+    hasSeenWelcome().then((seen) => { if (active && !manual.current && !seen) setWelcomeOpen(true); }).catch(() => {});
     return () => { active = false; };
   }, [showSamples]);
   function closeWelcome() {
     setWelcomeOpen(false);
-    void markWelcomeSeen();
+    markWelcomeSeen().catch(() => {});
   }
   function startFromWelcome() {
     closeWelcome();
@@ -50,7 +53,7 @@ export default function NutritionRoute() {
   return <>
   <NutritionScreen date={diary.selectedDate} entries={empty ? [] : entriesForDate(diary)} targets={empty ? null : diary.targets}
     isPreview={showSamples} addSheetOpen={addSheetOpen} onAddSheetChange={setAddSheetOpen}
-    onShowWelcome={() => setWelcomeOpen(true)} onAdd={add} onEdit={edit}
+    onShowWelcome={() => { manual.current = true; setWelcomeOpen(true); }} onAdd={add} onEdit={edit}
     writeNotice={<DiaryWriteError />}
     onDelete={(meal) => write.mutate({ kind: 'delete-meal', date: diary.selectedDate, meal })}
     onMoveDate={(direction) => diary.dispatch({ type: 'select-date', date: shiftDate(diary.selectedDate, direction) })}
@@ -60,6 +63,6 @@ export default function NutritionRoute() {
     onBarcode={() => router.push({ pathname: '/barcode', params: { date: diary.selectedDate } })}
     mealPlanSummary={todayPlan ? `Guardada · Hoy ${formatKcal(todayPlan.totals.kcal)} kcal en 4 comidas` : null} />
   {/* Solo se monta abierta: cada apertura empieza en el paso 1 con estado nuevo. */}
-  {welcomeOpen && <NutritionWelcome visible onClose={closeWelcome} onStart={startFromWelcome} />}
+  {welcomeOpen && <NutritionWelcome onClose={closeWelcome} onStart={startFromWelcome} />}
   </>;
 }
