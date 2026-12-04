@@ -67,7 +67,7 @@ describe('minuta en la app', () => {
     expect(options.length).toBeGreaterThan(0);
     expect(options.every((option) => option.food.verified && !option.excluded)).toBe(true);
     expect(preferenceOptions('pechuga de pollo', [], 'vegetariana').every((option) => option.excluded)).toBe(true);
-    expect(preferenceOptions('marraqueta', [], '')).toEqual([]);
+    expect(preferenceOptions('zzzxq', [], '')).toEqual([]);
     expect(preferenceOptions('  ', [], '')).toEqual([]);
   });
 

@@ -1,6 +1,6 @@
 import { AppPressable } from '../../../components/ui/AppPressable';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { useState } from 'react';
+import { useDeferredValue, useState } from 'react';
 import { Keyboard, StyleSheet, TextInput, View } from 'react-native';
 import { AppText } from '../../../components/ui/AppText';
 import { colors, fontFamily, layout, radius, spacing } from '../../../theme';
@@ -9,7 +9,9 @@ import { searchFoods, type Food } from '../domain/food-entry';
 export function FoodSearch({ foods, selected, onSelect }: { foods: readonly Food[]; selected: Food; onSelect: (id: string) => void }) {
   const [query, setQuery] = useState(selected.name);
   const [expanded, setExpanded] = useState(false);
-  const results = searchFoods(foods, query);
+  // Resultados con valor diferido: teclear no espera al ranking. Tope de 30 (la pantalla ya es un ScrollView).
+  const deferredQuery = useDeferredValue(query);
+  const results = searchFoods(foods, deferredQuery, 30);
   return (
     <View style={styles.container}>
       <View style={styles.search}>
@@ -22,7 +24,7 @@ export function FoodSearch({ foods, selected, onSelect }: { foods: readonly Food
         </AppPressable>
       </View>
       {expanded && <View style={styles.results}>
-        <AppText variant="caption" tone="muted">Catálogo de ejemplo · {results.length} resultados</AppText>
+        <AppText variant="caption" tone="muted">{results.length} resultados</AppText>
         {results.length ? results.map((food) => (
           <AppPressable key={food.id} accessibilityRole="button" accessibilityLabel={`Seleccionar ${food.name}`}
             onPress={() => { onSelect(food.id); setQuery(food.name); setExpanded(false); Keyboard.dismiss(); }} style={styles.result}>

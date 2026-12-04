@@ -1,0 +1,133 @@
+// Búsqueda de alimentos: pura, con ranking, sinónimos chilenos/latinoamericanos y tolerancia a typos.
+
+export const DEFAULT_SEARCH_LIMIT = 30;
+
+// Grupos de sinónimos (ya normalizados y en singular). Cada miembro equivale a los demás.
+const SYNONYM_GROUPS: readonly (readonly string[])[] = [
+  ['palta', 'aguacate'],
+  ['poroto', 'frijol', 'judia'],
+  ['poroto verde', 'judia verde', 'ejote'],
+  ['choclo', 'maiz', 'elote'],
+  ['zapallo', 'calabaza'],
+  ['frutilla', 'fresa'],
+  ['durazno', 'melocoton'],
+  ['platano', 'banana', 'banano'],
+  ['papa', 'patata'],
+  ['arveja', 'guisante'],
+  ['betarraga', 'remolacha'],
+  ['mani', 'cacahuete', 'cacahuate'],
+  ['jugo', 'zumo'],
+  ['queque', 'bizcocho'],
+  ['marraqueta', 'hallulla', 'pan'],
+  ['cecina', 'fiambre'],
+  ['longaniza', 'salchicha'],
+  ['pimenton', 'pimiento'],
+  ['aji', 'chile'],
+  ['crema', 'nata'],
+  ['manjar', 'dulce de leche'],
+  ['pollo', 'ave'],
+  ['vacuno', 're', 'carne'],
+  ['cerdo', 'chancho'],
+  ['damasco', 'albaricoque'],
+  ['camote', 'batata'],
+  ['champinon', 'hongo'],
+  ['camaron', 'gamba'],
+  ['tocino', 'bacon'],
+  ['yogur', 'yogurt'],
+  ['cilantro', 'culantro'],
+  ['ciruela', 'pasa'],
+  ['frambuesa', 'mora'],
+];
+
+const vowels = 'aeiou';
+
+// Singular simple: quita "es" tras consonante ("limones") o "s" ("papas") si la palabra tiene más de 3 letras.
+function singular(word: string): string {
+  if (word.length <= 3 || !word.endsWith('s')) return word;
+  if (word.endsWith('es') && !vowels.includes(word[word.length - 3]!)) return word.slice(0, -2);
+  return word.slice(0, -1);
+}
+
+export function normalizeWords(value: string): string[] {
+  const plain = value.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ\s]/g, ' ');
+  return plain.split(/\s+/).filter(Boolean).map(singular);
+}
+
+// "re" (res) se normaliza como "re" tras el singular; se normalizan los grupos con la misma función.
+const GROUPS = SYNONYM_GROUPS.map((group) => group.map((phrase) => phrase.split(' ').map(singular)));
+
+// Distancia de Damerau (transposición adyacente incluida) acotada a 1.
+function withinOneEdit(a: string, b: string): boolean {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  const restA = a.slice(i);
+  const restB = b.slice(i);
+  if (restA.length === restB.length) {
+    if (restA.slice(1) === restB.slice(1)) return true; // sustitución
+    return restA[0] === restB[1] && restA[1] === restB[0] && restA.slice(2) === restB.slice(2); // transposición
+  }
+  return restA.length > restB.length ? restA.slice(1) === restB : restB.slice(1) === restA; // inserción/borrado
+}
+
+function containsSequence(words: string[], phrase: string[], at: number): boolean {
+  return phrase.every((word, i) => words[at + i] === word);
+}
+
+// Variantes de la consulta sustituyendo una frase por cada sinónimo de su grupo.
+function synonymVariants(query: string[]): string[][] {
+  const variants: string[][] = [];
+  for (const group of GROUPS) {
+    for (const phrase of group) {
+      for (let at = 0; at + phrase.length <= query.length; at++) {
+        if (!containsSequence(query, phrase, at)) continue;
+        for (const other of group) {
+          if (other === phrase) continue;
+          variants.push([...query.slice(0, at), ...other, ...query.slice(at + phrase.length)]);
+        }
+      }
+    }
+  }
+  return variants;
+}
+
+function directScore(name: string[], query: string[]): number {
+  const nameText = name.join(' ');
+  const queryText = query.join(' ');
+  if (nameText === queryText) return 100;
+  if (nameText.startsWith(queryText)) return 80;
+  if (query.every((q) => name.some((w) => w.startsWith(q)))) return 60;
+  if (query.every((q) => nameText.includes(q))) return 40;
+  // Tolerancia a typos: palabras de 4+ letras a distancia 1; las cortas deben ser prefijo.
+  if (query.every((q) => (q.length >= 4 ? name.some((w) => withinOneEdit(q, w)) : name.some((w) => w.startsWith(q))))) return 20;
+  return 0;
+}
+
+// Los sinónimos exigen palabra completa para no mezclar "ave" con "avena".
+function synonymScore(name: string[], variant: string[]): number {
+  const nameText = name.join(' ');
+  const variantText = variant.join(' ');
+  if (nameText === variantText) return 95;
+  if (nameText.startsWith(`${variantText} `)) return 75;
+  if (variant.every((q) => name.includes(q))) return 55;
+  return 0;
+}
+
+export function scoreFood(name: string, query: string[], variants: string[][] = synonymVariants(query)): number {
+  if (!query.length) return 0;
+  const words = normalizeWords(name);
+  return Math.max(directScore(words, query), ...variants.map((variant) => synonymScore(words, variant)));
+}
+
+export function searchFoods<T extends { name: string }>(foods: readonly T[], query: string, limit = DEFAULT_SEARCH_LIMIT): T[] {
+  const words = normalizeWords(query);
+  if (!words.length || limit <= 0) return [];
+  const variants = synonymVariants(words);
+  return foods
+    .map((food) => ({ food, score: scoreFood(food.name, words, variants) }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || a.food.name.length - b.food.name.length || a.food.name.localeCompare(b.food.name, 'es'))
+    .slice(0, limit)
+    .map((item) => item.food);
+}
