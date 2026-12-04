@@ -12,6 +12,9 @@ import { SetEditor } from './SetEditor';
 import { exerciseById } from '@strongerfit/training-engine';
 import { MovementPictogram } from './MovementPictogram';
 import { MuscleMap } from './MuscleMap';
+import { ExercisePhoto } from './ExercisePhoto';
+import { framesFor } from '../domain/exercise-photos';
+import { exerciseImages } from '../exerciseImages';
 
 export function ExerciseCard({ exercise, paused, rest, onDetails, onComplete, onAddSet }: {
   exercise: SessionExercise; paused: boolean; rest?: ReactNode; onDetails: () => void;
@@ -26,7 +29,8 @@ export function ExerciseCard({ exercise, paused, rest, onDetails, onComplete, on
   return (
     <Card tone="low" style={styles.card}>
       <View style={styles.top}>
-        {pattern && <MovementPictogram pattern={pattern} size={56} />}
+        {exercise.exerciseId && framesFor(exerciseImages, exercise.exerciseId) ? <ExercisePhoto exerciseId={exercise.exerciseId} size="sm" />
+          : pattern && <MovementPictogram pattern={pattern} size={56} />}
         {exercise.exerciseId && <MuscleMap exerciseId={exercise.exerciseId} size="sm" />}
         <View style={styles.heading}>
           <View style={styles.muscle}>
