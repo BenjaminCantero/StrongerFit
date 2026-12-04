@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { NutritionScreen } from '../../features/nutrition/NutritionScreen';
 import { entriesForDate, shiftDate, todayDateKey, type DiaryEntry } from '../../features/nutrition/domain/diary';
@@ -6,6 +7,8 @@ import { weekdayIndex } from '../../features/nutrition/domain/meal-plan';
 import { formatKcal } from '../../features/nutrition/presentation';
 import { useNutritionDiary } from '../../features/nutrition/useNutritionDiary';
 import { useDiaryWrite } from '../../features/nutrition/useNutrition';
+import { NutritionWelcome } from '../../features/nutrition/components/NutritionWelcome';
+import { hasSeenWelcome, markWelcomeSeen } from '../../features/nutrition/welcome';
 import { DiaryWriteError } from '../../features/nutrition/components/DiaryWriteError';
 import { usePreviewMode } from '../../features/dev/previewMode';
 import { useProfile } from '../../features/profile/useProfile';
@@ -19,14 +22,35 @@ export default function NutritionRoute() {
   const empty = preview === 'empty';
   const { profile } = useProfile(empty);
   const todayPlan = profile.mealPlan?.days[weekdayIndex(todayDateKey())];
+  const showSamples = previewMode && !empty;
+  const [welcomeOpen, setWelcomeOpen] = useState(false);
+  const [addSheetOpen, setAddSheetOpen] = useState(false);
+  // Se lee la marca guardada antes de abrir la bienvenida, para no mostrarla un instante a quien ya la vio.
+  // Con datos de ejemplo (vista previa de desarrollo) no se abre sola.
+  useEffect(() => {
+    if (showSamples) return;
+    let active = true;
+    void hasSeenWelcome().then((seen) => { if (active && !seen) setWelcomeOpen(true); });
+    return () => { active = false; };
+  }, [showSamples]);
+  function closeWelcome() {
+    setWelcomeOpen(false);
+    void markWelcomeSeen();
+  }
+  function startFromWelcome() {
+    closeWelcome();
+    setAddSheetOpen(true);
+  }
   function add(meal: MealId) {
     router.push({ pathname: '/food-entry', params: { meal, date: diary.selectedDate, ...(empty ? { preview: 'empty' } : {}) } });
   }
   function edit(entry: DiaryEntry) {
     router.push({ pathname: '/food-entry', params: { entryId: String(entry.id), date: entry.date } });
   }
-  return <NutritionScreen date={diary.selectedDate} entries={empty ? [] : entriesForDate(diary)} targets={empty ? null : diary.targets}
-    isPreview={previewMode && !empty} onAdd={add} onEdit={edit}
+  return <>
+  <NutritionScreen date={diary.selectedDate} entries={empty ? [] : entriesForDate(diary)} targets={empty ? null : diary.targets}
+    isPreview={showSamples} addSheetOpen={addSheetOpen} onAddSheetChange={setAddSheetOpen}
+    onShowWelcome={() => setWelcomeOpen(true)} onAdd={add} onEdit={edit}
     writeNotice={<DiaryWriteError />}
     onDelete={(meal) => write.mutate({ kind: 'delete-meal', date: diary.selectedDate, meal })}
     onMoveDate={(direction) => diary.dispatch({ type: 'select-date', date: shiftDate(diary.selectedDate, direction) })}
@@ -34,5 +58,7 @@ export default function NutritionRoute() {
     onAdjustGoals={() => router.push('/nutrition-goals')} onMealPlan={() => router.push('/meal-plan')}
     onPhoto={() => router.push({ pathname: '/food-photo', params: { date: diary.selectedDate } })}
     onBarcode={() => router.push({ pathname: '/barcode', params: { date: diary.selectedDate } })}
-    mealPlanSummary={todayPlan ? `Guardada · Hoy ${formatKcal(todayPlan.totals.kcal)} kcal en 4 comidas` : null} />;
+    mealPlanSummary={todayPlan ? `Guardada · Hoy ${formatKcal(todayPlan.totals.kcal)} kcal en 4 comidas` : null} />
+  <NutritionWelcome visible={welcomeOpen} onClose={closeWelcome} onStart={startFromWelcome} />
+  </>;
 }

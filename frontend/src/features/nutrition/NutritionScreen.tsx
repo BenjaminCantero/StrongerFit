@@ -29,9 +29,11 @@ type Props = {
   // Control externo de la hoja de agregar (p. ej. el CTA de la bienvenida): si se pasa, la hoja es controlada.
   // `onAddSheetChange` avisa cada apertura o cierre; la comida sugerida sale de la hora local.
   addSheetOpen?: boolean; onAddSheetChange?: (open: boolean) => void;
+  // Reabre la bienvenida guiada desde el enlace "¿Cómo funciona?" del encabezado.
+  onShowWelcome?: () => void;
 };
 
-export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange }: Props) {
+export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange, onShowWelcome }: Props) {
   const [deleting, setDeleting] = useState<MealId | null>(null);
   const [notice, setNotice] = useState('');
   const [sheetOpenInternal, setSheetOpenInternal] = useState(false);
@@ -57,6 +59,7 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
       <View style={styles.header}>
         <AppText variant="title" accessibilityRole="header">Alimentación</AppText>
         <AppText variant="caption" tone="muted">Registra lo que comes, mira cómo vas y organiza tu semana.</AppText>
+        {onShowWelcome && <AppButton variant="ghost" label="¿Cómo funciona?" icon="help-circle-outline" onPress={onShowWelcome} style={styles.how} />}
       </View>
       <Card tone="hero" style={styles.hero}>
         <AppText variant="heading" tone="hero">¿Qué comiste?</AppText>
@@ -99,6 +102,7 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
 
 const styles = StyleSheet.create({
   header: { gap: 2 },
+  how: { alignSelf: 'flex-start', paddingHorizontal: 0 },
   plan: {
     backgroundColor: colors.white,
     borderWidth: 1,
