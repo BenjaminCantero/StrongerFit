@@ -48,16 +48,22 @@ spec. It is out of scope here.
 - WCAG 2.2 AA contrast on both backgrounds, visible focus, skip link, keyboard-only navigation works.
 - Lighthouse target ≥ 95 in Performance, Accessibility, Best Practices and SEO (mobile).
 - Legal text has a single source: `docs/legal/*.md`. The site renders those files at build time and never copies them.
+- Every page has `<html lang="es-CL">`, a unique `<title>` and `<meta name="description">`, and a canonical URL on `https://strongerfitapp.cl` without a trailing slash.
+- Dates shown to the user are formatted with `Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', dateStyle: 'long' })`.
 
 ## A. Structure
 
 ```
 web/
   package.json            @strongerfit/web; scripts: dev, build, preview, typecheck (astro check)
-  astro.config.mjs        site: 'https://strongerfitapp.cl', output: 'static', integrations: react, sitemap
-  vercel.json             security headers, www → apex redirect
+  astro.config.mjs        site: 'https://strongerfitapp.cl', output: 'static', trailingSlash: 'never',
+                          build.format: 'file', integrations: react, sitemap, legalGuard
+  vercel.json             cleanUrls: true, trailingSlash: false, security headers, www → apex redirect
+  integrations/
+    legal-guard.ts        astro:build:done hook that fails the build on legal placeholders (section D)
   src/
     config.ts             PLAY_URL, CONTACT_EMAIL, SUPABASE_URL, SUPABASE_ANON_KEY, API_URL (from PUBLIC_* env)
+    content.config.ts     collection `legal`: glob loader, base '../docs/legal', pattern '*.md'
     styles/tokens.css     palette, type scale, spacing (website only)
     styles/global.css     reset, base typography, focus styles, utilities
     layouts/Base.astro    <head> (title, description, Open Graph, canonical), skip link, Header, Footer
@@ -70,9 +76,10 @@ web/
       sections/Hero.astro, WhatIs.astro, Features.astro, Screenshots.astro, Download.astro, Faq.astro
       DeleteAccountForm.tsx   React island
     lib/
-      legal.ts            reads and renders docs/legal/<file>.md
       delete-account.ts   deletion logic with injected client and fetch (no DOM)
       delete-account.test.ts
+      format-date.ts      es-CL date in America/Santiago
+      contrast.test.ts    WCAG checks over the token pairs of section B
     pages/
       index.astro         the six sections
       privacidad.astro    Legal layout + politica-de-privacidad.md
@@ -85,7 +92,7 @@ web/
     screenshots/          WebP versions of app screenshots from docs/design
     og.png                1200×630 share image
     favicon.png           from frontend/assets/favicon.png
-    robots.txt
+    robots.txt            "User-agent: *", "Allow: /", "Sitemap: https://strongerfitapp.cl/sitemap-index.xml"
   test/
     build.test.ts         checks on the built dist/ output
 ```
@@ -93,6 +100,18 @@ web/
 The root `package.json` already lists workspaces; add `"web"`. Add `web/**/*.test.ts` to the
 `include` list of the root `vitest.config.ts`. `astro check` runs as the workspace's
 `typecheck`, so `npm run check` covers the site.
+
+**Sitemap:** `@astrojs/sitemap` with a `filter` that keeps exactly `/`, `/privacidad`,
+`/terminos`, `/eliminar-cuenta` and `/contacto`, and drops `/404`. URLs match the canonical
+form (no trailing slash).
+
+**Vercel and the monorepo:** the site imports `@strongerfit/contracts` and reads
+`../docs/legal`, so it needs the whole repository at build time. The Vercel project uses root
+directory `web/` with "Include files outside the root directory" on (the default for
+monorepos), and installs from the repository root. Paths outside `web/` are resolved from
+the Astro project root (the glob loader's `base`), never from `import.meta.url` of a bundled
+module. The first Vercel preview must show `/privacidad` and `/terminos` with their full
+text; the legal guard (section D) also fails the build if either page is empty.
 
 ## B. Visual design
 
@@ -116,8 +135,20 @@ Direction "Y · Bosque y miel": impact in the hero, calm reading below.
 
 A 6 px strip at the very top shows honey, copper and green in thirds.
 
-Every text and background pair used must pass AA. The plan checks each pair with a
-contrast test and adjusts the value if one fails.
+**Interaction states:**
+
+| State | On dark (`--forest`) | On light (`--sand` / `--card`) |
+|---|---|---|
+| Primary button | `--forest` text on `--honey` | `--cream` text on `--forest` |
+| Primary hover | `--forest` text on `--honey-hover` `#EBD488` | `--cream` text on `--forest-hover` `#2E4538` |
+| Link hover | `--honey` underline 2 px | `--green` underline 2 px |
+| `:focus-visible` | 3 px `--honey` outline, 2 px offset | 3 px `--forest` outline, 2 px offset |
+| Disabled Play button | `--cream` text at 70 % on `--forest-line` | same |
+
+Every text and background pair, including the states above, must pass AA (4.5:1 for body
+text, 3:1 for headings ≥ 24 px and for focus outlines against their background).
+`lib/contrast.test.ts` checks each pair. If one fails, the value is adjusted and the table
+updated.
 
 **Type:** headings in Barlow Condensed ExtraBold, uppercase, line-height 0.9. Body in Space
 Grotesk 400, 16–18 px, line-height 1.5. Hero headline `clamp(3rem, 9vw, 6rem)`.
@@ -166,9 +197,9 @@ Eliminar cuenta · Contacto, "© 2026 StrongerFit". The year comes from the buil
 
 ## D. Legal pages
 
-`/privacidad` and `/terminos` use `Legal.astro` and render the Markdown files from
-`docs/legal/` at build time (`lib/legal.ts`, reading the file with `node:fs` and rendering
-with Astro's Markdown pipeline). The page title comes from the file's first `#` heading.
+`/privacidad` and `/terminos` use `Legal.astro` and render entries of the `legal` content
+collection (`politica-de-privacidad`, `terminos-de-servicio`) with Astro's `render()`. The
+page title comes from the file's first `#` heading.
 
 Before the first production deploy, the owner completes the drafts. This is a release
 precondition, not a code task:
@@ -177,8 +208,18 @@ precondition, not a code task:
   `[DEFINIR: rango de edad…]`.
 - Replace the personal Gmail with `contacto@strongerfitapp.cl`.
 
-The build test (section G) fails while any of those placeholders or the Gmail address
-appear in the output. Production cannot ship drafts.
+**Legal guard (`integrations/legal-guard.ts`).** An Astro integration whose
+`astro:build:done` hook scans every HTML file in the output. It fails the build when:
+
+- any file contains `[FECHA`, `[REGIÓN`, `[PLAZO`, `[DEFINIR` or `@gmail.com`, unless
+  `ALLOW_LEGAL_DRAFTS=1`;
+- `privacidad.html` or `terminos.html` has fewer than 500 characters of text inside
+  `<main>`. This check always runs, because it catches a broken path to `docs/legal`.
+
+Because the guard runs inside `astro build`, Vercel's production build fails as well, not
+only the local tests. On Vercel, `ALLOW_LEGAL_DRAFTS=1` is set **only for the Preview
+environment**, never for Production. The release checklist in `docs/operations/web.md`
+checks this.
 
 ## E. `/eliminar-cuenta`
 
@@ -187,7 +228,9 @@ appear in the output. Production cannot ship drafts.
 - From the app: Perfil → Privacidad, salud y datos → Eliminar cuenta.
 - From this page, without the app: the form below.
 - What is deleted: account, profile, health data, training, food diary and progress.
-- When: 4 days after the request. During that time, signing in to the app lets you cancel.
+- When: 4 days after the request. During that time, signing in to the app cancels it.
+  Without the app, write to `contacto@strongerfitapp.cl` **from the account's email**
+  before the date; the owner cancels it by hand (procedure in `docs/operations/web.md`).
 - What is kept and for how long: backups, with the period from the privacy policy.
 - Help: `contacto@strongerfitapp.cl`.
 
@@ -225,19 +268,26 @@ export async function requestAccountDeletion(
 - Supabase client: `createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession:
   false, autoRefreshToken: false } })`. The session lives only in memory.
 - Messages:
-  - `credentials`: "Correo o contraseña incorrectos." This is the same text as sign-in, so
-    the form does not reveal whether an email has an account.
+  - `credentials` (covers `invalid_credentials` and `email_not_confirmed`): "Correo o
+    contraseña incorrectos. Si aún no confirmaste tu correo, revisa tu bandeja de entrada."
+    Both cases get the same text, so the form does not reveal whether an email has an
+    account or whether it is confirmed.
   - `network`: "No hay conexión. Inténtalo de nuevo."
   - `server`: "No pudimos completar la solicitud. Inténtalo más tarde o escríbenos a
     contacto@strongerfitapp.cl."
-  - `ok`: "Listo. Tu cuenta se eliminará el <fecha en es-CL>. Si cambias de opinión, inicia
-    sesión en la app antes de esa fecha." The form is replaced by this message.
+  - `ok`: "Listo. Tu cuenta se eliminará el <fecha>. Si cambias de opinión, inicia sesión en
+    la app antes de esa fecha o escríbenos a contacto@strongerfitapp.cl." The date comes from
+    `formatDate(scheduledFor)` (`lib/format-date.ts`, es-CL, `America/Santiago`, e.g. "9 de
+    diciembre de 2026"). The form is replaced by this message.
 - Validation before sending: valid email, non-empty password, checkbox checked.
 - While sending, the button is disabled and reads "Un momento…". Messages use `role="status"`
   or `role="alert"`.
 - Without JS, the static instructions and the in-app path stay usable.
 
-Sign-in attempts are rate-limited by Supabase Auth (`sign_in_sign_ups`).
+Sign-in attempts are rate-limited only by Supabase Auth (`sign_in_sign_ups`, per IP). There
+is no captcha and no limit of our own. `docs/operations/web.md` records this and the
+follow-up if abuse appears: add Cloudflare Turnstile to the form and enable captcha in
+Supabase Auth.
 
 ## F. Deployment, domain, email
 
@@ -254,10 +304,30 @@ Owned and run by the owner. The code ships `vercel.json` and the step list
 5. In the API's environment (remote Supabase function secrets), add
    `https://strongerfitapp.cl` to `ALLOWED_ORIGINS`. CORS is already driven by that variable
    (`backend/src/lib/config.ts`), so no backend code changes.
-6. Complete the legal placeholders (section D), deploy, and enter the URLs in Play Console:
+6. Set `ALLOW_LEGAL_DRAFTS=1` in the Preview environment only. Confirm it is **not** set in
+   Production.
+7. Complete the legal placeholders (section D), deploy, and enter the URLs in Play Console:
    privacy policy `https://strongerfitapp.cl/privacidad`, account deletion
    `https://strongerfitapp.cl/eliminar-cuenta`, website `https://strongerfitapp.cl`.
-7. When the app is published, set `PUBLIC_PLAY_URL` and redeploy.
+8. When the app is published, set `PUBLIC_PLAY_URL` and redeploy.
+
+`docs/operations/web.md` also holds:
+
+- **Release checklist:**
+  - `ALLOW_LEGAL_DRAFTS` is absent in Production;
+  - the legal pages show the full text on the preview;
+  - the CSP `connect-src` in `vercel.json` matches the current Supabase and API origins;
+  - `ALLOWED_ORIGINS` includes the domain;
+  - Lighthouse mobile ≥ 95.
+- **CSP origins:** JSON allows no comments, so the doc states that `vercel.json`'s
+  `connect-src` must change whenever the Supabase project URL or the API URL changes.
+  `/eliminar-cuenta` fails silently otherwise.
+- **Rate limiting:** see section E.
+- **Manual cancellation** of a pending deletion. First check that the request came from the
+  account's email. Then run in the Supabase SQL editor:
+  `update public.data_requests set status = 'cancelled', completed_at = now() where
+  user_id = (select id from auth.users where email = '<email>') and kind = 'delete' and
+  status = 'pending';`
 
 **`vercel.json` headers** on every route:
 
@@ -284,22 +354,28 @@ so the CSP holds without `'unsafe-inline'`.
   - 204, an invalid body and `status: 'none'` return `server`;
   - `signOut` runs exactly once after any outcome with a session, and never without one;
   - the email is trimmed and lowercased.
+- **Unit (`format-date`):** `2026-12-09T02:30:00.000Z` renders as "8 de diciembre de 2026"
+  (Santiago is UTC−3 in December), not the 9th.
+- **Unit (`legal-guard`):** the scan function, fed in-memory HTML, rejects each placeholder
+  and the Gmail address, accepts them with `ALLOW_LEGAL_DRAFTS=1`, and always rejects a
+  legal page under 500 characters.
 - **Build (`web/test/build.test.ts`, runs against `web/dist`, skipped with a clear message
   when `dist` is missing):**
-  - `index.html`, `privacidad/index.html`, `terminos/index.html`,
-    `eliminar-cuenta/index.html`, `contacto/index.html` and `404.html` exist;
-  - no HTML file contains `[FECHA`, `[REGIÓN`, `[PLAZO`, `[DEFINIR` or `@gmail.com`;
+  - `index.html`, `privacidad.html`, `terminos.html`, `eliminar-cuenta.html`,
+    `contacto.html` and `404.html` exist;
+  - every page has `lang="es-CL"`, a `<title>`, a description and a canonical link without
+    a trailing slash;
+  - the sitemap lists exactly the five public URLs and not `/404`;
   - every internal `href` resolves to a built file or an existing anchor id;
   - every `<img>` has a non-empty `alt`, and only `eliminar-cuenta` loads a `<script>`.
-- **Contrast:** a unit test over the token pairs listed in section B, using the same WCAG
-  formula as `frontend/src/theme/contrast.ts`.
+- **Contrast (`lib/contrast.test.ts`):** every pair in section B, interaction states
+  included, using the same WCAG formula as `frontend/src/theme/contrast.ts`.
 - `npm run check` (typecheck incl. `astro check`, lint, vitest) passes.
 - Manual check before release: Lighthouse mobile on the Vercel preview, keyboard-only
   pass, and a real deletion run against the local Supabase stack.
 
-Because the legal placeholders are still in the drafts, the build test fails until the
-owner completes them. While developing, run it with `ALLOW_LEGAL_DRAFTS=1`, which skips
-only the placeholder check. The production deploy does not set that variable.
+While the drafts keep their placeholders, local builds run with `ALLOW_LEGAL_DRAFTS=1`. That
+variable skips only the placeholder and Gmail check; the empty-page check always runs.
 
 ## Out of scope (follow-ups)
 
