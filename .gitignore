@@ -32,3 +32,7 @@ dist-builds/
 *.keystore
 credentials.json
 .superpowers/
+
+# Sitio web (Astro)
+web/dist/
+web/.astro/
