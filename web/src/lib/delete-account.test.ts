@@ -27,6 +27,7 @@ describe('requestAccountDeletion', () => {
       method: 'DELETE', headers: { Authorization: 'Bearer tok' },
     });
     expect(auth.signOut).toHaveBeenCalledTimes(1);
+    expect(auth.signOut).toHaveBeenCalledWith({ scope: 'local' });
   });
 
   it('normaliza el correo', async () => {

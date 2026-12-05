@@ -7,7 +7,7 @@ export type AuthClient = {
     data: { session: { access_token: string } | null };
     error: { code?: string; status?: number } | null;
   }>;
-  signOut(): Promise<unknown>;
+  signOut(options: { scope: 'local' }): Promise<unknown>;
 };
 export type DeleteResult =
   | { ok: true; scheduledFor: string }
@@ -50,6 +50,7 @@ export async function requestAccountDeletion(deps: DeleteDeps, email: string, pa
       ? { ok: true, scheduledFor: parsed.data.scheduledFor }
       : fail('server');
   } finally {
-    if (signedIn) await deps.auth.signOut().catch(() => undefined);
+    // Solo esta sesión en memoria: 'global' cerraría también la sesión de la app en el celular.
+    if (signedIn) await deps.auth.signOut({ scope: 'local' }).catch(() => undefined);
   }
 }
