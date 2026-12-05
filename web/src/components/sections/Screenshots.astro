@@ -1,0 +1,43 @@
+---
+import PhoneFrame from '../PhoneFrame.astro';
+import SectionTitle from '../SectionTitle.astro';
+import inicio from '../../assets/screenshots/inicio.png';
+import entrenamiento from '../../assets/screenshots/entrenamiento.png';
+import diario from '../../assets/screenshots/diario.png';
+import alimentos from '../../assets/screenshots/alimentos.png';
+import progreso from '../../assets/screenshots/progreso.png';
+const shots = [
+  { src: inicio, caption: 'Inicio', alt: 'Inicio con la rutina del día y el resumen de comidas' },
+  { src: entrenamiento, caption: 'Entrenamiento', alt: 'Pantalla de entrenamiento con el programa semanal' },
+  { src: diario, caption: 'Diario de comidas', alt: 'Diario de alimentación con calorías y proteína del día' },
+  { src: alimentos, caption: 'Registro de alimentos', alt: 'Búsqueda y registro de un alimento con su porción' },
+  { src: progreso, caption: 'Progreso', alt: 'Gráfico de progreso de peso y constancia' },
+];
+---
+<section class="section-dark section" aria-labelledby="capturas">
+  <div class="container">
+    <SectionTitle number="04" id="capturas">Mira la <span class="highlight">app</span></SectionTitle>
+  </div>
+  <ul class="strip container" aria-label="Capturas de pantalla (desliza para ver más)">
+    {shots.map((shot) => (
+      <li>
+        <figure>
+          <PhoneFrame src={shot.src} alt={shot.alt} />
+          <figcaption>{shot.caption}</figcaption>
+        </figure>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .strip {
+    list-style: none; padding: 0; margin-top: var(--space-8);
+    display: flex; gap: var(--space-6); overflow-x: auto; scroll-snap-type: x mandatory;
+    padding-bottom: var(--space-4);
+  }
+  .strip li { scroll-snap-align: start; flex: none; }
+  figure { margin: 0; }
+  figcaption { margin-top: var(--space-3); font-weight: 700; }
+  .strip :global(.phone) { width: 220px; border-radius: 30px; border-bottom: 8px solid var(--forest-line); }
+</style>

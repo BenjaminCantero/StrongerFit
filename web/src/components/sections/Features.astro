@@ -1,0 +1,43 @@
+---
+import Dumbbell from '@lucide/astro/icons/dumbbell';
+import BookOpen from '@lucide/astro/icons/book-open';
+import Apple from '@lucide/astro/icons/apple';
+import ScanBarcode from '@lucide/astro/icons/scan-barcode';
+import TrendingUp from '@lucide/astro/icons/trending-up';
+import Moon from '@lucide/astro/icons/moon';
+import SectionTitle from '../SectionTitle.astro';
+// Solo funciones que la app tiene hoy (frontend/src/features y frontend/src/app).
+const features = [
+  { icon: Dumbbell, title: 'Programas y sesión guiada', text: 'Sigue tu rutina serie por serie, con descansos cronometrados y el registro de cada carga.' },
+  { icon: BookOpen, title: 'Biblioteca de ejercicios', text: 'Consulta la técnica de cada ejercicio y los músculos que trabaja.' },
+  { icon: Apple, title: 'Diario y metas de alimentación', text: 'Registra tus comidas y compara calorías y proteína con tus metas del día.' },
+  { icon: ScanBarcode, title: 'Escáner y registro con foto', text: 'Agrega alimentos escaneando el código de barras o con una foto de tu plato.' },
+  { icon: TrendingUp, title: 'Progreso', text: 'Mira cómo evolucionan tu peso, tus cargas y tu constancia semana a semana.' },
+  { icon: Moon, title: 'Sueño', text: 'Anota cuánto duermes para entender cómo influye en tu recuperación.' },
+];
+---
+<section class="section features" aria-labelledby="funciones">
+  <div class="container">
+    <SectionTitle number="03" id="funciones">Todo lo que <span class="highlight">necesitas</span></SectionTitle>
+    <ul class="grid">
+      {features.map(({ icon: Icon, title, text }) => (
+        <li class="card">
+          <span class="icon"><Icon size={24} aria-hidden="true" /></span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .features { padding-top: 0; }
+  .grid { list-style: none; padding: 0; margin: var(--space-8) 0 0; display: grid; gap: var(--space-4); }
+  .card { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-md); padding: var(--space-6); }
+  .icon { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--forest); color: var(--honey); margin-bottom: var(--space-4); }
+  h3 { margin-bottom: var(--space-2); }
+  p { color: var(--muted); margin: 0; }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+</style>

@@ -1,0 +1,33 @@
+---
+import PhoneFrame from '../PhoneFrame.astro';
+import PlayButton from '../PlayButton.astro';
+import inicio from '../../assets/screenshots/inicio.png';
+---
+<section id="inicio" class="section-dark hero" aria-labelledby="hero-title">
+  <div class="container grid">
+    <div class="copy">
+      <p class="tag">Entrenamiento · Nutrición · Progreso</p>
+      <h1 id="hero-title">Más fuerte <span class="highlight">cada semana.</span></h1>
+      <p class="lead">Rutinas, comidas y progreso en una sola app, adaptados a tus días, tu equipo y tus metas.</p>
+      <div class="actions">
+        <PlayButton />
+        <a class="btn-link" href="#que-es">Conocer la app</a>
+      </div>
+    </div>
+    <PhoneFrame src={inicio} alt="Pantalla de Inicio de StrongerFit con la rutina del día y el resumen de comidas" eager />
+  </div>
+</section>
+
+<style>
+  .hero { padding-top: var(--space-12); overflow: hidden; }
+  .grid { display: grid; gap: var(--space-8); align-items: end; }
+  .copy { padding-bottom: var(--space-12); }
+  .tag { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--honey); }
+  h1 { font-size: clamp(3rem, 9vw, 6rem); letter-spacing: -0.01em; margin-block: var(--space-2) var(--space-6); }
+  .lead { font-size: 1.1875rem; max-width: 40ch; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); margin-top: var(--space-6); }
+  .hero :global(.phone) { justify-self: center; }
+  @media (min-width: 1024px) {
+    .grid { grid-template-columns: 1fr auto; }
+  }
+</style>

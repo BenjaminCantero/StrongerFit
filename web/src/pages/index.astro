@@ -1,6 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import Hero from '../components/sections/Hero.astro';
+import WhatIs from '../components/sections/WhatIs.astro';
+import Features from '../components/sections/Features.astro';
+import Screenshots from '../components/sections/Screenshots.astro';
+import Download from '../components/sections/Download.astro';
+import Faq from '../components/sections/Faq.astro';
 ---
 <Base title="StrongerFit — Más fuerte cada semana" description="Rutinas, comidas y progreso en una sola app, adaptados a tus días, tu equipo y tus metas." path="/">
-  <h1 class="container">StrongerFit</h1>
+  <Hero />
+  <WhatIs />
+  <Features />
+  <Screenshots />
+  <Download />
+  <Faq />
 </Base>

@@ -1,0 +1,39 @@
+---
+import SectionTitle from '../SectionTitle.astro';
+const faqs = [
+  { q: '¿Qué es StrongerFit?', a: 'Una app que arma tu plan de entrenamiento y te ayuda a registrar tus comidas y tu progreso en un solo lugar.' },
+  { q: '¿Cómo creo una cuenta?', a: 'Descarga la app, completa el cuestionario inicial y crea tu cuenta con tu correo y una contraseña.' },
+  { q: '¿Es gratuita?', a: 'Sí, es gratis durante el lanzamiento. Si en el futuro agregamos un plan de pago, lo avisaremos con anticipación.' },
+  { q: '¿Cómo recupero mi cuenta?', a: 'En la pantalla de inicio de sesión de la app toca «Olvidé mi contraseña» y sigue los pasos que te enviamos por correo.' },
+  { q: '¿Qué dispositivos son compatibles?', a: 'Teléfonos Android con Android 10 o superior. Por ahora no hay versión para iPhone.' },
+];
+---
+<section class="section" aria-labelledby="preguntas">
+  <div class="container">
+    <SectionTitle number="06" id="preguntas">Preguntas <span class="highlight">frecuentes</span></SectionTitle>
+    <div class="list">
+      {faqs.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+      <details>
+        <summary>¿Cómo elimino mi cuenta?</summary>
+        <p>Desde la app, en Perfil → Privacidad, salud y datos, o sin la app en <a href="/eliminar-cuenta">la página para eliminar tu cuenta</a>.</p>
+      </details>
+      <details>
+        <summary>¿Cómo contacto a soporte?</summary>
+        <p>Escríbenos desde <a href="/contacto">la página de contacto</a>. Respondemos en días hábiles.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<style>
+  .list { margin-top: var(--space-8); display: grid; gap: var(--space-3); max-width: 800px; }
+  details { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-md); padding: 0 var(--space-6); }
+  summary { cursor: pointer; font-weight: 700; min-height: 56px; display: flex; align-items: center; }
+  details p { margin: 0 0 var(--space-6); color: var(--muted); }
+  details p a { color: var(--forest); }
+</style>
