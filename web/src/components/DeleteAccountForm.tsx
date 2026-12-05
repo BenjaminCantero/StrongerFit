@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
-import { useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type SyntheticEvent } from 'react';
 import { API_URL, CONTACT_EMAIL, SUPABASE_ANON_KEY, SUPABASE_URL } from '../config';
 import { requestAccountDeletion, type DeleteResult } from '../lib/delete-account';
 import { formatDate } from '../lib/format-date';
@@ -21,7 +21,17 @@ export default function DeleteAccountForm() {
   const [scheduledFor, setScheduledFor] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  async function submit(event: FormEvent<HTMLFormElement>) {
+  const emailRef = useRef<HTMLInputElement>(null);
+  const passwordRef = useRef<HTMLInputElement>(null);
+  const confirmRef = useRef<HTMLInputElement>(null);
+  const resultRef = useRef<HTMLDivElement>(null);
+
+  // Al terminar, el foco pasa al resultado para que se lea la fecha de eliminación.
+  useEffect(() => {
+    if (scheduledFor) resultRef.current?.focus();
+  }, [scheduledFor]);
+
+  async function submit(event: SyntheticEvent<HTMLFormElement>) {
     event.preventDefault();
     const found = {
       email: EMAIL.test(email.trim()) ? undefined : 'Ingresa un correo válido.',
@@ -29,7 +39,10 @@ export default function DeleteAccountForm() {
       confirmed: confirmed ? undefined : 'Marca la casilla para confirmar.',
     };
     setErrors(found);
-    if (found.email || found.password || found.confirmed) return;
+    if (found.email || found.password || found.confirmed) {
+      (found.email ? emailRef : found.password ? passwordRef : confirmRef).current?.focus();
+      return;
+    }
     setBusy(true);
     setFailure(null);
     try {
@@ -49,7 +62,7 @@ export default function DeleteAccountForm() {
 
   if (scheduledFor) {
     return (
-      <div className="result" role="status">
+      <div className="result" role="status" tabIndex={-1} ref={resultRef}>
         <p><strong>Listo.</strong> Tu cuenta se eliminará el {formatDate(scheduledFor)}.</p>
         <p>Si cambias de opinión, inicia sesión en la app antes de esa fecha o escríbenos a {CONTACT_EMAIL}.</p>
       </div>
@@ -60,20 +73,20 @@ export default function DeleteAccountForm() {
     <form className="delete-form" onSubmit={submit} noValidate>
       <div className="field">
         <label htmlFor="del-email">Correo electrónico</label>
-        <input id="del-email" type="email" autoComplete="email" value={email} maxLength={254}
+        <input id="del-email" ref={emailRef} type="email" autoComplete="email" value={email} maxLength={254}
           aria-invalid={!!errors.email} aria-describedby={errors.email ? 'del-email-error' : undefined}
           onChange={(e) => setEmail(e.target.value)} />
         {errors.email && <p id="del-email-error" className="field-error">{errors.email}</p>}
       </div>
       <div className="field">
         <label htmlFor="del-password">Contraseña</label>
-        <input id="del-password" type="password" autoComplete="current-password" value={password}
+        <input id="del-password" ref={passwordRef} type="password" autoComplete="current-password" value={password}
           aria-invalid={!!errors.password} aria-describedby={errors.password ? 'del-password-error' : undefined}
           onChange={(e) => setPassword(e.target.value)} />
         {errors.password && <p id="del-password-error" className="field-error">{errors.password}</p>}
       </div>
       <div className="check">
-        <input id="del-confirm" type="checkbox" checked={confirmed}
+        <input id="del-confirm" ref={confirmRef} type="checkbox" checked={confirmed}
           aria-invalid={!!errors.confirmed} aria-describedby={errors.confirmed ? 'del-confirm-error' : undefined}
           onChange={(e) => setConfirmed(e.target.checked)} />
         <label htmlFor="del-confirm">Entiendo que mi cuenta y todos mis datos se eliminarán en 4 días.</label>
