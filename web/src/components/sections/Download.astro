@@ -4,6 +4,7 @@ import SectionTitle from '../SectionTitle.astro';
 ---
 <section class="section" aria-labelledby="descarga">
   <div class="container box">
+    <p class="wordmark" aria-hidden="true">STRONGERFIT</p>
     <SectionTitle number="05" id="descarga">Empieza <span class="highlight">hoy</span></SectionTitle>
     <p>Descarga StrongerFit y arma tu primer plan en minutos.</p>
     <PlayButton />
@@ -15,5 +16,5 @@ import SectionTitle from '../SectionTitle.astro';
   .box { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-lg); padding: var(--space-12) var(--space-8); text-align: center; }
   .box p { margin-block: var(--space-4) var(--space-6); }
   .box .req { color: var(--muted); font-size: 0.9375rem; margin: var(--space-6) 0 0; }
-  /* El botón deshabilitado es oscuro; sobre tarjeta blanca se ve como píldora gris verdosa. */
+  .box .wordmark { font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.04em; margin: 0 0 var(--space-6); }
 </style>

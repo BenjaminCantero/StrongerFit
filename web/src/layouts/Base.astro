@@ -9,7 +9,7 @@ const { title, description, path } = Astro.props as Props;
 const isNotFound = path === '/404';
 // Canónica sin barra final; la portada es la raíz del dominio.
 const canonical = path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
-const fullTitle = path === '/' ? title : `${title} · StrongerFit`;
+const fullTitle = path === '/' || title.includes('StrongerFit') ? title : `${title} · StrongerFit`;
 ---
 <!doctype html>
 <html lang="es-CL">
@@ -26,7 +26,7 @@ const fullTitle = path === '/' ? title : `${title} · StrongerFit`;
     <meta property="og:site_name" content="StrongerFit" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {!isNotFound && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={`${SITE_URL}/og.png`} />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
