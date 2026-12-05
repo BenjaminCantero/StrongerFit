@@ -1,0 +1,43 @@
+---
+import Menu from '@lucide/astro/icons/menu';
+import { NAV } from '../config';
+import PlayButton from './PlayButton.astro';
+---
+<header class="site-header">
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="container bar">
+    <a class="logo" href="/" aria-label="StrongerFit, inicio">STRONGERFIT</a>
+    <nav aria-label="Principal" class="desktop-nav">
+      <ul>{NAV.map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul>
+    </nav>
+    <PlayButton class="header-play" />
+    <details class="mobile-nav">
+      <summary aria-label="Abrir menú"><Menu size={24} aria-hidden="true" /></summary>
+      <nav aria-label="Principal (móvil)">
+        <ul>{NAV.map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-header { position: sticky; top: 0; z-index: 50; background: var(--forest); color: var(--cream); }
+  .stripe { height: 6px; background: linear-gradient(90deg, var(--honey) 0 33.3%, var(--copper) 33.3% 66.6%, var(--green) 66.6%); }
+  .bar { display: flex; align-items: center; gap: var(--space-6); min-height: 4rem; }
+  .logo { font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.04em; text-decoration: none; margin-right: auto; }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-6); }
+  nav a { text-decoration: none; font-weight: 500; display: inline-flex; min-height: 48px; align-items: center; }
+  nav a:hover { text-decoration: underline; }
+  .mobile-nav { display: none; position: relative; }
+  .mobile-nav summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 48px; height: 48px; }
+  .mobile-nav summary::-webkit-details-marker { display: none; }
+  .mobile-nav nav { position: absolute; right: 0; top: 100%; background: var(--forest); border: 1px solid var(--forest-line); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-4); }
+  .mobile-nav ul { flex-direction: column; gap: 0; }
+  @media (max-width: 1023px) {
+    .desktop-nav { display: none; }
+    .mobile-nav { display: block; }
+  }
+  @media (max-width: 639px) {
+    .bar :global(.header-play) { display: none; }
+  }
+</style>
