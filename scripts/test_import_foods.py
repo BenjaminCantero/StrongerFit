@@ -30,6 +30,8 @@ class ImportTests(unittest.TestCase):
         self.write('nutrient.csv', ['id', 'name', 'unit_name'], self.definitions)
         self.values = [[1, '1008', 80], [1, '1003', 20], [1, '1005', 0], [1, '1004', 0], [1, '1062', 335]]
         self.write_values()
+        self.portions = []
+        self.write_portions()
 
     def write(self, name, headers, rows):
         path = self.directory / name
@@ -41,6 +43,11 @@ class ImportTests(unittest.TestCase):
 
     def write_values(self):
         self.write('food_nutrient.csv', ['fdc_id', 'nutrient_id', 'amount'], self.values)
+
+    def write_portions(self):
+        # Fila: (id, fdc_id, seq_num, amount, modifier, gram_weight). La unidad es siempre «undetermined».
+        rows = [[r[0], r[1], r[2], r[3], '9999', '', r[4], r[5]] for r in self.portions]
+        self.write('food_portion.csv', ['id', 'fdc_id', 'seq_num', 'amount', 'measure_unit_id', 'portion_description', 'modifier', 'gram_weight'], rows)
 
     def run_import(self):
         return module.import_catalog(self.directory, self.mapping, [], self.manifest)
@@ -104,6 +111,64 @@ class ImportTests(unittest.TestCase):
             self.mapping[0]['importedAt'] = bad
             with self.assertRaisesRegex(ValueError, 'importedAt'):
                 self.run_import()
+
+    def test_portions_translated_deduplicated_and_sorted(self):
+        self.portions = [
+            [1, 1, 1, 1, 'cup', 240], [2, 1, 2, 1, 'tbsp', 15], [3, 1, 3, 1, 'medium (2-1/2" dia)', 182],
+            [4, 1, 4, 3, 'tbsp', 48], [5, 1, 5, 1, 'oz', 28.35], [6, 1, 6, 1, 'lb', 453.6], [7, 1, 7, 1, 'g', 1],
+            [8, 1, 8, 1, 'NLEA serving', 100], [9, 1, 9, 1, 'package (6 oz)', 170],
+        ]
+        self.write_portions()
+        self.assertEqual(self.run_import()[0][0]['portions'], [
+            {'label': '1 cucharada', 'grams': 15}, {'label': '1 unidad mediana', 'grams': 182}, {'label': '1 taza', 'grams': 240}])
+
+    def test_portions_limited_to_four_by_priority_then_sorted_by_grams(self):
+        self.portions = [[1, 1, 1, 1, 'tsp', 5], [2, 1, 2, 1, 'slice', 30], [3, 1, 3, 1, 'tbsp', 15], [4, 1, 4, 1, 'cup', 240],
+                         [5, 1, 5, 1, 'large', 300], [6, 1, 6, 1, 'small', 100]]
+        self.write_portions()
+        # Prioridad: tamaños, taza, cucharada (rebanada y cucharadita quedan fuera); salida ordenada por gramos.
+        self.assertEqual(self.run_import()[0][0]['portions'], [
+            {'label': '1 cucharada', 'grams': 15}, {'label': '1 unidad chica', 'grams': 100},
+            {'label': '1 taza', 'grams': 240}, {'label': '1 unidad grande', 'grams': 300}])
+
+    def test_untranslatable_or_invalid_portions_are_dropped(self):
+        self.portions = [[1, 1, 1, 1, 'fl oz', 30], [2, 1, 2, 1, 'cubic inch', 16], [3, 1, 3, 1, 'cup', 0], [4, 1, 4, 0, 'cup', 240],
+                         [5, 1, 5, 1, 'cup', 'nan'], [6, 1, 6, 1, 'cup', 99999], [7, 1, 7, 1, 'cup, cooked', 200]]
+        self.write_portions()
+        self.assertEqual(self.run_import()[0][0]['portions'], [])
+
+    def test_non_undetermined_measure_unit_is_ignored(self):
+        self.portions = [[1, 1, 1, 1, 'cup', 240]]
+        self.write_portions()
+        path = self.directory / 'food_portion.csv'
+        path.write_text(path.read_text().replace(',9999,', ',1000,'))
+        self.manifest['sha256']['food_portion.csv'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.assertEqual(self.run_import()[0][0]['portions'], [])
+
+    def test_portions_independent_of_csv_order_and_duplicates_keep_first(self):
+        self.portions = [[1, 1, 1, 1, 'cup', 240], [2, 1, 2, 1, 'cup', 250], [3, 1, 3, 1, 'tbsp', 15]]
+        self.write_portions()
+        first = module.render(self.run_import()[0]).encode()
+        self.portions.reverse()
+        self.write_portions()
+        again = self.run_import()[0]
+        self.assertEqual(first, module.render(again).encode())
+        self.assertEqual(again[0]['portions'], [{'label': '1 cucharada', 'grams': 15}, {'label': '1 taza', 'grams': 240}])
+
+    def test_rejects_changed_portion_file(self):
+        with (self.directory / 'food_portion.csv').open('a') as stream:
+            stream.write('\n')
+        with self.assertRaisesRegex(ValueError, 'SHA-256'):
+            self.run_import()
+
+    def test_local_food_must_declare_empty_portions(self):
+        own = {'id': 'own', 'name': 'Propio', 'role': 'carb', 'meals': ['lunch'], 'tags': [], 'servingGrams': 50, 'defaultGrams': 50,
+               'pairingIds': [], 'per100g': {'kcal': 1, 'protein': 1, 'carbs': 1, 'fat': 1}, 'verified': False,
+               'provenance': {'source': 'StrongerFit', 'reason': 'sin fuente'}}
+        with self.assertRaisesRegex(ValueError, 'empty portions'):
+            module.import_catalog(self.directory, self.mapping, [own], self.manifest)
+        own['portions'] = []
+        self.assertEqual(module.import_catalog(self.directory, self.mapping, [own], self.manifest)[0][-1]['portions'], [])
 
 
 if __name__ == '__main__':

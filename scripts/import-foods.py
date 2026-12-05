@@ -14,12 +14,72 @@ OUTPUT = ROOT / 'packages/nutrition-engine/src/foods.generated.ts'
 ROLES = {'protein', 'dairy', 'carb', 'veg', 'fruit', 'fat'}
 MEALS = {'breakfast', 'lunch', 'snack', 'dinner'}
 DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+# Porciones caseras: USDA publica casi todas las medidas como texto libre en `modifier` (con
+# measure_unit_id 9999, «undetermined»). Solo se traduce lo que esta tabla reconoce con certeza;
+# el resto (oz, lb, g, envases, cortes con descripciones propias) se descarta. El orden fija la
+# prioridad cuando un alimento tiene más de MAX_PORTIONS medidas.
+MAX_PORTIONS = 4
+MAX_PORTION_GRAMS = 2000
+UNDETERMINED_UNIT = '9999'
+SIZES = {'small': 'chica', 'medium': 'mediana', 'large': 'grande'}
+PORTION_RULES = [
+    (re.compile(r'^(?:small|medium|large)(?: \(.*\))?$'), lambda m: f"1 unidad {SIZES[m.group(0).split(' ')[0]]}"),
+    (re.compile(r'^cup(?: \(8 fl oz\))?$'), lambda m: '1 taza'),
+    (re.compile(r'^(?:tbsp|tablespoon)$'), lambda m: '1 cucharada'),
+    (re.compile(r'^slice(?: \(1 oz\))?$'), lambda m: '1 rebanada'),
+    (re.compile(r'^cup,? (?:sliced|slices)$'), lambda m: '1 taza en rodajas'),
+    (re.compile(r'^cup,? (?:chopped|chopped or diced)$'), lambda m: '1 taza picada'),
+    (re.compile(r'^cup,? (?:diced|cubes)$'), lambda m: '1 taza en cubos'),
+    (re.compile(r'^cup,? shredded$'), lambda m: '1 taza rallada'),
+    (re.compile(r'^fillet$'), lambda m: '1 filete'),
+    (re.compile(r'^ear, (small|medium|large)\b.*$'), lambda m: f"1 choclo {SIZES[m.group(1)]}"),
+    (re.compile(r'^head(?: \(.*\))?$'), lambda m: '1 cabeza'),
+    (re.compile(r'^leaf$'), lambda m: '1 hoja'),
+    (re.compile(r'^slice, thin$'), lambda m: '1 rebanada delgada'),
+    (re.compile(r'^tsp$'), lambda m: '1 cucharadita'),
+]
 TAGS = {'gluten', 'lactosa', 'lacteo', 'frutos-secos', 'mani', 'huevo', 'pescado', 'mariscos', 'soya', 'carne', 'animal'}
 
 
 def read_csv(path):
     with path.open(encoding='utf-8-sig', newline='') as stream:
         return list(csv.DictReader(stream))
+
+
+def translate_portion(modifier):
+    """Devuelve (prioridad, etiqueta en español) o None si la medida no se traduce con certeza."""
+    text = modifier.strip().lower()
+    for rank, (pattern, label) in enumerate(PORTION_RULES):
+        match = pattern.match(text)
+        if match:
+            return rank, label(match)
+    return None
+
+
+def build_portions(rows, wanted):
+    """Porciones por alimento: etiqueta única, máximo MAX_PORTIONS, ordenadas por gramos."""
+    found = {fid: {} for fid in wanted}
+    # Orden explícito: el resultado no depende del orden de las filas del CSV.
+    for row in sorted(rows, key=lambda r: (int(r['fdc_id']), int(r['seq_num'] or 0), int(r['id']))):
+        fid = int(row['fdc_id'])
+        if fid not in wanted or row['measure_unit_id'] != UNDETERMINED_UNIT:
+            continue
+        translated = translate_portion(row['modifier'])
+        try:
+            amount, weight = float(row['amount']), float(row['gram_weight'])
+        except ValueError:
+            continue
+        if not translated or not (math.isfinite(amount) and math.isfinite(weight)) or amount <= 0 or weight <= 0:
+            continue
+        # La etiqueta describe una unidad: «3 tbsp = 45 g» aporta 15 g por cucharada.
+        grams = round(weight / amount, 1)
+        if grams <= MAX_PORTION_GRAMS:
+            found[fid].setdefault(translated[1], (translated[0], int(grams) if grams == int(grams) else grams))
+    result = {}
+    for fid, options in found.items():
+        best = sorted(options.items(), key=lambda item: (item[1][0], item[0]))[:MAX_PORTIONS]
+        result[fid] = [{'label': label, 'grams': grams} for label, (_, grams) in sorted(best, key=lambda item: (item[1][1], item[0]))]
+    return result
 
 
 def import_catalog(directory, mapping, own, manifest):
@@ -63,6 +123,7 @@ def import_catalog(directory, mapping, own, manifest):
         # Empty is missing, never zero. Zero itself is a valid measured value.
         amount = row['amount'].strip()
         values[fid][field] = float(amount) if amount else None
+    portions = build_portions(read_csv(directory / 'food_portion.csv'), wanted)
     catalog, excluded = [], []
     for row in mapping:
         fid = row['fdcId']
@@ -79,7 +140,7 @@ def import_catalog(directory, mapping, own, manifest):
         if not isinstance(imported_at, str) or not DATE.match(imported_at):
             raise ValueError(f"{row['id']}: importedAt must be YYYY-MM-DD")
         food = {key: value for key, value in row.items() if key not in {'fdcId', 'dataset', 'usdaDescription', 'importedAt'}}
-        food.update(per100g={key: nutrients[key] for key in manifest['nutrients']}, verified=True, provenance={
+        food.update(per100g={key: nutrients[key] for key in manifest['nutrients']}, portions=portions[fid], verified=True, provenance={
             'source': 'USDA FoodData Central', 'fdcId': fid, 'dataset': 'SR Legacy',
             'version': manifest['release'], 'license': 'CC0-1.0', 'importedAt': imported_at,
         })
@@ -87,6 +148,8 @@ def import_catalog(directory, mapping, own, manifest):
     for row in own:
         if row.get('verified') is not False or row.get('provenance', {}).get('source') != 'StrongerFit' or not row['provenance'].get('reason'):
             raise ValueError('Local food must explicitly remain unverified')
+        if row.get('portions') != []:
+            raise ValueError(f"{row['id']}: local food must declare empty portions")
     catalog.extend(own)
     # Preserve original order (and initial selection) while remaining independent of CSV order.
     order = {fid: index for index, fid in enumerate(manifest['originalIds'])}

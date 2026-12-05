@@ -27,6 +27,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 3.17
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -59,6 +60,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.53,
       "fat": 14.66
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 146
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -99,7 +110,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "oats",
@@ -132,7 +144,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "walnuts",
@@ -156,6 +169,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.71,
       "fat": 65.21
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 117
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -187,6 +206,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.3,
       "fat": 1.92
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 185
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -218,6 +243,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 2.08
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -257,7 +283,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "salmon",
@@ -280,6 +307,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 12.35
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 356
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -319,7 +352,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "tuna",
@@ -342,6 +376,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 0.96
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -381,7 +416,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "eggs",
@@ -405,6 +441,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.12,
       "fat": 10.61
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 8.5
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 50
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 136
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -433,6 +483,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.13,
       "fat": 0.38
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.3
+      },
+      {
+        "label": "1 taza",
+        "grams": 198
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -461,6 +521,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 27.42,
       "fat": 2.59
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 164
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -499,7 +565,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "yogurt",
@@ -523,6 +590,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.68,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -555,6 +628,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.98,
       "fat": 5.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -587,6 +661,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.8,
       "fat": 1.98
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 246
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -627,7 +707,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "lactose-free-milk",
@@ -658,7 +739,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "lactose-free-yogurt",
@@ -689,7 +771,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "soy-drink",
@@ -711,6 +794,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.74,
       "fat": 1.61
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -741,6 +830,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.96,
       "fat": 1.8
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 262
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -771,6 +866,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.31,
       "fat": 0.96
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 262
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -806,6 +907,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 42.71,
       "fat": 3.5
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 32
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -835,6 +942,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 67.7,
       "fat": 6.52
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 81
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -863,6 +976,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 44.64,
       "fat": 2.85
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -891,6 +1005,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 81.5,
       "fat": 2.8
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -926,7 +1041,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "rice",
@@ -946,6 +1062,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.17,
       "fat": 0.28
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 158
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -974,6 +1096,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 25.58,
       "fat": 0.97
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 202
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1006,6 +1134,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 30.86,
       "fat": 0.93
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1034,6 +1163,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.01,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 125
+      },
+      {
+        "label": "1 taza",
+        "grams": 156
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 167
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 300
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1062,6 +1209,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.71,
       "fat": 0.15
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 114
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 180
+      },
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1098,7 +1263,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "broccoli",
@@ -1126,7 +1292,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "zucchini",
@@ -1154,7 +1321,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "green-beans",
@@ -1174,6 +1342,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.88,
       "fat": 0.28
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 125
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1202,6 +1376,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.58,
       "fat": 0.24
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 3
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 61
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 72
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1238,7 +1430,8 @@ export const foodCatalog: CatalogFood[] = [
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "banana",
@@ -1258,6 +1451,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 22.84,
       "fat": 0.33
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 101
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 118
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 136
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1286,6 +1497,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.81,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 109
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 149
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 182
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 223
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1314,6 +1543,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.75,
       "fat": 0.12
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 96
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 184
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1342,6 +1581,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.68,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 7
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 12
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 18
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 166
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1370,6 +1627,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.66,
       "fat": 0.52
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1400,6 +1663,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.55,
       "fat": 49.93
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 92
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1430,6 +1699,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.26,
       "fat": 49.66
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 146
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1460,6 +1735,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.98,
       "fat": 49.54
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      },
+      {
+        "label": "1 taza",
+        "grams": 258
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1488,6 +1773,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.5
+      },
+      {
+        "label": "1 taza",
+        "grams": 216
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1516,6 +1815,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.04,
       "fat": 10.9
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 3.2
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 4.4
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 8.4
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1546,6 +1859,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.71,
       "fat": 49.05
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 129
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1574,6 +1893,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 42.12,
       "fat": 30.74
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1609,6 +1929,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 43.91,
       "fat": 2.15
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1637,6 +1963,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 99.98
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1668,6 +2004,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.2,
       "fat": 1.0
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 227
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1696,6 +2038,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 80.0,
       "fat": 3.4
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 21
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1727,6 +2075,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.41,
       "fat": 0.84
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1755,6 +2104,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.32,
       "fat": 0.3
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1783,6 +2133,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.57,
       "fat": 0.51
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 149
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1811,6 +2167,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.94,
       "fat": 0.65
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 123
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1839,6 +2201,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.55,
       "fat": 0.15
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 152
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1867,6 +2235,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.56,
       "fat": 0.11
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 162
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1895,6 +2269,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.01,
       "fat": 0.16
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 140
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 152
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 177
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 227
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1923,6 +2315,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.22,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 109
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 158
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 192
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 236
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1954,6 +2364,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 4.62
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -1985,6 +2396,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 14.65
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2016,6 +2428,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 11.06
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2047,6 +2460,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 21.39
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 135
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2078,6 +2497,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.35,
       "fat": 43.27
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2113,6 +2533,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 47.07,
       "fat": 3.13
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 32
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2140,6 +2566,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 77.78,
       "fat": 4.54
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 8
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2175,6 +2607,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 43.34,
       "fat": 4.23
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2206,6 +2639,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.93,
       "fat": 5.8
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2238,6 +2672,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.7,
       "fat": 21.6
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2270,6 +2718,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.4,
       "fat": 5.1
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 108
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2298,6 +2760,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.54,
       "fat": 0.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2326,6 +2789,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 63.88,
       "fat": 0.38
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2354,6 +2818,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.3,
       "fat": 0.1
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2382,6 +2847,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 79.32,
       "fat": 0.25
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2410,6 +2876,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.13,
       "fat": 0.11
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2438,6 +2905,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 74.97,
       "fat": 0.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2466,6 +2934,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.02,
       "fat": 0.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2494,6 +2963,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.06,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 109
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 158
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 212
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 260
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2522,6 +3009,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.61,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 109
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 144
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 167
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 206
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2550,6 +3055,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.55,
       "fat": 0.81
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2578,6 +3084,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.79,
       "fat": 0.28
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2606,6 +3113,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 29.15,
       "fat": 0.08
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 137
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2637,6 +3150,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.63
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2668,6 +3182,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 3.51
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2699,6 +3214,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.08
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2730,6 +3246,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 21.39
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2758,6 +3275,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.95,
       "fat": 0.34
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2786,6 +3304,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.88,
       "fat": 0.12
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 134
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2814,6 +3338,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.11,
       "fat": 0.22
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2842,6 +3372,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 19.3,
       "fat": 0.67
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 165
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2870,6 +3406,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.5,
       "fat": 0.7
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 50
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2898,6 +3440,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.63,
       "fat": 0.11
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 104
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2926,6 +3474,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.35,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 50
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 513
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2954,6 +3512,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.42,
       "fat": 1.49
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 21
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -2982,6 +3546,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.62,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 104
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3010,6 +3580,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.23,
       "fat": 0.22
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 5
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 163
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3038,6 +3618,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.26,
       "fat": 0.22
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 28
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 309
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3066,6 +3656,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.3,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 72
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3094,6 +3690,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.39,
       "fat": 0.22
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3122,6 +3719,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.5,
       "fat": 0.1
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3150,6 +3748,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.9,
       "fat": 0.07
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3178,6 +3777,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.63,
       "fat": 0.39
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 10
+      },
+      {
+        "label": "1 taza",
+        "grams": 30
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3206,6 +3815,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.75,
       "fat": 0.26
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3234,6 +3849,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.12,
       "fat": 0.05
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 133
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3264,6 +3885,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 17.72,
       "fat": 0.14
     },
+    "portions": [
+      {
+        "label": "1 unidad mediana",
+        "grams": 151
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3292,6 +3919,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 34.6,
       "fat": 0.11
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3320,6 +3953,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.71,
       "fat": 1.41
     },
+    "portions": [
+      {
+        "label": "1 choclo chica",
+        "grams": 89
+      },
+      {
+        "label": "1 choclo mediana",
+        "grams": 103
+      },
+      {
+        "label": "1 choclo grande",
+        "grams": 116
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3348,6 +3995,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.57,
       "fat": 12.75
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 106
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3380,6 +4033,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 16.81,
       "fat": 4.22
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 210
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3408,6 +4067,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.09,
       "fat": 0.41
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 15
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 86
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 148
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3438,6 +4111,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.82,
       "fat": 55.5
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3469,6 +4152,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.32
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3500,6 +4184,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 41.98
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3531,6 +4216,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.13,
       "fat": 5.26
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 68
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3562,6 +4253,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.79
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3593,6 +4285,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 3.77
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3624,6 +4317,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 17.78
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3654,6 +4348,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.67,
       "fat": 1.0
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 174
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3682,6 +4382,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 64.16,
       "fat": 6.07
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3712,6 +4418,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.51,
       "fat": 0.83
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 195
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3740,6 +4452,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 79.95,
       "fat": 0.66
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 185
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3770,6 +4488,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 27.91,
       "fat": 0.73
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3802,6 +4526,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.54,
       "fat": 1.74
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3832,6 +4557,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.44,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 114
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3864,6 +4595,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 30.07,
       "fat": 1.71
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3896,6 +4628,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 26.15,
       "fat": 0.63
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3928,6 +4666,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 25.16,
       "fat": 2.07
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3958,6 +4702,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.59,
       "fat": 0.21
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 186
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -3988,6 +4738,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.73,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 205
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4016,6 +4772,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.16,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4046,6 +4808,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.84,
       "fat": 15.32
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4074,6 +4837,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.4,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4102,6 +4871,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.34,
       "fat": 0.31
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 76
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 88
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 120
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4130,6 +4913,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.38,
       "fat": 0.7
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 236
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4158,6 +4947,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.23,
       "fat": 0.14
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 140
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 148
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 178
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 230
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4186,6 +4993,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.12,
       "fat": 0.12
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4214,6 +5022,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.7,
       "fat": 1.17
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4242,6 +5051,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.64,
       "fat": 0.32
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4270,6 +5085,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.56,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 136
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4298,6 +5119,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.96,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 170
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4326,6 +5153,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.51,
       "fat": 0.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4354,6 +5182,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.34,
       "fat": 1.22
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 164
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4382,6 +5216,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.16,
       "fat": 0.16
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 7
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 158
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 201
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 280
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4410,6 +5262,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.88,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 82
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4438,6 +5296,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.73,
       "fat": 0.23
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4466,6 +5325,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.3,
       "fat": 1.21
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 118
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4494,6 +5359,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.15,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 6
+      },
+      {
+        "label": "1 taza",
+        "grams": 89
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4522,6 +5397,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.29,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 47
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 626
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4550,6 +5435,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.97,
       "fat": 0.14
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 72
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4578,6 +5469,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.87,
       "fat": 0.15
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 36
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 360
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4606,6 +5507,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.26,
       "fat": 0.34
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 6
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 10
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 18
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 23
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4634,6 +5553,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.29,
       "fat": 0.47
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 9.8
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4662,6 +5587,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.09,
       "fat": 0.29
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 7
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 12
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 16
+      },
+      {
+        "label": "1 taza",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4690,6 +5633,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.87,
       "fat": 0.35
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 86
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4718,6 +5667,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.4,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 1
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 2
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 4.5
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 9
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4750,6 +5717,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.05,
       "fat": 6.4
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4778,6 +5751,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.8,
       "fat": 0.87
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 190
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4806,6 +5785,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.11,
       "fat": 0.32
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 9.9
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 118
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 196
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 323
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4834,6 +5831,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.69,
       "fat": 0.36
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4862,6 +5865,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.58,
       "fat": 0.14
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 205
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4890,6 +5899,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.69,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4918,6 +5933,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.49,
       "fat": 0.09
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 205
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4946,6 +5967,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.32,
       "fat": 0.21
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -4974,6 +5996,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.3,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 87
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5002,6 +6030,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.65,
       "fat": 0.66
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 2
+      },
+      {
+        "label": "1 taza",
+        "grams": 20
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5032,6 +6070,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.88,
       "fat": 42.16
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5063,6 +6102,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.24
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5094,6 +6134,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.52
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5124,6 +6165,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.22,
       "fat": 0.16
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5152,6 +6194,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.26,
       "fat": 0.88
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 165
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5180,6 +6228,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 76.25,
       "fat": 3.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 185
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5208,6 +6262,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 26.05,
       "fat": 0.37
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 158
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5238,6 +6298,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.09,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 174
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5270,6 +6336,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 24.93,
       "fat": 1.05
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5300,6 +6367,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 74.67,
       "fat": 1.51
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5330,6 +6398,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 30.86,
       "fat": 0.93
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5360,6 +6429,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 26.05,
       "fat": 0.37
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 158
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5392,6 +6467,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 19.0,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5420,6 +6501,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.98,
       "fat": 0.38
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5448,6 +6530,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.09,
       "fat": 0.14
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5476,6 +6559,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.55,
       "fat": 0.32
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 129
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 142
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 143
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5504,6 +6605,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.54,
       "fat": 0.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5532,6 +6634,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.82,
       "fat": 0.26
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5560,6 +6663,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.54,
       "fat": 0.25
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 130
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 150
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 154
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5588,6 +6709,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.57,
       "fat": 0.03
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5616,6 +6743,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 61.33,
       "fat": 0.76
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5644,6 +6772,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.94,
       "fat": 0.07
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5672,6 +6801,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.59,
       "fat": 0.19
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5700,6 +6830,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.42,
       "fat": 0.28
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 165
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5728,6 +6864,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.97,
       "fat": 0.22
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5756,6 +6893,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.45,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 135
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5784,6 +6927,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.21,
       "fat": 0.14
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 8
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 157
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 170
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 195
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5812,6 +6973,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.18,
       "fat": 0.41
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5840,6 +7007,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.35,
       "fat": 0.12
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 184
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5868,6 +7041,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.1,
       "fat": 0.5
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5896,6 +7075,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.8,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 15
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 70
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 89
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5924,6 +7117,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.51,
       "fat": 0.06
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 150
+      },
+      {
+        "label": "1 cabeza",
+        "grams": 1262
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5952,6 +7155,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.37,
       "fat": 0.16
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 23
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 70
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 89
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -5980,6 +7197,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.94,
       "fat": 0.09
     },
+    "portions": [
+      {
+        "label": "1 hoja",
+        "grams": 22
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6008,6 +7235,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.23,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 76
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6036,6 +7269,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.73,
       "fat": 0.68
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 146
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6064,6 +7303,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.97,
       "fat": 0.28
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6092,6 +7332,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.97,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 7.5
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 101
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6120,6 +7370,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.0,
       "fat": 0.16
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6148,6 +7404,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.74,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 36
+      },
+      {
+        "label": "1 hoja",
+        "grams": 48
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6176,6 +7442,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.7,
       "fat": 1.35
     },
+    "portions": [
+      {
+        "label": "1 choclo chica",
+        "grams": 73
+      },
+      {
+        "label": "1 choclo mediana",
+        "grams": 102
+      },
+      {
+        "label": "1 choclo grande",
+        "grams": 143
+      },
+      {
+        "label": "1 taza",
+        "grams": 145
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6206,6 +7490,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.98,
       "fat": 1.5
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6234,6 +7519,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.34,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 110
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6262,6 +7565,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.15,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 94
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 128
+      },
+      {
+        "label": "1 taza",
+        "grams": 210
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6290,6 +7611,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.86,
       "fat": 10.8
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 87
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6318,6 +7645,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.34,
       "fat": 0.19
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 5
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 15
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 25
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 100
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6346,6 +7691,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.26,
       "fat": 0.27
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6374,6 +7725,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 17.49,
       "fat": 0.09
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6402,6 +7759,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.01,
       "fat": 0.11
     },
+    "portions": [
+      {
+        "label": "1 unidad mediana",
+        "grams": 123
+      },
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6430,6 +7797,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.31,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6458,6 +7831,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.06,
       "fat": 0.08
     },
+    "portions": [
+      {
+        "label": "1 taza en cubos",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6488,6 +7867,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.15,
       "fat": 0.13
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6516,6 +7896,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.58,
       "fat": 0.35
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6544,6 +7930,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.03,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 9.3
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 74
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 119
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 164
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6572,6 +7976,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.7,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 11.6
+      },
+      {
+        "label": "1 taza picada",
+        "grams": 136
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6600,6 +8014,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.47,
       "fat": 0.25
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 82
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 111
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 164
+      },
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6630,6 +8062,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.45,
       "fat": 49.67
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 9
+      },
+      {
+        "label": "1 taza",
+        "grams": 144
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6660,6 +8102,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 25.74,
       "fat": 48.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6690,6 +8133,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.32,
       "fat": 55.2
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6720,6 +8169,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.01,
       "fat": 52.54
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6750,6 +8200,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 30.19,
       "fat": 43.85
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6780,6 +8231,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 27.57,
       "fat": 49.41
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6810,6 +8267,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.23,
       "fat": 33.49
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 80
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 397
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6840,6 +8307,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.65,
       "fat": 64.53
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6867,6 +8335,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.71,
       "fat": 0.2
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6897,6 +8375,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.82,
       "fat": 75.77
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6927,6 +8406,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.86,
       "fat": 71.97
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 109
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6957,6 +8442,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 27.17,
       "fat": 45.32
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 123
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -6987,6 +8478,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.28,
       "fat": 45.82
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 123
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7017,6 +8514,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.19,
       "fat": 53.76
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7046,6 +8549,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 52.96,
       "fat": 2.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 143
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7074,6 +8583,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 80.1,
       "fat": 3.5
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7104,6 +8614,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 28.22,
       "fat": 0.44
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 157
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7134,6 +8650,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.58,
       "fat": 0.24
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 8.4
+      },
+      {
+        "label": "1 taza",
+        "grams": 182
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7162,6 +8688,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.64,
       "fat": 0.37
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 91
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7190,6 +8722,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.1,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 70
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7218,6 +8756,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.22,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 9.7
+      },
+      {
+        "label": "1 taza en rodajas",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7246,6 +8794,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.11,
       "fat": 0.45
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7274,6 +8823,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.75,
       "fat": 0.22
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7302,6 +8852,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.13,
       "fat": 0.08
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 175
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7330,6 +8886,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.45,
       "fat": 0.4
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 145
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7358,6 +8920,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.63,
       "fat": 0.22
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7386,6 +8954,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.64,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 9.3
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 74
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 119
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 164
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7414,6 +9000,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.7,
       "fat": 0.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7444,6 +9031,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.13,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 156
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7472,6 +9065,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.89,
       "fat": 0.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7500,6 +9094,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.43,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 15
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 61
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 122
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 183
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7528,6 +9140,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.35,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 9.9
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 118
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 196
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 323
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7556,6 +9186,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.31,
       "fat": 0.31
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7586,6 +9222,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.71,
       "fat": 49.05
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 118
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7616,6 +9258,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 20.0,
       "fat": 51.46
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7646,6 +9294,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 24.07,
       "fat": 49.8
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 128
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7676,6 +9330,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.74,
       "fat": 67.1
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7706,6 +9361,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 32.69,
       "fat": 46.35
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 8.6
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7736,6 +9397,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 16.7,
       "fat": 60.75
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 115
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7766,6 +9433,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 17.6,
       "fat": 62.4
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7797,6 +9465,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 22.42,
       "fat": 53.5
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 131
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7828,6 +9502,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.48
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7859,6 +9534,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 3.9
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7889,6 +9565,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.69,
       "fat": 1.58
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 246
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7919,6 +9601,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 19.94,
       "fat": 0.62
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 168
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7951,6 +9639,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.68,
       "fat": 30.28
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -7983,6 +9685,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.4,
       "fat": 22.14
     },
+    "portions": [
+      {
+        "label": "1 taza rallada",
+        "grams": 112
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8015,6 +9723,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.77,
       "fat": 15.92
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8047,6 +9756,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.22,
       "fat": 25.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8079,6 +9789,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.57,
       "fat": 28.2
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8111,6 +9835,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.14,
       "fat": 26.62
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8143,6 +9877,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.27,
       "fat": 10.18
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8175,6 +9915,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.66,
       "fat": 19.1
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8207,6 +9957,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.84,
       "fat": 36.08
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8239,6 +9995,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.99,
       "fat": 0.97
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8271,6 +10033,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.79,
       "fat": 1.07
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8303,6 +10071,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 38.42,
       "fat": 26.71
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 128
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8335,6 +10109,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 51.98,
       "fat": 0.77
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 4.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8367,6 +10151,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.15,
       "fat": 1.11
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8399,6 +10189,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.04,
       "fat": 1.55
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8431,6 +10227,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.8,
       "fat": 1.25
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8463,6 +10265,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.6,
       "fat": 0.39
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8495,6 +10298,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.07,
       "fat": 0.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8527,6 +10331,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.37,
       "fat": 0.18
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8559,6 +10364,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.94,
       "fat": 1.92
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8591,6 +10397,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.77,
       "fat": 1.02
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8623,6 +10435,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 17.04,
       "fat": 0.0
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8651,6 +10469,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8679,6 +10511,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8707,6 +10553,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8735,6 +10595,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8766,6 +10640,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.87,
       "fat": 6.51
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8797,6 +10672,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.78
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8828,6 +10709,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.04
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8860,6 +10742,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.22,
       "fat": 27.44
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8892,6 +10775,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.36,
       "fat": 32.34
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 108
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8924,6 +10821,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.58,
       "fat": 19.78
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8956,6 +10867,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.12,
       "fat": 30.04
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -8988,6 +10913,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.14,
       "fat": 7.91
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9020,6 +10951,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.44,
       "fat": 30.99
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 108
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9052,6 +10997,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.63,
       "fat": 19.35
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12
+      },
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9084,6 +11039,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.8,
       "fat": 3.25
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9116,6 +11081,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.8,
       "fat": 1.98
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9148,6 +11119,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.45,
       "fat": 4.14
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9180,6 +11157,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.66,
       "fat": 3.25
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9212,6 +11195,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.72,
       "fat": 9.51
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 38
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 44
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 50
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9244,6 +11241,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.7,
       "fat": 31.79
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9276,6 +11287,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.29,
       "fat": 2.57
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9307,6 +11324,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.8
+      },
+      {
+        "label": "1 taza",
+        "grams": 205
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9337,6 +11364,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.5
+      },
+      {
+        "label": "1 taza",
+        "grams": 216
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9367,6 +11408,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9397,6 +11452,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 99.06
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 13.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9428,6 +11497,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 13.6
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9459,6 +11534,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 3.57
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9490,6 +11571,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.41
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9521,6 +11603,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.96,
       "fat": 26.28
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9552,6 +11635,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 53.88,
       "fat": 24.31
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 122
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9582,6 +11671,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.76,
       "fat": 0.46
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      },
+      {
+        "label": "1 taza",
+        "grams": 257
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9612,6 +11711,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.92,
       "fat": 0.34
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.9
+      },
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9642,6 +11751,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.67,
       "fat": 1.36
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9670,6 +11780,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.76,
       "fat": 0.13
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 110
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 132
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 161
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 216
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9698,6 +11826,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.27,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9726,6 +11860,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.12,
       "fat": 0.39
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 165
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9756,6 +11896,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.64,
       "fat": 15.41
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9784,6 +11925,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.67,
       "fat": 0.43
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9812,6 +11954,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.49,
       "fat": 0.33
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 148
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9840,6 +11988,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 16.01,
       "fat": 0.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9868,6 +12017,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 82.8,
       "fat": 1.09
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9896,6 +12051,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 75.03,
       "fat": 0.39
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 147
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9927,6 +12088,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.94
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9958,6 +12120,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 12.04
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -9989,6 +12152,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 15.94
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10024,6 +12188,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 33.88,
       "fat": 0.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10052,6 +12217,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.17,
       "fat": 0.97
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10083,6 +12249,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 0.86
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 180
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10114,6 +12286,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.52,
       "fat": 1.7
     },
+    "portions": [
+      {
+        "label": "1 unidad grande",
+        "grams": 5.5
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10145,6 +12323,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 1.36
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 128
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10176,6 +12360,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.13,
       "fat": 1.95
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 9.5
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10207,6 +12397,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.9,
       "fat": 1.59
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10238,6 +12434,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.72,
       "fat": 1.71
     },
+    "portions": [
+      {
+        "label": "1 unidad mediana",
+        "grams": 14
+      },
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10270,6 +12476,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 4.32
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10301,6 +12508,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 0.82
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10332,6 +12540,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 10.12
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 176
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10363,6 +12577,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 13.38
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 308
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10394,6 +12614,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.28
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10425,6 +12651,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.47
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 62
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10456,6 +12688,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 0.59
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10487,6 +12720,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.95,
       "fat": 1.24
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10518,6 +12752,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.12,
       "fat": 1.94
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10549,6 +12784,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.49,
       "fat": 24.59
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10581,6 +12817,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.45,
       "fat": 27.68
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 144
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10613,6 +12855,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.38,
       "fat": 4.3
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10645,6 +12888,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.76,
       "fat": 2.27
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10677,6 +12921,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.73,
       "fat": 0.17
     },
+    "portions": [
+      {
+        "label": "1 unidad grande",
+        "grams": 33
+      },
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10709,6 +12963,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.59,
       "fat": 26.54
     },
+    "portions": [
+      {
+        "label": "1 unidad grande",
+        "grams": 17
+      },
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10743,6 +13007,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.64,
       "fat": 11.66
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 61
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10776,6 +13050,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.71,
       "fat": 9.47
     },
+    "portions": [
+      {
+        "label": "1 unidad grande",
+        "grams": 50
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10811,6 +13091,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.61,
       "fat": 10.98
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 13.7
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 61
+      },
+      {
+        "label": "1 taza",
+        "grams": 220
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10843,6 +13137,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.78,
       "fat": 3.27
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 244
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10871,6 +13175,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 14
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10899,6 +13217,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 14
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10927,6 +13259,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.75,
       "fat": 80.17
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 227
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10958,6 +13300,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.7
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -10989,6 +13332,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.71
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 160
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11020,6 +13369,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.8
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11051,6 +13401,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11082,6 +13433,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.79
     },
+    "portions": [
+      {
+        "label": "1 taza picada",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11113,6 +13470,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.13
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11141,6 +13499,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 63.35,
       "fat": 1.06
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12
+      },
+      {
+        "label": "1 taza",
+        "grams": 192
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11169,6 +13537,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.88,
       "fat": 2.92
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 166
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11197,6 +13571,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 61.63,
       "fat": 3.89
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 196
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11225,6 +13605,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.1,
       "fat": 0.39
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 196
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11255,6 +13645,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 16.13,
       "fat": 49.24
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 146
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11285,6 +13681,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.28,
       "fat": 1.75
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11315,6 +13717,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.92,
       "fat": 1.47
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11347,6 +13755,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.62,
       "fat": 11.38
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11377,6 +13786,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.57,
       "fat": 49.94
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 16
+      },
+      {
+        "label": "1 taza",
+        "grams": 258
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11409,6 +13828,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.78,
       "fat": 8.72
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 252
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11441,6 +13866,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.87,
       "fat": 4.78
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11472,6 +13903,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.73
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11503,6 +13935,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.05
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11534,6 +13967,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 11.4
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11569,6 +14003,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 49.5,
       "fat": 3.9
     },
+    "portions": [
+      {
+        "label": "1 rebanada delgada",
+        "grams": 20
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 25
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11604,6 +14048,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 51.88,
       "fat": 2.42
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 139
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11639,6 +14089,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 48.5,
       "fat": 4.4
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 27
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11674,6 +14130,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 48.3,
       "fat": 3.3
     },
+    "portions": [
+      {
+        "label": "1 rebanada delgada",
+        "grams": 25
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11709,6 +14171,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 51.16,
       "fat": 4.07
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 25
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11739,6 +14207,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 74.05,
       "fat": 8.64
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11774,6 +14243,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 52.04,
       "fat": 6.47
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11809,6 +14279,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 51.1,
       "fat": 4.7
     },
+    "portions": [
+      {
+        "label": "1 unidad mediana",
+        "grams": 36
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11844,6 +14320,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 50.2,
       "fat": 4.3
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11879,6 +14356,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 50.12,
       "fat": 3.91
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11910,6 +14388,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 11.6
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11941,6 +14420,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 6.55,
       "fat": 13.1
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 13
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -11972,6 +14457,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.6,
       "fat": 33.72
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12003,6 +14489,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.2,
       "fat": 3.77
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 16
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12031,6 +14523,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 19.18,
       "fat": 0.3
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 40
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 64
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12059,6 +14565,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.08,
       "fat": 0.1
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 200
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 256
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 332
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12087,6 +14607,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.2,
       "fat": 0.7
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12115,6 +14641,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 14.32,
       "fat": 0.95
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 165
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12145,6 +14677,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 38.05,
       "fat": 1.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12177,6 +14710,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.06,
       "fat": 81.11
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 227
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12209,6 +14752,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.37,
       "fat": 33.31
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      },
+      {
+        "label": "1 taza rallada",
+        "grams": 113
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 132
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12241,6 +14798,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.72,
       "fat": 1.02
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12273,6 +14831,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 5.52,
       "fat": 34.44
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.5
+      },
+      {
+        "label": "1 taza",
+        "grams": 232
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12305,6 +14873,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 1.43,
       "fat": 28.57
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12337,6 +14906,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.88,
       "fat": 21.49
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12370,6 +14940,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.83,
       "fat": 14.84
     },
+    "portions": [
+      {
+        "label": "1 unidad grande",
+        "grams": 46
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12402,6 +14978,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.06,
       "fat": 81.11
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 227
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12434,6 +15020,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.86,
       "fat": 0.18
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12466,6 +15058,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 21.08
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12494,6 +15087,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 100.0
     },
+    "portions": [
+      {
+        "label": "1 cucharadita",
+        "grams": 4.5
+      },
+      {
+        "label": "1 cucharada",
+        "grams": 14
+      },
+      {
+        "label": "1 taza",
+        "grams": 218
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12525,6 +15132,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 10.15
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12556,6 +15164,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.99
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12587,6 +15196,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 14.71
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12618,6 +15228,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 16.87
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12649,6 +15260,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.89
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 225
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12680,6 +15297,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.32
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 146
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12711,6 +15334,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 1.18
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 60
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12742,6 +15371,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 5.57
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 310
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12773,6 +15408,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.93
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12804,6 +15440,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.21
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12835,6 +15472,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 8.23
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 143
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12866,6 +15509,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.18
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 79
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12897,6 +15546,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.38
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 71
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12925,6 +15580,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 62.36,
       "fat": 1.42
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.1
+      },
+      {
+        "label": "1 taza",
+        "grams": 194
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12953,6 +15618,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 23.71,
       "fat": 0.54
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 172
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -12981,6 +15652,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 24.46,
       "fat": 0.46
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 177
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13009,6 +15686,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 61.29,
       "fat": 1.06
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 184
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13037,6 +15724,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 26.05,
       "fat": 0.62
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 182
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13065,6 +15758,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 19.65,
       "fat": 0.4
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13093,6 +15792,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 62.95,
       "fat": 6.04
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12.5
+      },
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13121,6 +15830,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 22.53,
       "fat": 2.77
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13152,6 +15862,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.78,
       "fat": 25.1
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13183,6 +15894,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.63,
       "fat": 8.8
     },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 28
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13213,6 +15930,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 49.6,
       "fat": 10.7
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 113
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13243,6 +15966,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.0,
       "fat": 1.52
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 14.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 234
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13271,6 +16004,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 89.8,
       "fat": 0.5
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 14
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13301,6 +16040,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 79.6,
       "fat": 1.2
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 12
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13329,6 +16074,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 13.64,
       "fat": 0.36
     },
+    "portions": [
+      {
+        "label": "1 taza en rodajas",
+        "grams": 171
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13357,6 +16108,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.3,
       "fat": 0.13
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13385,6 +16142,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 62.64,
       "fat": 0.51
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13413,6 +16171,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.61,
       "fat": 0.49
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 144
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13441,6 +16205,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.17,
       "fat": 0.64
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13469,6 +16234,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 17.71,
       "fat": 0.68
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13497,6 +16263,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 12.18,
       "fat": 0.3
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13525,6 +16292,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.38,
       "fat": 0.41
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 112
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13556,6 +16329,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 14.02
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13587,6 +16361,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 7.36
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13617,6 +16392,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 45.89,
       "fat": 9.76
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13648,6 +16424,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 9.71
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13679,6 +16456,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 2.37
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 127
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13710,6 +16493,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 1.54
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13741,6 +16525,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.91,
       "fat": 1.01
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 5
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 6
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 7
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13772,6 +16570,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.57,
       "fat": 0.96
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 9
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 14.5
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 20
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13803,6 +16615,24 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.69,
       "fat": 2.24
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 10
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 16
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 20
+      },
+      {
+        "label": "1 taza",
+        "grams": 150
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13834,6 +16664,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 7.39,
       "fat": 4.48
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13865,6 +16696,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 2.2,
       "fat": 1.04
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13896,6 +16728,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.18,
       "fat": 0.49
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13927,6 +16760,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 3.08,
       "fat": 1.38
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13958,6 +16792,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 4.4,
       "fat": 2.08
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -13990,6 +16825,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 8.36,
       "fat": 8.97
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 10.7
+      },
+      {
+        "label": "1 taza",
+        "grams": 172
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14018,6 +16863,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.49,
       "fat": 1.05
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14047,6 +16893,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.0,
       "fat": 17.82
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 246
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14077,6 +16933,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 9.95,
       "fat": 1.53
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 243
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14105,6 +16967,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 63.87,
       "fat": 0.93
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 149
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14133,6 +17001,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 11.86,
       "fat": 0.01
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 237
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14161,6 +17035,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 10.66,
       "fat": 0.14
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14189,6 +17064,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 18.1,
       "fat": 0.16
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 151
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14220,6 +17101,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.06,
       "fat": 8.01
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14255,6 +17137,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 55.7,
       "fat": 1.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14290,6 +17173,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 55.89,
       "fat": 1.71
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14325,6 +17209,20 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 49.42,
       "fat": 3.33
     },
+    "portions": [
+      {
+        "label": "1 rebanada delgada",
+        "grams": 20
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 29
+      },
+      {
+        "label": "1 taza en cubos",
+        "grams": 35
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14355,6 +17253,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 76.6,
       "fat": 3.2
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14388,6 +17287,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 45.8,
       "fat": 21.0
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14418,6 +17318,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 49.38,
       "fat": 7.99
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14449,6 +17350,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 6.3
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 190
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14480,6 +17387,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 11.45
     },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 12
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14511,6 +17424,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.54,
       "fat": 10.45
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 89
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14542,6 +17461,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 2.97
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14573,6 +17493,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 1.69
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 72
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14604,6 +17530,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 13.42
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 396
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14635,6 +17567,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 0.0,
       "fat": 2.65
     },
+    "portions": [
+      {
+        "label": "1 filete",
+        "grams": 87
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14663,6 +17601,12 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 21.09,
       "fat": 0.45
     },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 177
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14691,6 +17635,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 22.8,
       "fat": 0.5
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 11
+      },
+      {
+        "label": "1 taza",
+        "grams": 177
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14719,6 +17673,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 62.55,
       "fat": 1.23
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 12
+      },
+      {
+        "label": "1 taza",
+        "grams": 193
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14747,6 +17711,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 26.22,
       "fat": 0.65
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 10.6
+      },
+      {
+        "label": "1 taza",
+        "grams": 171
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14775,6 +17749,16 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 25.09,
       "fat": 0.35
     },
+    "portions": [
+      {
+        "label": "1 cucharada",
+        "grams": 11.2
+      },
+      {
+        "label": "1 taza",
+        "grams": 179
+      }
+    ],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",
@@ -14805,6 +17789,7 @@ export const foodCatalog: CatalogFood[] = [
       "carbs": 15.26,
       "fat": 52.5
     },
+    "portions": [],
     "verified": true,
     "provenance": {
       "source": "USDA FoodData Central",

@@ -29,7 +29,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "oats",
@@ -62,7 +63,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "beef",
@@ -93,7 +95,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "hake",
@@ -124,7 +127,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "shrimp",
@@ -155,7 +159,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "tofu",
@@ -185,7 +190,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "fresh-cheese",
@@ -217,7 +223,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "lactose-free-milk",
@@ -248,7 +255,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "lactose-free-yogurt",
@@ -279,7 +287,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "quinoa-flakes",
@@ -306,7 +315,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "salad",
@@ -334,7 +344,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "broccoli",
@@ -362,7 +373,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "zucchini",
@@ -390,7 +402,8 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   },
   {
     "id": "spinach",
@@ -418,6 +431,7 @@
       "license": "Sin fuente original documentada",
       "importedAt": "2026-11-09",
       "reason": "Sin equivalente fiel de alimento y preparación en SR Legacy 2018-04 ni Foundation 2026-10-29."
-    }
+    },
+    "portions": []
   }
 ]

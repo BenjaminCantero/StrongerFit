@@ -45,7 +45,8 @@ function FoodEntryPanel({ foods, initial, onExit, onSave }: Props) {
         <FoodSummary food={food} />
         <QuantityCard food={food} draft={draft} onMode={(mode) => send({ type: 'set-mode', mode })}
           onQuantity={(value) => send({ type: 'set-quantity', value })} onKey={(key) => send({ type: 'key', key })}
-          onAdjust={(delta) => send({ type: 'adjust-grams', delta })} onReset={() => send({ type: 'reset-quantity' })} />
+          onAdjust={(delta) => send({ type: 'adjust-grams', delta })} onReset={() => send({ type: 'reset-quantity' })}
+          onPortion={(grams) => send({ type: 'set-grams', grams })} />
         <NutrientBreakdown nutrients={totals} meal={draft.meal} />
         <Card style={styles.note}>
           <Ionicons name="information-circle-outline" size={20} color={colors.muted} />

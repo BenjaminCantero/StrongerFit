@@ -43,6 +43,22 @@ describe('cantidad y nutrientes', () => {
     expect(foodEntryReducer(state, { type: 'reset-quantity' }).draft.grams).toBe(150);
   });
 
+  it('una medida casera fija los gramos exactos, respeta el modo y la cantidad sigue editable', () => {
+    let state = foodEntryReducer(initial(), { type: 'set-grams', grams: 240 });
+    expect(state.draft).toMatchObject({ grams: 240, quantity: '240', mode: 'grams' });
+    state = foodEntryReducer(state, { type: 'key', key: '5' });
+    expect(state.draft.grams).toBe(2405);
+    state = foodEntryReducer(foodEntryReducer(initial(), { type: 'set-mode', mode: 'portions' }), { type: 'set-grams', grams: 75 });
+    expect(state.draft).toMatchObject({ grams: 75, quantity: '0,625' });
+    expect(foodEntryReducer(state, { type: 'adjust-grams', delta: 10 }).draft.grams).toBe(85);
+    for (const grams of [0, -5, Number.NaN, Number.POSITIVE_INFINITY]) expect(foodEntryReducer(initial(), { type: 'set-grams', grams })).toEqual(initial());
+  });
+
+  it('el catálogo del formulario expone las medidas caseras de los alimentos con USDA food_portion', () => {
+    const apple = foodsPreview.find((food) => food.id === 'apple');
+    expect(apple?.portions?.some((portion) => portion.label === '1 unidad mediana')).toBe(true);
+  });
+
   it('acepta decimales locales y rechaza entradas vacías, negativas o no finitas', () => {
     expect(parseGrams('1,5', 'portions', 120)).toBe(180);
     expect(parseGrams('1.5', 'portions', 120)).toBe(180);

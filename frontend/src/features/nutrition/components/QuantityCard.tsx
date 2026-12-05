@@ -14,9 +14,10 @@ type Props = {
   onKey: (key: string) => void;
   onAdjust: (delta: number) => void;
   onReset: () => void;
+  onPortion: (grams: number) => void;
 };
 
-export function QuantityCard({ food, draft, onMode, onQuantity, onKey, onAdjust, onReset }: Props) {
+export function QuantityCard({ food, draft, onMode, onQuantity, onKey, onAdjust, onReset, onPortion }: Props) {
   return (
     <Card style={styles.card}>
       <View style={styles.top}>
@@ -46,6 +47,17 @@ export function QuantityCard({ food, draft, onMode, onQuantity, onKey, onAdjust,
       <AppText variant="caption" tone="muted" style={styles.center}>
         {draft.grams !== null && draft.grams > 0 ? `Equivale a ${formatGrams(draft.grams)} g` : 'Usa una cantidad mayor que 0, con hasta 6 decimales.'}
       </AppText>
+      {!!food.portions?.length && (
+        <View style={styles.portions} accessibilityLabel="Medidas caseras">
+          {food.portions.map((portion) => (
+            <AppPressable key={portion.label} accessibilityRole="button" accessibilityLabel={`${portion.label}, ${formatGrams(portion.grams)} gramos`}
+              accessibilityState={{ selected: draft.grams === portion.grams }} onPress={() => onPortion(portion.grams)}
+              style={({ pressed }) => [styles.chip, draft.grams === portion.grams && styles.standard, pressed && styles.pressed]}>
+              <AppText variant="label" style={styles.center}>{`${portion.label} · ${formatGrams(portion.grams)} g`}</AppText>
+            </AppPressable>
+          ))}
+        </View>
+      )}
       <View style={styles.steps}>
         {[-25, -10, 0, 10, 25].map((delta) => (
           <AppPressable key={delta} accessibilityRole="button"
@@ -79,6 +91,8 @@ const styles = StyleSheet.create({
   amount: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'center', gap: spacing.sm },
   input: { width: 150, minHeight: 74, fontFamily: fontFamily.heading, fontSize: 48, color: colors.ink, textAlign: 'right', paddingVertical: spacing.sm },
   longInput: { fontSize: 30 },
+  portions: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
+  chip: { minHeight: layout.touchTarget, justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.sm, backgroundColor: colors.surfaceLow },
   steps: { flexDirection: 'row', gap: spacing.xs },
   step: { flex: 1, minWidth: layout.touchTarget, minHeight: layout.touchTarget, alignItems: 'center', justifyContent: 'center', borderRadius: radius.sm, backgroundColor: colors.surfaceLow },
   standard: { backgroundColor: colors.brandSoft },

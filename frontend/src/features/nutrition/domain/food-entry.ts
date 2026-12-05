@@ -1,4 +1,4 @@
-import type { FoodProvenance } from '@strongerfit/nutrition-engine';
+import type { FoodPortion, FoodProvenance } from '@strongerfit/nutrition-engine';
 
 export type Nutrients = { kcal: number; protein: number; carbs: number; fat: number };
 export type MealId = 'breakfast' | 'lunch' | 'snack' | 'dinner';
@@ -12,6 +12,7 @@ export type Food = {
   servingGrams: number;
   defaultGrams: number;
   pairingIds: string[];
+  portions?: readonly FoodPortion[];
   provenance?: FoodProvenance;
   verified?: boolean;
 };
@@ -43,6 +44,7 @@ export type FoodEntryAction =
   | { type: 'key'; key: string }
   | { type: 'adjust-grams'; delta: number }
   | { type: 'reset-quantity' }
+  | { type: 'set-grams'; grams: number }
   | { type: 'toggle-side'; foodId: string }
   | { type: 'confirm' }
   | { type: 'start-new' };
@@ -139,6 +141,8 @@ export function foodEntryReducer(state: FoodEntryState, action: FoodEntryAction)
         quantity: draft.grams === null ? draft.quantity : quantityText(action.mode === 'grams' ? draft.grams : draft.grams / food.servingGrams) } };
     case 'set-quantity': return setQuantity(action.value);
     case 'reset-quantity': return setGrams(food.defaultGrams);
+    // Medida casera: fija los gramos exactos; la cantidad sigue editable en el teclado.
+    case 'set-grams': return action.grams > 0 ? setGrams(action.grams) : state;
     case 'adjust-grams':
       return Number.isFinite(action.delta) ? setGrams(Math.max(0, (draft.grams ?? 0) + action.delta)) : state;
     case 'key': {

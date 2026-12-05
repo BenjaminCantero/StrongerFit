@@ -70,6 +70,25 @@ describe('catálogo USDA', () => {
       .toEqual({ kcal: 151, protein: 30.54, carbs: 0, fat: 3.17 });
   });
 
+  it('las medidas caseras son pocas, únicas, ordenadas por gramos y en español', () => {
+    const labels = new Set<string>();
+    for (const food of foodCatalog) {
+      expect(food.portions.length, food.id).toBeLessThanOrEqual(4);
+      expect(new Set(food.portions.map((portion) => portion.label)).size, food.id).toBe(food.portions.length);
+      expect(food.portions.map((portion) => portion.grams), food.id).toEqual(food.portions.map((portion) => portion.grams).sort((a, b) => a - b));
+      for (const portion of food.portions) {
+        expect(portion.grams, food.id).toBeGreaterThan(0);
+        expect(portion.grams, food.id).toBeLessThanOrEqual(2000);
+        expect(portion.label, food.id).toMatch(/^1 [a-záéíóúñ ]+$/);
+        labels.add(portion.label);
+      }
+      if (!food.verified) expect(food.portions).toEqual([]);
+    }
+    expect(foodCatalog.filter((food) => food.portions.length > 0).length).toBeGreaterThanOrEqual(200);
+    expect(foodCatalog.find((food) => food.id === 'eggs')?.portions).toContainEqual({ label: '1 unidad grande', grams: 50 });
+    expect([...labels].every((label) => !/\b(oz|lb|cup|tbsp|tsp|slice)\b/.test(label))).toBe(true);
+  });
+
   it('mantiene etiquetas animales y lácteas coherentes, incluso sin lactosa', () => {
     for (const food of foodCatalog) {
       if (food.tags.includes('lactosa')) expect(food.tags).toContain('lacteo');

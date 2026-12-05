@@ -1,4 +1,4 @@
-export const FOOD_CATALOG_VERSION = 'usda-sr-2018-04-cl-3';
+export const FOOD_CATALOG_VERSION = 'usda-sr-2018-04-cl-4';
 
 export type Nutrients = { kcal: number; protein: number; carbs: number; fat: number };
 export type FoodRole = 'protein' | 'dairy' | 'carb' | 'veg' | 'fruit' | 'fat';
@@ -7,8 +7,11 @@ export type MealSlot = 'breakfast' | 'lunch' | 'snack' | 'dinner';
 // 'lacteo' marca todo derivado de leche (incluso sin lactosa); 'lactosa' solo lo que la contiene.
 export type FoodTag = 'gluten' | 'lactosa' | 'lacteo' | 'frutos-secos' | 'mani' | 'huevo' | 'pescado' | 'mariscos' | 'soya' | 'carne' | 'animal';
 
+// Medida casera con su peso en gramos (USDA food_portion); vacía si el alimento no tiene medidas fiables.
+export type FoodPortion = { label: string; grams: number };
+
 export type CatalogFood = {
-  id: string; name: string; per100g: Nutrients; servingGrams: number; defaultGrams: number; pairingIds: string[];
+  id: string; name: string; per100g: Nutrients; servingGrams: number; defaultGrams: number; pairingIds: string[]; portions: FoodPortion[];
   verified: boolean; provenance: FoodProvenance;
   role: FoodRole; meals: MealSlot[]; tags: FoodTag[];
 };
