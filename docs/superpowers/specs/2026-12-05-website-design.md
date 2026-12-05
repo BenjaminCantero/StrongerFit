@@ -143,7 +143,7 @@ A 6 px strip at the very top shows honey, copper and green in thirds.
 | Primary hover | `--forest` text on `--honey-hover` `#EBD488` | `--cream` text on `--forest-hover` `#2E4538` |
 | Link hover | `--honey` underline 2 px | `--green` underline 2 px |
 | `:focus-visible` | 3 px `--honey` outline, 2 px offset | 3 px `--forest` outline, 2 px offset |
-| Disabled Play button | `--cream` text at 70 % on `--forest-line` | same |
+| Disabled Play button | `--disabled-text` `#BBBDB1` on `--forest-line` (5.24:1) | same |
 
 Every text and background pair, including the states above, must pass AA (4.5:1 for body
 text, 3:1 for headings ≥ 24 px and for focus outlines against their background).

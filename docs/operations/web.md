@@ -49,6 +49,8 @@ en el entorno de la función `api`, y `PUBLIC_SUPABASE_URL`, `PUBLIC_SUPABASE_AN
 - [ ] `connect-src` de `web/vercel.json` coincide con los orígenes actuales de Supabase y de la API.
 - [ ] `ALLOWED_ORIGINS` de la API incluye `https://strongerfitapp.cl`.
 - [ ] Lighthouse móvil ≥ 95 en las cuatro categorías.
+- [ ] La política de privacidad lista como encargados de tratamiento a Vercel (hosting y registros: IP y user agent) y a ImprovMX (reenvío de correo), además de Supabase.
+- [ ] Vercel Deployment Protection sigue activa en Preview: esas compilaciones usan `ALLOW_LEGAL_DRAFTS=1` y contienen el texto legal en borrador (con el Gmail personal). O reemplaza antes ese correo.
 - [ ] Prueba real de `/eliminar-cuenta` con una cuenta de prueba, cancelada después.
 
 ## CSP
@@ -78,9 +80,13 @@ Cuando alguien sin la app pide cancelar por correo:
 ```sql
 update public.data_requests
 set status = 'cancelled', completed_at = now()
-where user_id = (select id from auth.users where email = '<correo>')
-  and kind = 'delete' and status = 'pending';
+where user_id = (select id from auth.users where email = lower('<correo>'))
+  and kind = 'delete' and status = 'pending' and scheduled_for > now()
+returning id;
 ```
+
+Si no devuelve ninguna fila, no se canceló nada: la fecha ya pasó, la solicitud ya no está
+pendiente o el correo no coincide. No respondas que se canceló.
 
 4. Responder confirmando la cancelación.
 
