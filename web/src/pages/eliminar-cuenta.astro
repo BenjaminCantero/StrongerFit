@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import DeleteAccountForm from '../components/DeleteAccountForm.tsx';
+import { CONTACT_EMAIL } from '../config';
+---
+<Base title="Eliminar cuenta" description="Cómo eliminar tu cuenta de StrongerFit y tus datos, con o sin la app." path="/eliminar-cuenta">
+  <div class="container page">
+    <h1>Eliminar tu cuenta</h1>
+    <p class="lead">Puedes eliminar tu cuenta de StrongerFit y todos tus datos cuando quieras, con o sin la app instalada.</p>
+
+    <section aria-labelledby="desde-app">
+      <h2 id="desde-app">Desde la app</h2>
+      <p>Abre StrongerFit y ve a <strong>Perfil → Privacidad, salud y datos → Eliminar cuenta</strong>. Te pediremos tu contraseña para confirmar.</p>
+    </section>
+
+    <section aria-labelledby="sin-app">
+      <h2 id="sin-app">Sin la app</h2>
+      <p>Inicia sesión aquí con el correo y la contraseña de tu cuenta.</p>
+      <div class="form-card">
+        <DeleteAccountForm client:load />
+        <noscript><p>Para usar este formulario necesitas JavaScript. También puedes eliminar tu cuenta desde la app o escribirnos a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section aria-labelledby="que-se-borra">
+      <h2 id="que-se-borra">Qué se elimina y cuándo</h2>
+      <ul>
+        <li><strong>Se elimina:</strong> tu cuenta, tu perfil, tus datos de salud, tus entrenamientos, tu diario de comidas y tu progreso.</li>
+        <li><strong>Cuándo:</strong> 4 días después de la solicitud. Durante ese plazo puedes cancelarla iniciando sesión en la app.</li>
+        <li><strong>Sin la app:</strong> para cancelar, escríbenos a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> desde el correo de tu cuenta antes de esa fecha.</li>
+        <li><strong>Copias de respaldo:</strong> se conservan por el plazo indicado en la <a href="/privacidad">política de privacidad</a> y luego se borran.</li>
+      </ul>
+    </section>
+
+    <p>¿Dudas? Escríbenos a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .page { max-width: var(--measure); padding-block: var(--space-12) var(--space-16); }
+  h1 { font-size: clamp(2.5rem, 7vw, 4rem); margin-bottom: var(--space-4); }
+  h2 { font-size: 1.75rem; margin-block: var(--space-8) var(--space-3); }
+  .lead { font-size: 1.1875rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: var(--space-2); }
+  a { color: var(--forest); }
+  .form-card { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-md); padding: var(--space-6); }
+  .form-card :global(.delete-form) { display: grid; gap: var(--space-4); }
+  .form-card :global(.field) { display: grid; gap: var(--space-1); }
+  .form-card :global(label) { font-weight: 700; }
+  .form-card :global(input[type='email']), .form-card :global(input[type='password']) {
+    min-height: 48px; padding: 0 var(--space-3); border: 1px solid var(--muted); border-radius: var(--radius-sm);
+    font: inherit; color: var(--forest); background: var(--card);
+  }
+  .form-card :global(.check) { display: flex; gap: var(--space-3); align-items: flex-start; }
+  .form-card :global(.check input) { width: 24px; height: 24px; margin: 0; flex: none; accent-color: var(--forest); }
+  .form-card :global(.field-error), .form-card :global(.form-error) { color: var(--error); margin: 0; font-weight: 500; }
+  .form-card :global(.result p) { margin-bottom: var(--space-2); }
+</style>
