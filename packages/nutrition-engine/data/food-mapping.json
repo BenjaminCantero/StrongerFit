@@ -6023,5 +6023,2833 @@
     "dataset": "SR Legacy",
     "usdaDescription": "Peanuts, all types, oil-roasted, without salt",
     "importedAt": "2026-11-26"
+  },
+  {
+    "id": "usda-171798",
+    "name": "Carne molida de vacuno 80% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171798,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174033",
+    "name": "Carne molida de vacuno 85% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 174033,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174753",
+    "name": "Carne molida de vacuno 93% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 174753,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, ground, 93% lean meat /7% fat, patty, cooked, pan-broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171792",
+    "name": "Carne molida de vacuno 95% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171792,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, ground, 95% lean meat / 5% fat, patty, cooked, pan-broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168722",
+    "name": "Vacuno, filete (tenderloin) a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 168722,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168611",
+    "name": "Vacuno, malaya (flank) magra a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 168611,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, cooked, broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169455",
+    "name": "Vacuno, lomo vetado (top loin) magro a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 169455,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, loin, top loin steak, boneless, lip off, separable lean only, trimmed to 0\" fat, choice, cooked, grilled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169440",
+    "name": "Vacuno, pecho (brisket) braseado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 169440,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, brisket, flat half, separable lean and fat, trimmed to 0\" fat, choice, cooked, braised",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168613",
+    "name": "Vacuno, costillar (short ribs) braseado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 168613,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, rib, shortribs, separable lean and fat, choice, cooked, braised",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167821",
+    "name": "Lomo de cerdo con grasa asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 167821,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167844",
+    "name": "Paleta de cerdo con grasa asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 167844,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, fresh, shoulder, whole, separable lean and fat, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167817",
+    "name": "Pernil de cerdo magro asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 167817,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, fresh, leg (ham), rump half, separable lean only, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167827",
+    "name": "Chuleta de cerdo centro con grasa a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 167827,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168374",
+    "name": "Carne molida de cerdo 84% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 168374,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, ground, 84% lean / 16% fat, cooked, pan-broiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167914",
+    "name": "Tocino de cerdo horneado",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 167914,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pork, cured, bacon, cooked, baked",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173864",
+    "name": "Jamón de cerdo en láminas",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 173864,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Ham, sliced, regular (approximately 11% fat)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168092",
+    "name": "Jamón de pavo extra magro en láminas",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 168092,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Ham, turkey, sliced, extra lean, prepackaged or deli",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172941",
+    "name": "Pechuga de pavo en láminas (fiambre)",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172941,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Turkey breast, sliced, prepackaged",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171633",
+    "name": "Vienesas cocidas (carne y ave)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171633,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Frankfurter, meat and poultry, cooked, boiled",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172938",
+    "name": "Salame seco de cerdo",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172938,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Salami, dry or hard, pork",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172013",
+    "name": "Mortadela de vacuno y cerdo",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172013,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Bologna, beef and pork",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172928",
+    "name": "Paté de hígado de pollo",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172928,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pate, chicken liver, canned",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173859",
+    "name": "Chorizo de cerdo crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 173859,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Sausage, pork, chorizo, link or ground, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173612",
+    "name": "Trutro corto de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 173612,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173617",
+    "name": "Trutro entero de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 173617,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, leg, meat and skin, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172380",
+    "name": "Trutro entero de pollo sin piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172380,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, leg, meat only, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173625",
+    "name": "Trutro (muslo) de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 173625,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172377",
+    "name": "Trutro corto de pollo sin piel guisado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172377,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, drumstick, meat only, cooked, stewed",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172389",
+    "name": "Trutro (muslo) de pollo sin piel guisado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172389,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172392",
+    "name": "Ala de pollo sin piel asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172392,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, broilers or fryers, wing, meat only, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171061",
+    "name": "Hígado de pollo cocido",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171061,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chicken, liver, all classes, cooked, simmered",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171091",
+    "name": "Pavo, carne oscura asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171091,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Turkey, whole, dark meat, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172548",
+    "name": "Cordero, pierna con grasa asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172548,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Lamb, leg, shank half, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172522",
+    "name": "Conejo de crianza asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 172522,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Game meat, rabbit, domesticated, composite of cuts, cooked, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-175161",
+    "name": "Merluza (whiting) cocida al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 175161,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, whiting, mixed species, cooked, dry heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173704",
+    "name": "Pez espada cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 173704,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, swordfish, cooked, dry heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174197",
+    "name": "Lenguado cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 174197,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, flatfish (flounder and sole species), cooked, dry heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172006",
+    "name": "Atún fresco (aleta amarilla) cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 172006,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, tuna, yellowfin, fresh, cooked, dry heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174183",
+    "name": "Anchoas en aceite, escurridas",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 174183,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, anchovy, european, canned in oil, drained solids",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173692",
+    "name": "Salmón sockeye al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 173692,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, salmon, sockeye, cooked, dry heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171985",
+    "name": "Salmón ahumado (lox)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack",
+      "lunch"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 171985,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, salmon, chinook, smoked, (lox), regular",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-175167",
+    "name": "Salmón atlántico de cultivo crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 175167,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, salmon, Atlantic, farmed, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173717",
+    "name": "Trucha arcoíris de cultivo cruda",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 173717,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, trout, rainbow, farmed, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173672",
+    "name": "Jurel o caballa del Pacífico crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "fdcId": 173672,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fish, mackerel, Pacific and jack, mixed species, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174210",
+    "name": "Camarones crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174210,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171972",
+    "name": "Camarones en conserva",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 171972,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Crustaceans, shrimp, mixed species, canned",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174202",
+    "name": "Centolla cocida al vapor",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174202,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Crustaceans, crab, alaska king, cooked, moist heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172009",
+    "name": "Langosta cocida al vapor",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 172009,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Crustaceans, spiny lobster, mixed species, cooked, moist heat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171978",
+    "name": "Ostras crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 171978,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, oyster, eastern, wild, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174214",
+    "name": "Almejas crudas",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174214,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, clam, mixed species, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174216",
+    "name": "Choritos (mejillones azules) crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174216,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, mussel, blue, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174218",
+    "name": "Pulpo crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174218,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, octopus, common, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174220",
+    "name": "Ostiones crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174220,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, scallop, mixed species, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174223",
+    "name": "Calamar crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "fdcId": 174223,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mollusks, squid, mixed species, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171287",
+    "name": "Huevo entero crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "fdcId": 171287,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Egg, whole, raw, fresh",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172183",
+    "name": "Clara de huevo cruda",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "fdcId": 172183,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Egg, white, raw, fresh",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172184",
+    "name": "Yema de huevo cruda",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "fdcId": 172184,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Egg, yolk, raw, fresh",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172185",
+    "name": "Tortilla de huevo (omelette)",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 172185,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Egg, whole, cooked, omelet",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170881",
+    "name": "Leche con chocolate baja en grasa",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 170881,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Milk, chocolate, lowfat, with added vitamin A and vitamin D",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171278",
+    "name": "Leche de cabra con vitamina D",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171278,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Milk, goat, fluid, with added vitamin D",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171257",
+    "name": "Crema ácida cultivada",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171257,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cream, sour, cultured",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171251",
+    "name": "Queso suizo",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171251,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, swiss",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170850",
+    "name": "Queso provolone",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 170850,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, provolone",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171245",
+    "name": "Queso muenster",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171245,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, muenster",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171242",
+    "name": "Queso gruyère",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171242,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, gruyere",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170849",
+    "name": "Queso Port Salut",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 170849,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, port de salut",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171290",
+    "name": "Queso fundido tipo americano en láminas",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 171290,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, pasteurized process, American, without added vitamin D",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172672",
+    "name": "Pan de trigo partido",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 172672,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Bread, cracked-wheat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167943",
+    "name": "Pan de papa",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 167943,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Bread, potato",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172793",
+    "name": "Pan de mesa chico (dinner roll)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 172793,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172794",
+    "name": "Pan de mesa integral chico",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 172794,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rolls, dinner, whole-wheat",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172795",
+    "name": "Pan francés en rollo (similar a marraqueta)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 172795,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rolls, french",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172796",
+    "name": "Pan de hamburguesa o completo",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "fdcId": 172796,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rolls, hamburger or hotdog, plain",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173912",
+    "name": "Arroz inflado (cereal)",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 173912,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cereals ready-to-eat, rice, puffed, fortified",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173913",
+    "name": "Trigo inflado (cereal)",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "fdcId": 173913,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cereals ready-to-eat, wheat, puffed, fortified",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171646",
+    "name": "Granola casera",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "frutos-secos"
+    ],
+    "fdcId": 171646,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cereals ready-to-eat, granola, homemade",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173896",
+    "name": "Germen de trigo tostado",
+    "servingGrams": 15,
+    "defaultGrams": 15,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "fdcId": 173896,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cereals ready-to-eat, wheat germ, toasted, plain",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167959",
+    "name": "Cabritas (palomitas) hechas al aire",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 167959,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Snacks, popcorn, air-popped",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168874",
+    "name": "Quinoa cruda",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168874,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Quinoa, uncooked",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168877",
+    "name": "Arroz blanco de grano largo crudo, enriquecido",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168877,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rice, white, long-grain, regular, raw, enriched",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169703",
+    "name": "Arroz integral de grano largo crudo",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169703,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169736",
+    "name": "Fideos secos enriquecidos",
+    "servingGrams": 80,
+    "defaultGrams": 80,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "fdcId": 169736,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pasta, dry, enriched",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168539",
+    "name": "Choclo blanco cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168539,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Corn, sweet, white, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169998",
+    "name": "Choclo amarillo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169998,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Corn, sweet, yellow, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169214",
+    "name": "Choclo amarillo en conserva, grano entero, escurrido",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169214,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168399",
+    "name": "Choclo amarillo congelado, desgranado cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168399,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170026",
+    "name": "Papa cruda con cáscara",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170026,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Potatoes, flesh and skin, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168555",
+    "name": "Puré de papas casero con leche entera y mantequilla",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 168555,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Potatoes, mashed, home-prepared, whole milk and butter added",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172420",
+    "name": "Lentejas secas",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 172420,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Lentils, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173756",
+    "name": "Garbanzos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 173756,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-175199",
+    "name": "Porotos pintos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 175199,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173734",
+    "name": "Porotos negros secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 173734,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beans, black, mature seeds, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173744",
+    "name": "Porotos rojos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 173744,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beans, kidney, red, mature seeds, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172428",
+    "name": "Arvejas partidas secas",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 172428,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peas, green, split, mature seeds, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173746",
+    "name": "Porotos navy cocidos sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 173746,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beans, navy, mature seeds, cooked, boiled, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170419",
+    "name": "Arvejas frescas crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170419,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peas, green, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170420",
+    "name": "Arvejas cocidas sin sal",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170420,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peas, green, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168448",
+    "name": "Zapallo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168448,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pumpkin, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169295",
+    "name": "Zapallo butternut crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169295,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Squash, winter, butternut, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169291",
+    "name": "Zapallo italiano crudo con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169291,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Squash, summer, zucchini, includes skin, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170054",
+    "name": "Salsa de tomate en conserva",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170054,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Tomato products, canned, sauce",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169246",
+    "name": "Puerro crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169246,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Leeks, (bulb and lower leaf-portion), raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169228",
+    "name": "Berenjena cruda",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169228,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Eggplant, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169979",
+    "name": "Repollo chino crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169979,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cabbage, chinese (pe-tsai), raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169251",
+    "name": "Champiñones blancos crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169251,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mushrooms, white, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169255",
+    "name": "Champiñones portobello crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169255,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mushrooms, portabella, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168580",
+    "name": "Hongos ostra crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168580,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mushrooms, oyster, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169254",
+    "name": "Champiñones en conserva, escurridos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169254,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Mushrooms, canned, drained solids",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169288",
+    "name": "Espinaca congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169288,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169385",
+    "name": "Hinojo crudo (bulbo)",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169385,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fennel, bulb, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170004",
+    "name": "Cebolla amarilla salteada",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170004,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Onions, yellow, sauteed",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168550",
+    "name": "Pimentón rojo salteado",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168550,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peppers, sweet, red, sauteed",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169984",
+    "name": "Zanahoria congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169984,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Carrots, frozen, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169969",
+    "name": "Brócoli congelado cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169969,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Broccoli, frozen, chopped, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169963",
+    "name": "Porotos verdes congelados cocidos sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 169963,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beans, snap, green, frozen, cooked, boiled, drained without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167746",
+    "name": "Limón sin cáscara",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 167746,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Lemons, raw, without peel",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168155",
+    "name": "Limón de pica (lima) crudo",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168155,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Limes, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167793",
+    "name": "Manzana fuji cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 167793,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168203",
+    "name": "Manzana verde (granny smith) cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168203,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168201",
+    "name": "Manzana roja (red delicious) cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168201,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167776",
+    "name": "Pera bartlett cruda",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 167776,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168163",
+    "name": "Membrillo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168163,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Quinces, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168195",
+    "name": "Clementinas crudas",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168195,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Clementines, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174668",
+    "name": "Cóctel de frutas en conserva, en jugo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 174668,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, juice pack, solids and liquids",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169108",
+    "name": "Maracuyá morado crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 169108,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Passion-fruit, (granadilla), purple, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173950",
+    "name": "Arándanos congelados sin azúcar",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 173950,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168209",
+    "name": "Frambuesas congeladas sin azúcar",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 168209,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Raspberries, frozen, red, unsweetened",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169098",
+    "name": "Jugo de naranja natural exprimido",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 169098,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173933",
+    "name": "Jugo de manzana sin azúcar, embotellado",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 173933,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170174",
+    "name": "Agua de coco",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 170174,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Nuts, coconut water (liquid from coconuts)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171726",
+    "name": "Dátiles deglet noor",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 171726,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Dates, deglet noor",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173954",
+    "name": "Guindas (cerezas ácidas) crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "fdcId": 173954,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cherries, sour, red, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170388",
+    "name": "Repollo de Milán (savoy) crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170388,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cabbage, savoy, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170399",
+    "name": "Coliflor congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170399,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cauliflower, frozen, cooked, boiled, drained, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170465",
+    "name": "Nabo crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 170465,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Turnips, raw",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-168482",
+    "name": "Camote crudo",
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 168482,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174987",
+    "name": "Croissant de mantequilla",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 174987,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Croissants, butter",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172179",
+    "name": "Queso cottage cremoso",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 172179,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Cheese, cottage, creamed, large or small curd",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170190",
+    "name": "Castañas europeas asadas",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "snack"
+    ],
+    "tags": [
+      "frutos-secos"
+    ],
+    "fdcId": 170190,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Nuts, chestnuts, european, roasted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-170585",
+    "name": "Mix de frutos secos tostados sin sal, con maní",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "frutos-secos",
+      "mani"
+    ],
+    "fdcId": 170585,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Nuts, mixed nuts, dry roasted, with peanuts, without salt added",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172469",
+    "name": "Mantequilla de maní con trozos, sin sal",
+    "servingGrams": 16,
+    "defaultGrams": 16,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "mani"
+    ],
+    "fdcId": 172469,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peanut butter, chunk style, without salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173410",
+    "name": "Mantequilla con sal",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "fdcId": 173410,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Butter, salted",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172347",
+    "name": "Margarina 80% de grasa en pote, con sal",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [],
+    "fdcId": 172347,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Margarine, regular, 80% fat, composite, tub, with salt",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171401",
+    "name": "Manteca de cerdo",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "fdcId": 171401,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Lard",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-171410",
+    "name": "Aceite de maní",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mani"
+    ],
+    "fdcId": 171410,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Oil, peanut, salad or cooking",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-172338",
+    "name": "Aceite de maravilla alto oleico",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 172338,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Oil, sunflower, high oleic (70% and over)",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-167702",
+    "name": "Aceite de linaza prensado en frío",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 167702,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Oil, flaxseed, cold pressed",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-173573",
+    "name": "Aceite de palta",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 173573,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Oil, avocado",
+    "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-174289",
+    "name": "Hummus comercial",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "fdcId": 174289,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Hummus, commercial",
+    "importedAt": "2026-12-04"
   }
 ]

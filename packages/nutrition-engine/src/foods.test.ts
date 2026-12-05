@@ -22,8 +22,8 @@ describe('catálogo USDA', () => {
   });
 
   it('cada ítem USDA conserva su fecha de importación y los originales no cambian', () => {
-    // Lote original (manifiesto) y ampliación CO-01. Una fecha nueva exige actualizar esta lista a propósito.
-    const allowed = new Set([original.importedAt, '2026-11-26']);
+    // Lote original (manifiesto), ampliación CO-01 y alimentos comunes en Chile. Una fecha nueva exige actualizar esta lista a propósito.
+    const allowed = new Set([original.importedAt, '2026-11-26', '2026-12-04']);
     expect(original.importedAt).toBe('2026-11-09');
     for (const food of foodCatalog) {
       if (!food.verified) continue;
@@ -31,6 +31,7 @@ describe('catálogo USDA', () => {
       if (original.originalIds.includes(food.id)) expect(food.provenance.importedAt).toBe(original.importedAt);
     }
     expect(foodCatalog.filter((food) => food.verified && food.provenance.importedAt === '2026-11-26').length).toBeGreaterThanOrEqual(70);
+    expect(foodCatalog.filter((food) => food.verified && food.provenance.importedAt === '2026-12-04').length).toBeGreaterThanOrEqual(140);
   });
 
   it('exige procedencia completa y mantiene los valores propios no verificados', () => {

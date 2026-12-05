@@ -1620,6 +1620,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-167702",
+    "name": "Aceite de linaza prensado en frío",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 884.0,
+      "protein": 0.11,
+      "carbs": 0.0,
+      "fat": 99.98
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167702,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-167703",
     "name": "Queso cottage 1% de grasa, sin lactosa",
     "servingGrams": 40,
@@ -1707,6 +1735,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-167746",
+    "name": "Limón sin cáscara",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 29.0,
+      "protein": 1.1,
+      "carbs": 9.32,
+      "fat": 0.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167746,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -1822,6 +1878,279 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-167776",
+    "name": "Pera bartlett cruda",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 63.0,
+      "protein": 0.39,
+      "carbs": 15.01,
+      "fat": 0.16
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167776,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167793",
+    "name": "Manzana fuji cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 63.0,
+      "protein": 0.2,
+      "carbs": 15.22,
+      "fat": 0.18
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167793,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167817",
+    "name": "Pernil de cerdo magro asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 165.0,
+      "protein": 28.86,
+      "carbs": 0.0,
+      "fat": 4.62
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167817,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167821",
+    "name": "Lomo de cerdo con grasa asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 248.0,
+      "protein": 27.09,
+      "carbs": 0.0,
+      "fat": 14.65
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167821,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167827",
+    "name": "Chuleta de cerdo centro con grasa a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 209.0,
+      "protein": 25.61,
+      "carbs": 0.0,
+      "fat": 11.06
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167827,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167844",
+    "name": "Paleta de cerdo con grasa asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 292.0,
+      "protein": 23.28,
+      "carbs": 0.0,
+      "fat": 21.39
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167844,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167914",
+    "name": "Tocino de cerdo horneado",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 548.0,
+      "protein": 35.73,
+      "carbs": 1.35,
+      "fat": 43.27
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167914,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167943",
+    "name": "Pan de papa",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 266.0,
+      "protein": 12.5,
+      "carbs": 47.07,
+      "fat": 3.13
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167943,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-167959",
+    "name": "Cabritas (palomitas) hechas al aire",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 387.0,
+      "protein": 12.94,
+      "carbs": 77.78,
+      "fat": 4.54
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 167959,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168013",
     "name": "Pan multigrano",
     "servingGrams": 50,
@@ -1854,6 +2183,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-168092",
+    "name": "Jamón de pavo extra magro en láminas",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 134.0,
+      "protein": 19.6,
+      "carbs": 0.93,
+      "fat": 5.8
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168092,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -1921,6 +2281,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168155",
+    "name": "Limón de pica (lima) crudo",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 30.0,
+      "protein": 0.7,
+      "carbs": 10.54,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168155,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168162",
     "name": "Ciruelas deshidratadas sin cocer",
     "servingGrams": 30,
@@ -1946,6 +2334,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-168163",
+    "name": "Membrillo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 57.0,
+      "protein": 0.4,
+      "carbs": 15.3,
+      "fat": 0.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168163,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -2030,6 +2446,118 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-168195",
+    "name": "Clementinas crudas",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 47.0,
+      "protein": 0.85,
+      "carbs": 12.02,
+      "fat": 0.15
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168195,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168201",
+    "name": "Manzana roja (red delicious) cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 59.0,
+      "protein": 0.27,
+      "carbs": 14.06,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168201,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168203",
+    "name": "Manzana verde (granny smith) cruda con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 58.0,
+      "protein": 0.44,
+      "carbs": 13.61,
+      "fat": 0.19
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168203,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168209",
+    "name": "Frambuesas congeladas sin azúcar",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 56.0,
+      "protein": 1.15,
+      "carbs": 12.55,
+      "fat": 0.81
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168209,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -2182,6 +2710,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168374",
+    "name": "Carne molida de cerdo 84% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 301.0,
+      "protein": 27.14,
+      "carbs": 0.0,
+      "fat": 21.39
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168374,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168386",
     "name": "Alcachofa cocida sin sal",
     "servingGrams": 150,
@@ -2263,6 +2822,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-168399",
+    "name": "Choclo amarillo congelado, desgranado cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 81.0,
+      "protein": 2.55,
+      "carbs": 19.3,
+      "fat": 0.67
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168399,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -2518,6 +3105,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168448",
+    "name": "Zapallo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 26.0,
+      "protein": 1.0,
+      "carbs": 6.5,
+      "fat": 0.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168448,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168449",
     "name": "Zapallo cocido sin sal",
     "servingGrams": 150,
@@ -2602,6 +3217,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168482",
+    "name": "Camote crudo",
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 1.57,
+      "carbs": 20.12,
+      "fat": 0.05
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168482,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168484",
     "name": "Camote pelado cocido sin sal",
     "servingGrams": 150,
@@ -2660,6 +3303,122 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168539",
+    "name": "Choclo blanco cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 97.0,
+      "protein": 3.34,
+      "carbs": 21.71,
+      "fat": 1.41
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168539,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168550",
+    "name": "Pimentón rojo salteado",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 133.0,
+      "protein": 1.04,
+      "carbs": 6.57,
+      "fat": 12.75
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168550,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168555",
+    "name": "Puré de papas casero con leche entera y mantequilla",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 113.0,
+      "protein": 1.86,
+      "carbs": 16.81,
+      "fat": 4.22
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168555,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168580",
+    "name": "Hongos ostra crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 33.0,
+      "protein": 3.31,
+      "carbs": 6.09,
+      "fat": 0.41
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168580,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168588",
     "name": "Mantequilla de almendras sin sal",
     "servingGrams": 20,
@@ -2687,6 +3446,68 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-168611",
+    "name": "Vacuno, malaya (flank) magra a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 194.0,
+      "protein": 27.82,
+      "carbs": 0.0,
+      "fat": 8.32
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168611,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-168613",
+    "name": "Vacuno, costillar (short ribs) braseado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 471.0,
+      "protein": 21.57,
+      "carbs": 0.0,
+      "fat": 41.98
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168613,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -2783,6 +3604,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168722",
+    "name": "Vacuno, filete (tenderloin) a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 273.0,
+      "protein": 26.43,
+      "carbs": 0.0,
+      "fat": 17.78
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168722,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168871",
     "name": "Mijo cocido",
     "servingGrams": 150,
@@ -2813,6 +3665,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-168874",
+    "name": "Quinoa cruda",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 368.0,
+      "protein": 14.12,
+      "carbs": 64.16,
+      "fat": 6.07
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168874,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-168875",
     "name": "Arroz integral de grano mediano cocido",
     "servingGrams": 150,
@@ -2840,6 +3720,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-168877",
+    "name": "Arroz blanco de grano largo crudo, enriquecido",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 365.0,
+      "protein": 7.13,
+      "carbs": 79.95,
+      "fat": 0.66
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 168877,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3149,6 +4057,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169098",
+    "name": "Jugo de naranja natural exprimido",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 45.0,
+      "protein": 0.7,
+      "carbs": 10.4,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169098,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169105",
     "name": "Mandarinas crudas",
     "servingGrams": 150,
@@ -3174,6 +4110,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169108",
+    "name": "Maracuyá morado crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 97.0,
+      "protein": 2.2,
+      "carbs": 23.38,
+      "fat": 0.7
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169108,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3373,6 +4337,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169214",
+    "name": "Choclo amarillo en conserva, grano entero, escurrido",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 67.0,
+      "protein": 2.29,
+      "carbs": 14.34,
+      "fat": 1.22
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169214,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169225",
     "name": "Pepino crudo pelado",
     "servingGrams": 150,
@@ -3398,6 +4390,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169228",
+    "name": "Berenjena cruda",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 25.0,
+      "protein": 0.98,
+      "carbs": 5.88,
+      "fat": 0.18
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169228,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3454,6 +4474,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169246",
+    "name": "Puerro crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 61.0,
+      "protein": 1.5,
+      "carbs": 14.15,
+      "fat": 0.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169246,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3541,6 +4589,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169251",
+    "name": "Champiñones blancos crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 22.0,
+      "protein": 3.09,
+      "carbs": 3.26,
+      "fat": 0.34
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169251,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169252",
     "name": "Champiñones blancos cocidos sin sal",
     "servingGrams": 150,
@@ -3566,6 +4642,62 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169254",
+    "name": "Champiñones en conserva, escurridos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 25.0,
+      "protein": 1.87,
+      "carbs": 5.09,
+      "fat": 0.29
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169254,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-169255",
+    "name": "Champiñones portobello crudos",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 22.0,
+      "protein": 2.11,
+      "carbs": 3.87,
+      "fat": 0.35
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169255,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3629,6 +4761,62 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169288",
+    "name": "Espinaca congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 34.0,
+      "protein": 4.01,
+      "carbs": 4.8,
+      "fat": 0.87
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169288,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-169291",
+    "name": "Zapallo italiano crudo con cáscara",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 17.0,
+      "protein": 1.21,
+      "carbs": 3.11,
+      "fat": 0.32
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169291,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169292",
     "name": "Zapallo italiano con cáscara cocido sin sal",
     "servingGrams": 150,
@@ -3685,6 +4873,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169295",
+    "name": "Zapallo butternut crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 45.0,
+      "protein": 1.0,
+      "carbs": 11.69,
+      "fat": 0.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169295,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169296",
     "name": "Zapallo butternut al horno sin sal",
     "servingGrams": 150,
@@ -3738,6 +4954,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169385",
+    "name": "Hinojo crudo (bulbo)",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 31.0,
+      "protein": 1.24,
+      "carbs": 7.3,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169385,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3799,6 +5043,68 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169440",
+    "name": "Vacuno, pecho (brisket) braseado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 221.0,
+      "protein": 32.21,
+      "carbs": 0.0,
+      "fat": 9.24
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169440,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-169455",
+    "name": "Vacuno, lomo vetado (top loin) magro a la parrilla",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 211.0,
+      "protein": 29.22,
+      "carbs": 0.0,
+      "fat": 9.52
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169455,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169700",
     "name": "Cuscús cocido",
     "servingGrams": 150,
@@ -3854,6 +5160,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-169703",
+    "name": "Arroz integral de grano largo crudo",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 367.0,
+      "protein": 7.54,
+      "carbs": 76.25,
+      "fat": 3.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169703,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -3944,6 +5278,36 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-169736",
+    "name": "Fideos secos enriquecidos",
+    "servingGrams": 80,
+    "defaultGrams": 80,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "per100g": {
+      "kcal": 371.0,
+      "protein": 13.04,
+      "carbs": 74.67,
+      "fat": 1.51
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169736,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -4375,6 +5739,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169963",
+    "name": "Porotos verdes congelados cocidos sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 28.0,
+      "protein": 1.49,
+      "carbs": 6.45,
+      "fat": 0.17
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169963,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169966",
     "name": "Betarraga en conserva, escurrida",
     "servingGrams": 150,
@@ -4428,6 +5820,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-169969",
+    "name": "Brócoli congelado cocido sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 28.0,
+      "protein": 3.1,
+      "carbs": 5.35,
+      "fat": 0.12
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169969,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -4571,6 +5991,62 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169979",
+    "name": "Repollo chino crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 16.0,
+      "protein": 1.2,
+      "carbs": 3.23,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169979,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-169984",
+    "name": "Zanahoria congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 37.0,
+      "protein": 0.58,
+      "carbs": 7.73,
+      "fat": 0.68
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169984,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169986",
     "name": "Coliflor cruda",
     "servingGrams": 150,
@@ -4683,6 +6159,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-169998",
+    "name": "Choclo amarillo crudo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 3.27,
+      "carbs": 18.7,
+      "fat": 1.35
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 169998,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-169999",
     "name": "Choclo amarillo cocido sin sal",
     "servingGrams": 150,
@@ -4769,6 +6273,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170004",
+    "name": "Cebolla amarilla salteada",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 123.0,
+      "protein": 0.95,
+      "carbs": 7.86,
+      "fat": 10.8
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170004,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170005",
     "name": "Cebollín crudo",
     "servingGrams": 150,
@@ -4825,6 +6357,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170026",
+    "name": "Papa cruda con cáscara",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 77.0,
+      "protein": 2.05,
+      "carbs": 17.49,
+      "fat": 0.09
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170026,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170050",
     "name": "Tomate rojo cocido",
     "servingGrams": 150,
@@ -4850,6 +6410,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-170054",
+    "name": "Salsa de tomate en conserva",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 24.0,
+      "protein": 1.2,
+      "carbs": 5.31,
+      "fat": 0.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170054,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -5263,6 +6851,33 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170174",
+    "name": "Agua de coco",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 19.0,
+      "protein": 0.72,
+      "carbs": 3.71,
+      "fat": 0.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170174,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170178",
     "name": "Macadamias crudas",
     "servingGrams": 20,
@@ -5413,6 +7028,35 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170190",
+    "name": "Castañas europeas asadas",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "snack"
+    ],
+    "tags": [
+      "frutos-secos"
+    ],
+    "per100g": {
+      "kcal": 245.0,
+      "protein": 3.17,
+      "carbs": 52.96,
+      "fat": 2.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170190,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170251",
     "name": "Galletas de arroz integral y trigo sarraceno sin sal",
     "servingGrams": 25,
@@ -5529,6 +7173,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170388",
+    "name": "Repollo de Milán (savoy) crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 2.0,
+      "carbs": 6.1,
+      "fat": 0.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170388,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170394",
     "name": "Zanahoria cocida sin sal",
     "servingGrams": 150,
@@ -5585,6 +7257,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170399",
+    "name": "Coliflor congelada cocida sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 19.0,
+      "protein": 1.61,
+      "carbs": 3.75,
+      "fat": 0.22
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170399,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170401",
     "name": "Acelga cocida sin sal",
     "servingGrams": 150,
@@ -5610,6 +7310,62 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-170419",
+    "name": "Arvejas frescas crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 81.0,
+      "protein": 5.42,
+      "carbs": 14.45,
+      "fat": 0.4
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170419,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-170420",
+    "name": "Arvejas cocidas sin sal",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 84.0,
+      "protein": 5.36,
+      "carbs": 15.63,
+      "fat": 0.22
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170420,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -5724,6 +7480,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-170465",
+    "name": "Nabo crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "veg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 28.0,
+      "protein": 0.9,
+      "carbs": 6.43,
+      "fat": 0.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170465,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -5993,6 +7777,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170585",
+    "name": "Mix de frutos secos tostados sin sal, con maní",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "frutos-secos",
+      "mani"
+    ],
+    "per100g": {
+      "kcal": 607.0,
+      "protein": 19.5,
+      "carbs": 22.42,
+      "fat": 53.5
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170585,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170629",
     "name": "Vacuno, posta negra (bottom round) magra asada, sin grasa",
     "servingGrams": 120,
@@ -6243,6 +8058,70 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-170849",
+    "name": "Queso Port Salut",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 352.0,
+      "protein": 23.78,
+      "carbs": 0.57,
+      "fat": 28.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170849,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-170850",
+    "name": "Queso provolone",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 351.0,
+      "protein": 25.58,
+      "carbs": 2.14,
+      "fat": 26.62
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170850,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-170851",
     "name": "Ricota de leche entera",
     "servingGrams": 40,
@@ -6464,6 +8343,38 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-170881",
+    "name": "Leche con chocolate baja en grasa",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 64.0,
+      "protein": 3.46,
+      "carbs": 10.15,
+      "fat": 1.11
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 170881,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -6835,6 +8746,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171061",
+    "name": "Hígado de pollo cocido",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 167.0,
+      "protein": 24.46,
+      "carbs": 0.87,
+      "fat": 6.51
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171061,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171075",
     "name": "Pechuga de pollo con piel asada",
     "servingGrams": 120,
@@ -6863,6 +8805,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-171091",
+    "name": "Pavo, carne oscura asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 173.0,
+      "protein": 27.71,
+      "carbs": 0.0,
+      "fat": 6.04
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171091,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -6898,6 +8871,38 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171242",
+    "name": "Queso gruyère",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 413.0,
+      "protein": 29.81,
+      "carbs": 0.36,
+      "fat": 32.34
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171242,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171244",
     "name": "Queso mozzarella semidescremado de baja humedad",
     "servingGrams": 40,
@@ -6930,6 +8935,38 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171245",
+    "name": "Queso muenster",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 368.0,
+      "protein": 23.41,
+      "carbs": 1.12,
+      "fat": 30.04
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171245,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171248",
     "name": "Ricota semidescremada",
     "servingGrams": 40,
@@ -6959,6 +8996,70 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-171251",
+    "name": "Queso suizo",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 393.0,
+      "protein": 26.96,
+      "carbs": 1.44,
+      "fat": 30.99
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171251,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171257",
+    "name": "Crema ácida cultivada",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 198.0,
+      "protein": 2.44,
+      "carbs": 4.63,
+      "fat": 19.35
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171257,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7026,6 +9127,38 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171278",
+    "name": "Leche de cabra con vitamina D",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 69.0,
+      "protein": 3.56,
+      "carbs": 4.45,
+      "fat": 4.14
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171278,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171284",
     "name": "Yogur natural entero",
     "servingGrams": 170,
@@ -7058,6 +9191,70 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171287",
+    "name": "Huevo entero crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 143.0,
+      "protein": 12.56,
+      "carbs": 0.72,
+      "fat": 9.51
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171287,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171290",
+    "name": "Queso fundido tipo americano en láminas",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 371.0,
+      "protein": 18.13,
+      "carbs": 3.7,
+      "fat": 31.79
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171290,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171300",
     "name": "Yogur griego de frutilla bajo en grasa",
     "servingGrams": 170,
@@ -7087,6 +9284,67 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-171401",
+    "name": "Manteca de cerdo",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 902.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171401,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171410",
+    "name": "Aceite de maní",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mani"
+    ],
+    "per100g": {
+      "kcal": 884.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171410,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7240,6 +9498,68 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-171633",
+    "name": "Vienesas cocidas (carne y ave)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 298.0,
+      "protein": 10.31,
+      "carbs": 4.96,
+      "fat": 26.28
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171633,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171646",
+    "name": "Granola casera",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "frutos-secos"
+    ],
+    "per100g": {
+      "kcal": 489.0,
+      "protein": 13.67,
+      "carbs": 53.88,
+      "fat": 24.31
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171646,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7559,6 +9879,65 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171726",
+    "name": "Dátiles deglet noor",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 282.0,
+      "protein": 2.45,
+      "carbs": 75.03,
+      "fat": 0.39
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171726,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171792",
+    "name": "Carne molida de vacuno 95% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 164.0,
+      "protein": 25.8,
+      "carbs": 0.0,
+      "fat": 5.94
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171792,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171794",
     "name": "Carne molida de vacuno 90% magra, salteada",
     "servingGrams": 120,
@@ -7587,6 +9966,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-171798",
+    "name": "Carne molida de vacuno 80% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 246.0,
+      "protein": 24.04,
+      "carbs": 0.0,
+      "fat": 15.94
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171798,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7715,6 +10125,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-171972",
+    "name": "Camarones en conserva",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 100.0,
+      "protein": 20.42,
+      "carbs": 0.0,
+      "fat": 1.36
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171972,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-171975",
     "name": "Almejas cocidas en agua o vapor",
     "servingGrams": 120,
@@ -7774,6 +10215,69 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-171978",
+    "name": "Ostras crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 5.71,
+      "carbs": 2.72,
+      "fat": 1.71
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171978,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-171985",
+    "name": "Salmón ahumado (lox)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack",
+      "lunch"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 117.0,
+      "protein": 18.28,
+      "carbs": 0.0,
+      "fat": 4.32
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 171985,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7932,6 +10436,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172006",
+    "name": "Atún fresco (aleta amarilla) cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 130.0,
+      "protein": 29.15,
+      "carbs": 0.0,
+      "fat": 0.59
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172006,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172007",
     "name": "Jaiba dungeness cocida al vapor",
     "servingGrams": 120,
@@ -7960,6 +10495,68 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-172009",
+    "name": "Langosta cocida al vapor",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 143.0,
+      "protein": 26.41,
+      "carbs": 3.12,
+      "fat": 1.94
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172009,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172013",
+    "name": "Mortadela de vacuno y cerdo",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 308.0,
+      "protein": 15.2,
+      "carbs": 5.49,
+      "fat": 24.59
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172013,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -7995,6 +10592,38 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172179",
+    "name": "Queso cottage cremoso",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "dairy",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 98.0,
+      "protein": 11.12,
+      "carbs": 3.38,
+      "fat": 4.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172179,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172182",
     "name": "Queso cottage, 2% de grasa",
     "servingGrams": 40,
@@ -8024,6 +10653,104 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-172183",
+    "name": "Clara de huevo cruda",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 52.0,
+      "protein": 10.9,
+      "carbs": 0.73,
+      "fat": 0.17
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172183,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172184",
+    "name": "Yema de huevo cruda",
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 322.0,
+      "protein": 15.86,
+      "carbs": 3.59,
+      "fat": 26.54
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172184,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172185",
+    "name": "Tortilla de huevo (omelette)",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 154.0,
+      "protein": 10.57,
+      "carbs": 0.64,
+      "fat": 11.66
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172185,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -8155,6 +10882,62 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172338",
+    "name": "Aceite de maravilla alto oleico",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 884.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172338,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172347",
+    "name": "Margarina 80% de grasa en pote, con sal",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 713.0,
+      "protein": 0.22,
+      "carbs": 0.75,
+      "fat": 80.17
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172347,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172376",
     "name": "Trutro largo de pollo sin piel asado",
     "servingGrams": 120,
@@ -8183,6 +10966,68 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-172377",
+    "name": "Trutro corto de pollo sin piel guisado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 169.0,
+      "protein": 27.5,
+      "carbs": 0.0,
+      "fat": 5.71
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172377,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172380",
+    "name": "Trutro entero de pollo sin piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 174.0,
+      "protein": 24.22,
+      "carbs": 0.0,
+      "fat": 7.8
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172380,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -8217,6 +11062,96 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172389",
+    "name": "Trutro (muslo) de pollo sin piel guisado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 195.0,
+      "protein": 25.0,
+      "carbs": 0.0,
+      "fat": 9.79
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172389,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172392",
+    "name": "Ala de pollo sin piel asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 203.0,
+      "protein": 30.46,
+      "carbs": 0.0,
+      "fat": 8.13
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172392,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172420",
+    "name": "Lentejas secas",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 352.0,
+      "protein": 24.63,
+      "carbs": 63.35,
+      "fat": 1.06
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172420,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172424",
     "name": "Lupinos cocidos sin sal",
     "servingGrams": 150,
@@ -8242,6 +11177,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-172428",
+    "name": "Arvejas partidas secas",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 364.0,
+      "protein": 23.12,
+      "carbs": 61.63,
+      "fat": 3.89
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172428,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -8395,6 +11358,36 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172469",
+    "name": "Mantequilla de maní con trozos, sin sal",
+    "servingGrams": 16,
+    "defaultGrams": 16,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "mani"
+    ],
+    "per100g": {
+      "kcal": 589.0,
+      "protein": 24.06,
+      "carbs": 21.57,
+      "fat": 49.94
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172469,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172475",
     "name": "Tofu firme crudo, con sulfato de calcio",
     "servingGrams": 150,
@@ -8487,6 +11480,103 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-172522",
+    "name": "Conejo de crianza asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 197.0,
+      "protein": 29.06,
+      "carbs": 0.0,
+      "fat": 8.05
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172522,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172548",
+    "name": "Cordero, pierna con grasa asada",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 217.0,
+      "protein": 26.73,
+      "carbs": 0.0,
+      "fat": 11.4
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172548,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172672",
+    "name": "Pan de trigo partido",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 260.0,
+      "protein": 8.7,
+      "carbs": 49.5,
+      "fat": 3.9
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172672,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -8660,6 +11750,146 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-172793",
+    "name": "Pan de mesa chico (dinner roll)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 310.0,
+      "protein": 10.86,
+      "carbs": 52.04,
+      "fat": 6.47
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172793,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172794",
+    "name": "Pan de mesa integral chico",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 266.0,
+      "protein": 8.7,
+      "carbs": 51.1,
+      "fat": 4.7
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172794,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172795",
+    "name": "Pan francés en rollo (similar a marraqueta)",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 277.0,
+      "protein": 8.6,
+      "carbs": 50.2,
+      "fat": 4.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172795,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172796",
+    "name": "Pan de hamburguesa o completo",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "huevo",
+      "soya",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 279.0,
+      "protein": 9.77,
+      "carbs": 50.12,
+      "fat": 3.91
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172796,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-172851",
     "name": "Pavo molido 93% magro, salteado",
     "servingGrams": 120,
@@ -8688,6 +11918,99 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-172928",
+    "name": "Paté de hígado de pollo",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 201.0,
+      "protein": 13.45,
+      "carbs": 6.55,
+      "fat": 13.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172928,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172938",
+    "name": "Salame seco de cerdo",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 407.0,
+      "protein": 22.58,
+      "carbs": 1.6,
+      "fat": 33.72
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172938,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-172941",
+    "name": "Pechuga de pavo en láminas (fiambre)",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 106.0,
+      "protein": 14.81,
+      "carbs": 2.2,
+      "fat": 3.77
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 172941,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -8830,6 +12153,38 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-173410",
+    "name": "Mantequilla con sal",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 717.0,
+      "protein": 0.85,
+      "carbs": 0.06,
+      "fat": 81.11
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173410,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9122,6 +12477,127 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173573",
+    "name": "Aceite de palta",
+    "servingGrams": 10,
+    "defaultGrams": 10,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 884.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173573,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173612",
+    "name": "Trutro corto de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 191.0,
+      "protein": 23.35,
+      "carbs": 0.0,
+      "fat": 10.15
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173612,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173617",
+    "name": "Trutro entero de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 184.0,
+      "protein": 24.03,
+      "carbs": 0.0,
+      "fat": 8.99
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173617,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173625",
+    "name": "Trutro (muslo) de pollo con piel asado",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 232.0,
+      "protein": 23.26,
+      "carbs": 0.0,
+      "fat": 14.71
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173625,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173630",
     "name": "Ala de pollo con piel asada",
     "servingGrams": 120,
@@ -9150,6 +12626,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-173672",
+    "name": "Jurel o caballa del Pacífico crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 158.0,
+      "protein": 20.07,
+      "carbs": 0.0,
+      "fat": 7.89
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173672,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9215,6 +12722,68 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173692",
+    "name": "Salmón sockeye al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 156.0,
+      "protein": 26.48,
+      "carbs": 0.0,
+      "fat": 5.57
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173692,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173704",
+    "name": "Pez espada cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 172.0,
+      "protein": 23.45,
+      "carbs": 0.0,
+      "fat": 7.93
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173704,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173708",
     "name": "Atún claro en aceite, escurrido",
     "servingGrams": 120,
@@ -9277,6 +12846,37 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173717",
+    "name": "Trucha arcoíris de cultivo cruda",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 141.0,
+      "protein": 19.94,
+      "carbs": 0.0,
+      "fat": 6.18
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173717,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173718",
     "name": "Trucha arcoíris de cultivo al horno",
     "servingGrams": 120,
@@ -9305,6 +12905,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-173734",
+    "name": "Porotos negros secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 341.0,
+      "protein": 21.6,
+      "carbs": 62.36,
+      "fat": 1.42
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173734,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9364,6 +12992,62 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173744",
+    "name": "Porotos rojos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 337.0,
+      "protein": 22.53,
+      "carbs": 61.29,
+      "fat": 1.06
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173744,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173746",
+    "name": "Porotos navy cocidos sin sal",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 140.0,
+      "protein": 8.23,
+      "carbs": 26.05,
+      "fat": 0.62
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173746,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173753",
     "name": "Habas secas cocidas sin sal",
     "servingGrams": 150,
@@ -9392,6 +13076,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173756",
+    "name": "Garbanzos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 378.0,
+      "protein": 20.47,
+      "carbs": 62.95,
+      "fat": 6.04
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173756,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173800",
     "name": "Garbanzos en conserva, escurridos",
     "servingGrams": 150,
@@ -9417,6 +13129,98 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-173859",
+    "name": "Chorizo de cerdo crudo",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 296.0,
+      "protein": 13.63,
+      "carbs": 3.78,
+      "fat": 25.1
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173859,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173864",
+    "name": "Jamón de cerdo en láminas",
+    "servingGrams": 40,
+    "defaultGrams": 40,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 164.0,
+      "protein": 16.6,
+      "carbs": 3.63,
+      "fat": 8.8
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173864,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173896",
+    "name": "Germen de trigo tostado",
+    "servingGrams": 15,
+    "defaultGrams": 15,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "per100g": {
+      "kcal": 382.0,
+      "protein": 29.1,
+      "carbs": 49.6,
+      "fat": 10.7
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173896,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9450,6 +13254,64 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173912",
+    "name": "Arroz inflado (cereal)",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 402.0,
+      "protein": 6.3,
+      "carbs": 89.8,
+      "fat": 0.5
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173912,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-173913",
+    "name": "Trigo inflado (cereal)",
+    "servingGrams": 25,
+    "defaultGrams": 25,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "per100g": {
+      "kcal": 364.0,
+      "protein": 14.7,
+      "carbs": 79.6,
+      "fat": 1.2
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173913,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173928",
     "name": "Manzana pelada cocida en agua",
     "servingGrams": 150,
@@ -9475,6 +13337,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-173933",
+    "name": "Jugo de manzana sin azúcar, embotellado",
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 46.0,
+      "protein": 0.1,
+      "carbs": 11.3,
+      "fat": 0.13
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173933,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9534,6 +13424,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173950",
+    "name": "Arándanos congelados sin azúcar",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 0.42,
+      "carbs": 12.17,
+      "fat": 0.64
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173950,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173953",
     "name": "Chirimoya cruda",
     "servingGrams": 150,
@@ -9562,6 +13480,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-173954",
+    "name": "Guindas (cerezas ácidas) crudas",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 50.0,
+      "protein": 1.0,
+      "carbs": 12.18,
+      "fat": 0.3
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 173954,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-173963",
     "name": "Grosellas negras europeas crudas",
     "servingGrams": 100,
@@ -9587,6 +13533,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-174033",
+    "name": "Carne molida de vacuno 85% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 232.0,
+      "protein": 24.62,
+      "carbs": 0.0,
+      "fat": 14.02
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174033,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9651,6 +13628,192 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-174183",
+    "name": "Anchoas en aceite, escurridas",
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 210.0,
+      "protein": 28.89,
+      "carbs": 0.0,
+      "fat": 9.71
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174183,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174197",
+    "name": "Lenguado cocido al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 15.24,
+      "carbs": 0.0,
+      "fat": 2.37
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174197,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174202",
+    "name": "Centolla cocida al vapor",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 97.0,
+      "protein": 19.35,
+      "carbs": 0.0,
+      "fat": 1.54
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174202,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174210",
+    "name": "Camarones crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 71.0,
+      "protein": 13.61,
+      "carbs": 0.91,
+      "fat": 1.01
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174210,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174214",
+    "name": "Almejas crudas",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 14.67,
+      "carbs": 3.57,
+      "fat": 0.96
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174214,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174216",
+    "name": "Choritos (mejillones azules) crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 11.9,
+      "carbs": 3.69,
+      "fat": 2.24
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174216,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-174217",
     "name": "Mejillones azules cocidos en agua o vapor",
     "servingGrams": 120,
@@ -9679,6 +13842,99 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-174218",
+    "name": "Pulpo crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 82.0,
+      "protein": 14.91,
+      "carbs": 2.2,
+      "fat": 1.04
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174218,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174220",
+    "name": "Ostiones crudos",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 69.0,
+      "protein": 12.06,
+      "carbs": 3.18,
+      "fat": 0.49
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174220,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-174223",
+    "name": "Calamar crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mariscos",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 92.0,
+      "protein": 15.58,
+      "carbs": 3.08,
+      "fat": 1.38
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174223,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -9773,6 +14029,35 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-174289",
+    "name": "Hummus comercial",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "fat",
+    "meals": [
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 237.0,
+      "protein": 7.78,
+      "carbs": 15.0,
+      "fat": 17.82
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174289,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-174293",
     "name": "Bebida de soya con chocolate, sin fortificar",
     "servingGrams": 200,
@@ -9831,6 +14116,34 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-174668",
+    "name": "Cóctel de frutas en conserva, en jugo",
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "role": "fruit",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 46.0,
+      "protein": 0.46,
+      "carbs": 11.86,
+      "fat": 0.01
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174668,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-174673",
     "name": "Pomelo rosado crudo",
     "servingGrams": 150,
@@ -9884,6 +14197,37 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-174753",
+    "name": "Carne molida de vacuno 93% magra a la plancha",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 182.0,
+      "protein": 25.56,
+      "carbs": 0.06,
+      "fat": 8.01
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174753,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -10019,6 +14363,39 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "usda-174987",
+    "name": "Croissant de mantequilla",
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 406.0,
+      "protein": 8.2,
+      "carbs": 45.8,
+      "fat": 21.0
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 174987,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
@@ -10176,6 +14553,68 @@ export const foodCatalog: CatalogFood[] = [
     }
   },
   {
+    "id": "usda-175161",
+    "name": "Merluza (whiting) cocida al horno",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 116.0,
+      "protein": 23.48,
+      "carbs": 0.0,
+      "fat": 1.69
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 175161,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "usda-175167",
+    "name": "Salmón atlántico de cultivo crudo",
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pescado",
+      "animal"
+    ],
+    "per100g": {
+      "kcal": 208.0,
+      "protein": 20.42,
+      "carbs": 0.0,
+      "fat": 13.42
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 175167,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
+    }
+  },
+  {
     "id": "usda-175177",
     "name": "Tilapia al horno",
     "servingGrams": 120,
@@ -10260,6 +14699,34 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-09"
+    }
+  },
+  {
+    "id": "usda-175199",
+    "name": "Porotos pintos secos",
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "role": "protein",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [],
+    "per100g": {
+      "kcal": 347.0,
+      "protein": 21.42,
+      "carbs": 62.55,
+      "fat": 1.23
+    },
+    "verified": true,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 175199,
+      "dataset": "SR Legacy",
+      "version": "2018-04",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-04"
     }
   },
   {
