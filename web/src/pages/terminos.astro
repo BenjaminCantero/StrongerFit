@@ -1,0 +1,12 @@
+---
+import { getEntry, render } from 'astro:content';
+import Legal from '../layouts/Legal.astro';
+
+const entry = await getEntry('legal', 'terminos-de-servicio');
+if (!entry) throw new Error('Falta docs/legal/terminos-de-servicio.md');
+const { Content, headings } = await render(entry);
+const title = headings.find((h) => h.depth === 1)?.text ?? 'Términos y condiciones';
+---
+<Legal title={title} description="Reglas de uso, responsabilidades y condiciones del servicio de StrongerFit." path="/terminos">
+  <Content />
+</Legal>

@@ -1,0 +1,12 @@
+---
+import { getEntry, render } from 'astro:content';
+import Legal from '../layouts/Legal.astro';
+
+const entry = await getEntry('legal', 'politica-de-privacidad');
+if (!entry) throw new Error('Falta docs/legal/politica-de-privacidad.md');
+const { Content, headings } = await render(entry);
+const title = headings.find((h) => h.depth === 1)?.text ?? 'Política de privacidad';
+---
+<Legal title={title} description="Qué datos trata StrongerFit, para qué, dónde se guardan y cómo ejercer tus derechos." path="/privacidad">
+  <Content />
+</Legal>
