@@ -1,5 +1,5 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Tabs } from 'expo-router';
+import { Redirect, Tabs } from 'expo-router';
 import type { ComponentProps } from 'react';
 import { useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -26,6 +26,10 @@ export default function TabLayout() {
   const { profile, identity } = useProfile();
   const userId = useOptionalUserId();
   const avatar = profileAvatar(profile.photo);
+  // BR-02: sin sesión y sin onboarding hecho (el perfil sin cuenta vive solo en memoria), las
+  // pestañas no se muestran: la app abre en Bienvenida. El anchor del Stack no basta, porque '/'
+  // existe sin sesión y expo-router lo abre encima de Bienvenida.
+  if (!userId && !profile.onboarding) return <Redirect href="/welcome" />;
   // Las pestañas leen la identidad guardada (SY-02): se espera antes de mostrarlas.
   if (userId && !identity.data) {
     return <View style={{ flex: 1, justifyContent: 'center', padding: 24, paddingTop: insets.top + 24, backgroundColor: colors.canvas }}>
