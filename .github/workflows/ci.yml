@@ -19,6 +19,10 @@ jobs:
         with:
           deno-version: v2.9.6
       - run: npm ci
+      # Las pruebas de web/test/build.test.ts revisan el sitio compilado (CSP, enlaces, sitemap).
+      - run: npm run build -w @strongerfit/web
+        env:
+          ALLOW_LEGAL_DRAFTS: '1'
       - run: npm run check
       - run: npx expo export --platform android --platform web
         working-directory: frontend

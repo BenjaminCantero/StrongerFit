@@ -8,6 +8,7 @@ import { describe, expect, it } from 'vitest';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const vercelJson = fileURLToPath(new URL('../vercel.json', import.meta.url));
 const built = existsSync(join(dist, 'index.html'));
+if (!built && process.env.CI) throw new Error('web/dist no existe en CI: compila el sitio antes de las pruebas.');
 if (!built) console.warn('web/dist no existe: se omiten las pruebas de build. Ejecuta `ALLOW_LEGAL_DRAFTS=1 npm run build -w @strongerfit/web`.');
 
 const PAGES = ['index.html', 'privacidad.html', 'terminos.html', 'eliminar-cuenta.html', 'contacto.html', '404.html'];
