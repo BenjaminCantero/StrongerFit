@@ -34,6 +34,8 @@ const faqs = [
   .list { margin-top: var(--space-8); display: grid; gap: var(--space-3); max-width: 800px; }
   details { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-md); padding: 0 var(--space-6); }
   summary { cursor: pointer; font-weight: 700; min-height: 56px; display: flex; align-items: center; }
+  summary::after { content: '+'; margin-left: auto; padding-left: var(--space-4); font-size: 1.5rem; color: var(--forest); }
+  details[open] summary::after { content: '−'; }
   details p { margin: 0 0 var(--space-6); color: var(--muted); }
   details p a { color: var(--forest); }
 </style>

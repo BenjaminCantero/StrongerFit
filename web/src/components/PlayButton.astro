@@ -4,4 +4,4 @@ const { class: className = '' } = Astro.props as { class?: string };
 ---
 {PLAY_URL
   ? <a class:list={['btn btn-primary', className]} href={PLAY_URL} rel="noopener">Descargar en Google Play</a>
-  : <span class:list={['btn btn-disabled', className]} aria-disabled="true">Próximamente en Google Play</span>}
+  : <span class:list={['btn btn-disabled', className]}>Próximamente en Google Play</span>}

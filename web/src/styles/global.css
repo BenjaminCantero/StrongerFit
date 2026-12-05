@@ -59,8 +59,9 @@ a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--green); }
 .btn-primary:hover { background: var(--honey-hover); text-decoration: none; }
 .btn-dark { background: var(--forest); color: var(--cream); }
 .btn-dark:hover { background: var(--forest-hover); text-decoration: none; }
-.btn-dark[disabled] { opacity: 0.6; cursor: progress; }
+.btn-dark[disabled] { cursor: progress; }
 .btn-disabled { background: var(--forest-line); color: var(--disabled-text); cursor: default; }
+/* Solo para fondos oscuros: el subrayado cobre no llega a 3:1 sobre arena. */
 .btn-link {
   min-height: 48px; display: inline-flex; align-items: center; padding: 0 var(--space-1);
   font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--copper);
