@@ -18,10 +18,13 @@ const features = [
 ---
 <section class="section features" aria-labelledby="funciones">
   <div class="container">
-    <SectionTitle number="03" id="funciones">Todo lo que <span class="highlight">necesitas</span></SectionTitle>
-    <ul class="grid">
+    <div class="heading">
+      <SectionTitle id="funciones">Todo acompaña<br /><span class="highlight">tu constancia.</span></SectionTitle>
+      <p>Menos pestañas, menos cálculos mentales. Lo esencial para sostener tu proceso está en el mismo lugar.</p>
+    </div>
+    <ul class="grid stagger">
       {features.map(({ icon: Icon, title, text }) => (
-        <li class="card">
+        <li class="card reveal">
           <span class="icon"><Icon size={24} aria-hidden="true" /></span>
           <h3>{title}</h3>
           <p>{text}</p>
@@ -32,12 +35,25 @@ const features = [
 </section>
 
 <style>
-  .features { padding-top: 0; }
+  .features { background: var(--cream); }
+  .heading { display: grid; gap: var(--space-6); align-items: end; }
+  .heading > p { max-width: 34ch; color: var(--muted); margin: 0; }
   .grid { list-style: none; padding: 0; margin: var(--space-8) 0 0; display: grid; gap: var(--space-4); }
-  .card { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius-md); padding: var(--space-6); }
-  .icon { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--forest); color: var(--honey); margin-bottom: var(--space-4); }
+  .card {
+    position: relative; background: transparent; border-top: 1px solid var(--card-line);
+    padding: var(--space-6) 0;
+    transition: transform var(--dur-base) var(--ease-out),
+      border-color var(--dur-base) var(--ease-out);
+  }
+  .card:hover, .card:focus-within { transform: translateX(6px); border-color: var(--copper); }
+  .icon {
+    display: inline-grid; place-items: center; width: 44px; height: 44px; color: var(--copper-text);
+    margin-bottom: var(--space-4); border: 1px solid currentColor; border-radius: 50%;
+    transition: transform var(--dur-base) var(--ease-spring), color var(--dur-base) var(--ease-out);
+  }
+  .card:hover .icon, .card:focus-within .icon { transform: rotate(-9deg); color: var(--green); }
   h3 { margin-bottom: var(--space-2); }
   p { color: var(--muted); margin: 0; }
-  @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 640px) { .heading { grid-template-columns: 1fr minmax(14rem, .6fr); } .grid { grid-template-columns: repeat(2, 1fr); column-gap: var(--space-12); } }
   @media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 </style>

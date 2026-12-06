@@ -1,14 +1,14 @@
 /* Paleta "Bosque y miel" — solo para el sitio web; la app mantiene la suya.
    El test web/src/lib/contrast.test.ts lee este archivo: cada color va en formato #RRGGBB. */
 :root {
-  --forest: #22332A;
-  --forest-line: #33473B;
-  --forest-hover: #2E4538;
+  --forest: #263D30;
+  --forest-line: #344E3E;
+  --forest-hover: #31503F;
   --honey: #E3C766;
   --honey-hover: #EBD488;
-  --copper: #C98B52;
+  --copper: #D39A62;
   --copper-text: #8A5A2B;
-  --green: #4F7A57; /* solo titulares ≥ 24 px sobre claro (3:1) */
+  --green: #4F8459; /* solo titulares ≥ 24 px sobre claro (3:1) */
   --sand: #F5F1E8;
   --card: #FFFFFF;
   --card-line: #E6DECD;
@@ -36,4 +36,16 @@
 
   --content: 1120px;
   --measure: 70ch;
+
+  /* Sistema de movimiento: duraciones, curvas y distancias reutilizables.
+     Todo el sitio anima con estos valores; no uses números mágicos sueltos. */
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);       /* salida expo: arranca rápido, se asienta */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* rebote breve para hover/press */
+
+  --rise: 18px;      /* desplazamiento vertical de entrada */
+  --lift: -4px;      /* elevación al hover */
 }

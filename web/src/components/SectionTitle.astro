@@ -1,5 +1,4 @@
 ---
-const { number, id } = Astro.props as { number: string; id: string };
+const { id } = Astro.props as { id: string };
 ---
-<span class="section-number" aria-hidden="true">{number}</span>
-<h2 id={id}><slot /></h2>
+<h2 id={id} class="reveal"><slot /></h2>

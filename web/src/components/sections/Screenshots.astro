@@ -16,11 +16,11 @@ const shots = [
 ---
 <section class="section-dark section" aria-labelledby="capturas">
   <div class="container">
-    <SectionTitle number="04" id="capturas">Mira la <span class="highlight">app</span></SectionTitle>
+    <SectionTitle id="capturas">Tu semana,<br /><span class="highlight">a la vista.</span></SectionTitle>
   </div>
-  <ul class="strip container" tabindex="0" aria-label="Capturas de pantalla (desliza para ver más)">
+  <ul class="strip container stagger" tabindex="0" aria-label="Capturas de pantalla (desliza para ver más)">
     {shots.map((shot) => (
-      <li>
+      <li class="reveal">
         <figure>
           <PhoneFrame src={shot.src} alt={shot.alt} />
           <figcaption>{shot.caption}</figcaption>
@@ -35,9 +35,26 @@ const shots = [
     list-style: none; padding: 0; margin-top: var(--space-8);
     display: flex; gap: var(--space-6); overflow-x: auto; scroll-snap-type: x mandatory;
     padding-bottom: var(--space-4);
+    scrollbar-color: var(--forest-line) transparent;
   }
   .strip li { scroll-snap-align: start; flex: none; }
-  figure { margin: 0; }
-  figcaption { margin-top: var(--space-3); font-weight: 700; }
-  .strip :global(.phone) { width: 220px; border-radius: 30px; border-bottom: 8px solid var(--forest-line); }
+  figure {
+    margin: 0; border-radius: 34px 34px 0 0;
+    transition: transform var(--dur-base) var(--ease-out);
+  }
+  .strip li:hover figure, .strip li:focus-within figure { transform: translateY(var(--lift)); }
+  figcaption {
+    margin-top: var(--space-3); font-weight: 700;
+    transition: color var(--dur-fast) var(--ease-out);
+  }
+  .strip li:hover figcaption, .strip li:focus-within figcaption { color: var(--honey); }
+  .strip :global(.phone) {
+    width: 220px; border-radius: 30px; border-bottom: 8px solid var(--forest-line);
+    transition: box-shadow var(--dur-base) var(--ease-out), border-color var(--dur-base) var(--ease-out);
+  }
+  .strip li:hover :global(.phone), .strip li:focus-within :global(.phone) {
+    border-color: var(--copper);
+    box-shadow: 0 26px 50px -30px rgba(0, 0, 0, 0.7);
+  }
+  .strip li:first-child figcaption { color: var(--honey); }
 </style>

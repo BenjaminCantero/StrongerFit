@@ -4,7 +4,6 @@ import { NAV } from '../config';
 import PlayButton from './PlayButton.astro';
 ---
 <header class="site-header">
-  <div class="stripe" aria-hidden="true"></div>
   <div class="container bar">
     <a class="logo" href="/" aria-label="StrongerFit, inicio">STRONGERFIT</a>
     <nav aria-label="Principal" class="desktop-nav">
@@ -22,12 +21,25 @@ import PlayButton from './PlayButton.astro';
 
 <style>
   .site-header { position: sticky; top: 0; z-index: 50; background: var(--forest); color: var(--cream); }
-  .stripe { height: 6px; background: linear-gradient(90deg, var(--honey) 0 33.3%, var(--copper) 33.3% 66.6%, var(--green) 66.6%); }
-  .bar { display: flex; align-items: center; gap: var(--space-6); min-height: 4rem; }
-  .logo { font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.04em; text-decoration: none; margin-right: auto; }
+  .bar { display: flex; align-items: center; gap: var(--space-6); min-height: 4.5rem; }
+  .logo {
+    font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.04em; text-decoration: none; margin-right: auto;
+    transition: color var(--dur-fast) var(--ease-out);
+  }
+  .logo:hover { color: var(--honey); text-decoration: none; }
   ul { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-6); }
-  nav a { text-decoration: none; font-weight: 500; display: inline-flex; min-height: 48px; align-items: center; }
-  nav a:hover { text-decoration: underline; }
+  nav a {
+    position: relative; text-decoration: none; font-weight: 500;
+    display: inline-flex; min-height: 48px; align-items: center;
+    transition: color var(--dur-fast) var(--ease-out);
+  }
+  nav a::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0.55rem; height: 2px;
+    background: var(--honey); transform: scaleX(0); transform-origin: center;
+    transition: transform var(--dur-base) var(--ease-out);
+  }
+  nav a:hover { text-decoration: none; color: var(--honey); }
+  nav a:hover::after, nav a:focus-visible::after { transform: scaleX(1); }
   .mobile-nav { display: none; position: relative; }
   .mobile-nav summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 48px; height: 48px; }
   .mobile-nav summary::-webkit-details-marker { display: none; }

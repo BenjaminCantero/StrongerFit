@@ -7,6 +7,14 @@ export const SUPABASE_URL = import.meta.env.PUBLIC_SUPABASE_URL ?? '';
 export const SUPABASE_ANON_KEY = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? '';
 export const API_URL = import.meta.env.PUBLIC_API_URL ?? '';
 
+// Crédito del pie de página.
+export const AUTHOR = {
+  name: 'Benjamin Cantero',
+  url: 'https://mi-portafolio-gilt-six.vercel.app/',
+  studio: 'Cosmo Software',
+  studioUrl: 'https://portafolioweb-inky.vercel.app/',
+} as const;
+
 export const NAV = [
   { href: '/#que-es', label: 'Qué es' },
   { href: '/#funciones', label: 'Funciones' },
