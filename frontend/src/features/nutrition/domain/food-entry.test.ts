@@ -173,3 +173,22 @@ describe('alimentos iniciales', () => {
     expect(initialFoodChoices(foodsCatalog, [])).toEqual({ label: 'Sugeridos', foods: foodsCatalog.slice(0, 8) });
   });
 });
+
+describe('exploración y agregado rápido', () => {
+  it('filtra por el grupo del catálogo y deja los alimentos sin grupo en otros', async () => {
+    const { foodsInCategory } = await import('./food-entry');
+    const foods = [{ ...foodsCatalog[0]!, role: 'protein' as const }, { ...foodsCatalog[1]!, role: 'fruit' as const }, { ...foodsCatalog[2]!, role: undefined }];
+    expect(foodsInCategory(foods, 'fruit').map((food) => food.id)).toEqual([foods[1]!.id]);
+    expect(foodsInCategory(foods, 'other').map((food) => food.id)).toEqual([foods[2]!.id]);
+  });
+  it('ordena por frecuencia, incluye acompañamientos y omite alimentos ajenos al catálogo', async () => {
+    const { frequentFoods } = await import('./food-entry');
+    const item = (foodId: string) => ({ foodId, name: '', grams: 1, nutrients: { kcal: 0, protein: 0, carbs: 0, fat: 0 } });
+    expect(frequentFoods(foodsCatalog, [{ items: [item('chicken'), item('bread')] }, { items: [item('bread'), item('missing')] }]).map((food) => food.id)).toEqual(['bread', 'chicken']);
+  });
+  it('crea la entrada de la comida elegida con la porción predeterminada y sus nutrientes', async () => {
+    const { quickFoodEntry } = await import('./food-entry');
+    const food = foodsCatalog[0]!;
+    expect(quickFoodEntry(food, 'dinner')).toMatchObject({ meal: 'dinner', items: [{ foodId: food.id, grams: food.defaultGrams, unit: 'g' }], nutrients: { kcal: food.per100g.kcal * food.defaultGrams / 100 } });
+  });
+});

@@ -15,7 +15,7 @@ import { FoodSuggestions } from './components/FoodSuggestions';
 import { MealSelector } from './components/MealSelector';
 import { NutrientBreakdown } from './components/NutrientBreakdown';
 import { QuantityCard } from './components/QuantityCard';
-import { canConfirm, type Food, type FoodEntry, type InitialFoodDraft } from './domain/food-entry';
+import { canConfirm, quickFoodEntry, type Food, type FoodEntry, type InitialFoodDraft } from './domain/food-entry';
 import type { DiaryEntry } from './domain/diary';
 import { useFoodEntry } from './useFoodEntry';
 
@@ -45,7 +45,7 @@ function FoodEntryPanel({ foods, entries, initial, onExit, onSave }: Props) {
     <View style={styles.screen}>
       <Screen>
         {preview && <PreviewNotice>Vista previa · Catálogo de ejemplo</PreviewNotice>}
-        {!showDetail ? <FoodSearch foods={foods} entries={entries} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
+        {!showDetail ? <FoodSearch foods={foods} entries={entries} meal={draft.meal} onMeal={(meal) => send({ type: 'select-meal', meal })} onQuickAdd={(food) => { const entry = quickFoodEntry(food, draft.meal); if (entry) onSave(entry); }} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
           <AppPressable accessibilityRole="button" onPress={() => setShowDetail(false)}><AppText variant="label" tone="brand">Buscar otro alimento</AppText></AppPressable>
           <FoodSummary food={food} />
           <QuantityCard food={food} draft={draft} onMode={(mode) => send({ type: 'set-mode', mode })}
