@@ -41,7 +41,7 @@ export function FoodSearch({ foods, entries, meal, onMeal, onSelect, onQuickAdd 
   const deferredQuery = useDeferredValue(query);
   const searching = query.trim().length > 0;
   const choices = useMemo(() => initialFoodChoices(foods, entries), [foods, entries]);
-  const frequent = useMemo(() => frequentFoods(foods, entries), [foods, entries]);
+  const frequent = useMemo(() => frequentFoods(foods, entries, 8, choices.label === 'Recientes' ? choices.foods.map((food) => food.id) : []), [foods, entries, choices]);
   const categories = useMemo(() => foodCategories.filter((item) => foods.some((food) => foodCategory(food) === item.id)), [foods]);
   const results = useMemo(() => searching ? searchFoods(foods, deferredQuery, 30) : category ? foodsInCategory(foods, category).slice(0, 30) : [], [foods, deferredQuery, searching, category]);
   const rows = (items: readonly Food[], match = '') => items.map((food) => <FoodRow key={food.id} food={food} query={match} onSelect={onSelect} onQuickAdd={onQuickAdd} />);

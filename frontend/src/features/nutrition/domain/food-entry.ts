@@ -86,10 +86,11 @@ export type FoodCategory = typeof foodCategories[number]['id'];
 export const foodCategory = (food: Food): FoodCategory => food.role ?? 'other';
 export const foodsInCategory = (foods: readonly Food[], category: FoodCategory): Food[] => foods.filter((food) => foodCategory(food) === category);
 
-export function frequentFoods(foods: readonly Food[], entries: readonly { items: FoodEntry['items'] }[], limit = 8): Food[] {
+export function frequentFoods(foods: readonly Food[], entries: readonly { items: FoodEntry['items'] }[], limit = 8, excludedIds: readonly string[] = []): Food[] {
   const counts = new Map<string, number>();
+  const excluded = new Set(excludedIds);
   for (const entry of entries) for (const item of entry.items) counts.set(item.foodId, (counts.get(item.foodId) ?? 0) + 1);
-  return foods.filter((food) => counts.has(food.id)).sort((a, b) => counts.get(b.id)! - counts.get(a.id)! || a.name.localeCompare(b.name, 'es')).slice(0, limit);
+  return foods.filter((food) => (counts.get(food.id) ?? 0) >= 2 && !excluded.has(food.id)).sort((a, b) => counts.get(b.id)! - counts.get(a.id)! || a.name.localeCompare(b.name, 'es')).slice(0, limit);
 }
 
 export function quickFoodEntry(food: Food, meal: MealId): FoodEntry | null {
