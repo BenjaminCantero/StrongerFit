@@ -9,7 +9,7 @@ import type { DiaryEntry } from '../domain/diary';
 import type { FoodEntry, MealId } from '../domain/food-entry';
 import type { GoalSettings } from '../domain/goals';
 import { diaryFromRows, foodLogRows, mealPlanFromRows, mealPlanPayload, nutritionPlanFromRow, targetsRow, weightsFromRows,
-  type swapChanges } from './nutrition.mappers';
+  savedFoodFromRow, savedFoodPayload, type swapChanges } from './nutrition.mappers';
 
 function requireId(id: string | null | undefined): string {
   if (!id) throw new DataError('unknown');
@@ -24,11 +24,16 @@ export async function fetchFoodLogs(date: string, idFor: (entryId: string) => nu
 export type DiaryWrite =
   | { kind: 'add'; date: string; entry: FoodEntry }
   | { kind: 'update'; before: DiaryEntry; entry: FoodEntry }
+  | { kind: 'delete-entry'; entry: DiaryEntry }
   | { kind: 'delete-meal'; date: string; meal: MealId };
 
 // Editar inserta primero el registro nuevo y después borra el anterior: si el borrado falla
 // queda un duplicado visible, nunca se pierde el registro.
 export async function writeDiary(write: DiaryWrite): Promise<void> {
+  if (write.kind === 'delete-entry') {
+    if (write.entry.entryId) unwrap(await db().from('food_logs').delete().eq('entry_id', write.entry.entryId));
+    return;
+  }
   if (write.kind === 'delete-meal') {
     unwrap(await db().from('food_logs').delete().eq('logged_on', write.date).eq('meal', write.meal));
     return;
@@ -78,4 +83,19 @@ export async function fetchWeights(): Promise<WeightRecord[]> {
 
 export async function recordWeight(date: string, kg: number): Promise<void> {
   unwrap(await db().from('body_measurements').upsert({ measured_on: date, weight_kg: kg }, { onConflict: 'user_id,measured_on' }));
+}
+
+export async function fetchSavedFoods() {
+  const rows = unwrap(await db().from('saved_food_combinations').select('*').order('created_at')) ?? [];
+  return rows.map(savedFoodFromRow);
+}
+
+export async function saveSavedFood(meal: import('../domain/saved-food').SavedFood): Promise<void> {
+  const payload = savedFoodPayload(meal);
+  if (meal.id) unwrap(await db().from('saved_food_combinations').update(payload).eq('id', meal.id));
+  else unwrap(await db().from('saved_food_combinations').insert(payload));
+}
+
+export async function deleteSavedFood(id: string): Promise<void> {
+  unwrap(await db().from('saved_food_combinations').delete().eq('id', id));
 }

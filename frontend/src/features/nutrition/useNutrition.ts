@@ -5,7 +5,7 @@ import { userKey } from '../../lib/data/keys';
 import { SessionContext } from '../account/SessionContext';
 import { swapChanges } from './data/nutrition.mappers';
 import { fetchFoodLogs, fetchMealPlan, fetchNutritionPlan, fetchWeights, recordWeight, saveMealPlan, saveNutritionTargets, swapMeals,
-  writeDiary, type DiaryWrite } from './data/nutrition.repository';
+  writeDiary, fetchSavedFoods, saveSavedFood, deleteSavedFood, type DiaryWrite } from './data/nutrition.repository';
 import type { GoalSettings } from './domain/goals';
 
 export const nutritionKey = (userId: string) => userKey(userId, 'nutrition');
@@ -43,3 +43,7 @@ export const useSaveMealPlan = () => useUserMutation(({ plan, nutritionTargetId,
 export const useSwapMeals = () => useUserMutation(({ planId, before, after }: { planId: string; before: MealPlan; after: MealPlan }) =>
   swapMeals(planId, swapChanges(before, after)));
 export const useRecordWeight = () => useUserMutation(({ date, kg }: { date: string; kg: number }) => recordWeight(date, kg));
+
+export const useSavedFoods = () => useUserQuery(['nutrition', 'saved-foods'], fetchSavedFoods);
+export const useSaveSavedFood = () => useUserMutation(saveSavedFood);
+export const useDeleteSavedFood = () => useUserMutation(deleteSavedFood);

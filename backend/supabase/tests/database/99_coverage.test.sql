@@ -11,7 +11,7 @@ insert into manifest values
   ('workout_plans'), ('workout_days'), ('workout_exercises'), ('workout_sessions'), ('performed_sets'),
   ('session_exercise_energy'),
   ('load_suggestions'), ('timer_presets'), ('recommendation_runs'),
-  ('nutrition_targets'), ('food_logs'), ('meal_plans'), ('planned_meals'), ('body_measurements'),
+  ('nutrition_targets'), ('food_logs'), ('saved_food_combinations'), ('meal_plans'), ('planned_meals'), ('body_measurements'),
   ('weight_goals'), ('data_requests');
 grant select on manifest to anon;
 

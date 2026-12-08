@@ -167,3 +167,10 @@ temporizador llega una notificación local; el permiso se pide al iniciar el pri
 La sesión se guarda como borrador (SQLite; localStorage en web) en cada cambio y se
 retoma desde Entrenar («Tienes una sesión en curso») o al reabrir la misma sesión.
 Al finalizar se registra una sola vez y el borrador se elimina (CA-03).
+
+
+### Mi comida
+
+Desde el buscador se puede armar una comida con varios alimentos, ajustar gramos o elegir una medida casera por ingrediente y revisar el total antes de registrarla. El nombre sugerido se construye con los alimentos y se puede reemplazar; el diario presenta la combinación como un registro desplegable. Los controles usan etiquetas descriptivas, áreas táctiles amplias y diseños que admiten texto de mayor tamaño y pantallas angostas.
+
+Las comidas guardadas pertenecen a la persona y conservan solamente alimento y gramos. Al reutilizarlas se consultan los valores actuales del catálogo; el diario conserva el snapshot y la procedencia de cada ingrediente. Si un alimento ya no existe, se avisa y no se registra una comida incompleta.

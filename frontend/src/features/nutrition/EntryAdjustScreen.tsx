@@ -13,12 +13,13 @@ import { clampItemGrams, MAX_ITEM_GRAMS, MIN_ITEM_GRAMS, rescaleEntry, sourceLab
 import type { FoodEntry } from './domain/food-entry';
 import { formatGrams, formatKcal, formatMacro, mealLabels } from './presentation';
 
-type Props = { entry: FoodEntry; onSave: (entry: FoodEntry) => void; onExit: () => void };
+type Props = { entry: FoodEntry; onSave: (entry: FoodEntry) => void; onExit: () => void; onDelete?: () => void };
 
 // Edición de registros de código de barras o foto: gramos por ítem y comida.
-export function EntryAdjustScreen({ entry, onSave, onExit }: Props) {
+export function EntryAdjustScreen({ entry, onSave, onExit, onDelete }: Props) {
   const [grams, setGrams] = useState(() => entry.items.map((item) => item.grams));
   const [meal, setMeal] = useState(entry.meal);
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const next = rescaleEntry(entry, grams, meal);
   const changed = !!next && (meal !== entry.meal || grams.some((value, index) => value !== entry.items[index]!.grams));
 
@@ -67,6 +68,7 @@ export function EntryAdjustScreen({ entry, onSave, onExit }: Props) {
       <View style={styles.footerContent}>
         <AppButton label={`Guardar en ${mealLabels[meal]}`} icon="checkmark-circle-outline" disabled={!changed}
           onPress={() => { if (next) onSave(next); }} style={styles.confirm} />
+        {onDelete && <AppButton label={confirmDelete ? 'Confirmar eliminación' : 'Eliminar registro'} variant="danger" onPress={() => { if (confirmDelete) onDelete(); else setConfirmDelete(true); }} />}
         <AppButton label="Cancelar" variant="ghost" onPress={onExit} />
       </View>
     </SafeAreaView>

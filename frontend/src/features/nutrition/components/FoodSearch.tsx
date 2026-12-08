@@ -1,6 +1,8 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useDeferredValue, useMemo, useState, type ComponentProps } from 'react';
 import { Image, Keyboard, StyleSheet, Text, TextInput, View } from 'react-native';
+import { AppButton } from '../../../components/ui/AppButton';
+import type { SavedFood } from '../domain/saved-food';
 import { AppPressable } from '../../../components/ui/AppPressable';
 import { AppText } from '../../../components/ui/AppText';
 import { colors, fontFamily, layout, radius, spacing } from '../../../theme';
@@ -33,8 +35,8 @@ function FoodRow({ food, query, onSelect, onQuickAdd }: { food: Food; query: str
   </View>;
 }
 
-type Props = { foods: readonly Food[]; entries: readonly { date: string; items: FoodEntry['items'] }[]; meal: MealId; onMeal: (meal: MealId) => void; onSelect: (id: string) => void; onQuickAdd: (food: Food) => void };
-export function FoodSearch({ foods, entries, meal, onMeal, onSelect, onQuickAdd }: Props) {
+type Props = { foods: readonly Food[]; entries: readonly { date: string; items: FoodEntry['items'] }[]; meal: MealId; onMeal: (meal: MealId) => void; onSelect: (id: string) => void; onQuickAdd: (food: Food) => void; onBuilder?: () => void; savedFoods: readonly SavedFood[]; onSavedAdd: (meal: SavedFood) => void; onSavedEdit: (meal: SavedFood) => void; onSavedDelete: (meal: SavedFood) => void };
+export function FoodSearch({ foods, entries, meal, onMeal, onSelect, onQuickAdd, onBuilder, savedFoods, onSavedAdd, onSavedEdit, onSavedDelete }: Props) {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<FoodCategory | null>(null);
   const [changingMeal, setChangingMeal] = useState(false);
@@ -55,6 +57,12 @@ export function FoodSearch({ foods, entries, meal, onMeal, onSelect, onQuickAdd 
     <View style={styles.search}><Ionicons name="search-outline" size={21} color={colors.brand} /><TextInput accessibilityLabel="Buscar alimento" placeholder="Buscar alimento…" value={query} selectTextOnFocus autoCorrect={false} onChangeText={setQuery} style={styles.input} placeholderTextColor={colors.muted} selectionColor={colors.brandSoft} cursorColor={colors.brand} />
       {!!query && <AppPressable accessibilityRole="button" accessibilityLabel="Borrar búsqueda" onPress={() => setQuery('')} style={styles.clear}><Ionicons name="close" size={20} color={colors.muted} /></AppPressable>}
     </View>
+    {!searching && !category && <>{onBuilder && <AppButton label="Armar mi comida" icon="add-circle-outline" variant="secondary" onPress={onBuilder} />}
+      {!!savedFoods.length && <View style={styles.section}><AppText variant="heading" accessibilityRole="header">Mis comidas</AppText>
+        {savedFoods.map((saved) => <View key={saved.id} style={styles.card}><AppText variant="strong">{saved.name}</AppText><AppText tone="muted">{saved.items.length} alimentos</AppText>
+          <View style={styles.chips}><AppButton label={`Agregar ${saved.name}`} icon="add" onPress={() => onSavedAdd(saved)} />
+            <AppButton label="Editar" variant="secondary" onPress={() => onSavedEdit(saved)} /><AppButton label="Eliminar" variant="danger" onPress={() => onSavedDelete(saved)} /></View></View>)}
+      </View>}</>}
     {!searching && <View style={styles.section}><AppText variant="heading" accessibilityRole="header">Explorar por categoría</AppText><View style={styles.chips}>{categories.map((item) => <AppPressable key={item.id} accessibilityRole="button" accessibilityState={{ selected: category === item.id }} onPress={() => { setCategory(category === item.id ? null : item.id); Keyboard.dismiss(); }} style={[styles.chip, category === item.id && styles.chipSelected]}><Ionicons name={icons[item.id]} size={18} color={colors.brand} /><AppText variant="label">{item.label}</AppText></AppPressable>)}</View></View>}
     {searching || category ? <View style={styles.section}><AppText variant="heading" accessibilityRole="header">{searching ? 'Resultados' : foodCategories.find((item) => item.id === category)?.label}</AppText><AppText variant="caption" tone="muted">{resultCountLabel(results.length)}{results.length === 30 ? ' · mostrando los primeros 30' : ''}</AppText><View style={styles.card}>{results.length ? rows(results, searching ? deferredQuery : '') : <View style={styles.empty}><Ionicons name="search-outline" size={28} color={colors.brand} /><AppText variant="strong">No encontramos alimentos</AppText><AppText tone="muted">Prueba con otro nombre, revisa la escritura o busca pollo, palta o marraqueta.</AppText></View>}</View></View> : <>
       {choices.label === 'Recientes' && <View style={styles.section}><AppText variant="heading" accessibilityRole="header">Recientes</AppText><View style={styles.card}>{rows(choices.foods)}</View></View>}

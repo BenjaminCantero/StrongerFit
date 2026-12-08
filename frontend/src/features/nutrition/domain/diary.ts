@@ -32,7 +32,7 @@ function validEntry(entry: FoodEntry): boolean {
 
 function snapshot(entry: FoodEntry, id: number, date: string): DiaryEntry {
   const items = entry.items.map((item) => ({ ...item, nutrients: { ...item.nutrients } }));
-  return { id, date, meal: entry.meal, items, nutrients: sumNutrients(items.map((item) => item.nutrients)) };
+  return { id, date, name: entry.name, meal: entry.meal, items, nutrients: sumNutrients(items.map((item) => item.nutrients)) };
 }
 
 export function diaryReducer(state: DiaryState, action: DiaryAction): DiaryState {

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { FoodEntry } from '../domain/food-entry';
 import { proposeMealPlanForTest } from './nutrition.fixtures';
 import { diaryFromRows, foodLogRows, foodSource, mealPlanFromRows, mealPlanPayload, nutritionPlanFromRow, swapChanges, targetsRow,
-  weightsFromRows } from './nutrition.mappers';
+  weightsFromRows, savedFoodFromRow, savedFoodPayload } from './nutrition.mappers';
 
 type Tables = Database['public']['Tables'];
 const catalogFood = foodCatalog[0]!;
@@ -104,4 +104,17 @@ describe('pesajes', () => {
     expect(weightsFromRows([{ measured_on: '2026-11-25', weight_kg: 70.4 }, { measured_on: '2026-11-26', weight_kg: null }]))
       .toEqual([{ date: '2026-11-25', kg: 70.4 }]);
   });
+});
+
+it('guarda identificadores y gramos, y recupera la comida sin nutrientes obsoletos', () => {
+  const saved = { id: '1', name: 'Pan con queso', items: [{ foodId: 'pan', grams: 80 }, { foodId: 'queso', grams: 30 }] };
+  const payload = savedFoodPayload(saved);
+  expect(payload).toEqual({ name: saved.name, items: [{ food_id: 'pan', grams: 80 }, { food_id: 'queso', grams: 30 }] });
+  expect(savedFoodFromRow({ ...payload, id: '1', user_id: 'u', created_at: '', updated_at: '' })).toEqual(saved);
+});
+
+it('el nombre de una combinación sobrevive al diario', () => {
+  const rows = foodLogRows({ ...entry, name: 'Mi once' }, '2026-11-26', 'e1');
+  const stored = rows.map((row, index): Tables['food_logs']['Row'] => ({ ...row, id: `r${index}`, user_id: 'u', created_at: '', updated_at: '' }));
+  expect(diaryFromRows(stored, () => 1)[0]?.name).toBe('Mi once');
 });
