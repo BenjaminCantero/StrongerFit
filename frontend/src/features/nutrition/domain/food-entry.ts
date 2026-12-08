@@ -8,6 +8,9 @@ export type QuantityMode = 'grams' | 'portions';
 export type Food = {
   id: string;
   name: string;
+  sourceName?: string;
+  synonyms?: readonly string[];
+  category?: FoodRole | 'beverage' | 'mixed' | 'dessert';
   per100g: Nutrients;
   servingGrams: number;
   defaultGrams: number;
@@ -81,9 +84,12 @@ export const foodCategories = [
   { id: 'carb', label: 'Cereales y panes' }, { id: 'veg', label: 'Verduras' },
   { id: 'fruit', label: 'Frutas' }, { id: 'fat', label: 'Grasas y frutos secos' },
   { id: 'other', label: 'Otros' },
+  { id: 'beverage', label: 'Bebidas e infusiones' },
+  { id: 'mixed', label: 'Platos y sándwiches' },
+  { id: 'dessert', label: 'Postres y snacks' },
 ] as const;
 export type FoodCategory = typeof foodCategories[number]['id'];
-export const foodCategory = (food: Food): FoodCategory => food.role ?? 'other';
+export const foodCategory = (food: Food): FoodCategory => food.category ?? food.role ?? 'other';
 export const foodsInCategory = (foods: readonly Food[], category: FoodCategory): Food[] => foods.filter((food) => foodCategory(food) === category);
 
 export function frequentFoods(foods: readonly Food[], entries: readonly { items: FoodEntry['items'] }[], limit = 8, excludedIds: readonly string[] = []): Food[] {

@@ -24,6 +24,7 @@ jobs:
         env:
           ALLOW_LEGAL_DRAFTS: '1'
       - run: npm run check
+      - run: python3 scripts/check-food-catalog.py
       - run: npx expo export --platform android --platform web
         working-directory: frontend
       # El bundle de producción no lleva datos de ejemplo, IDs de tarea ni pantallas de desarrollo (CA-30).

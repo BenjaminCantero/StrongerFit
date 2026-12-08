@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline, deterministic USDA SR Legacy CSV import. Python 3 standard library only."""
+"""Offline, deterministic USDA SR Legacy CSV + FNDDS JSON import. Standard library only."""
 import argparse
 import csv
 import hashlib
@@ -140,7 +140,7 @@ def import_catalog(directory, mapping, own, manifest):
         if not isinstance(imported_at, str) or not DATE.match(imported_at):
             raise ValueError(f"{row['id']}: importedAt must be YYYY-MM-DD")
         food = {key: value for key, value in row.items() if key not in {'fdcId', 'dataset', 'usdaDescription', 'importedAt'}}
-        food.update(per100g={key: nutrients[key] for key in manifest['nutrients']}, portions=portions[fid], verified=True, provenance={
+        food.update(sourceName=original['description'], per100g={key: nutrients[key] for key in manifest['nutrients']}, portions=portions[fid], verified=True, provenance={
             'source': 'USDA FoodData Central', 'fdcId': fid, 'dataset': 'SR Legacy',
             'version': manifest['release'], 'license': 'CC0-1.0', 'importedAt': imported_at,
         })
@@ -161,6 +161,82 @@ def import_catalog(directory, mapping, own, manifest):
     return catalog, excluded
 
 
+def import_fndds(path, mapping, manifest, existing):
+    """Only reviewed identities/portions; nutrient amounts always come from the pinned JSON."""
+    if (manifest['dataset'], manifest['release'], manifest['license']) != ('Survey (FNDDS)', '2021-2023', 'CC0-1.0') or not DATE.match(manifest['importedAt']):
+        raise ValueError('FNDDS: unexpected release, license or importedAt')
+    if hashlib.sha256(path.read_bytes()).hexdigest() != manifest['sha256'][path.name]:
+        raise ValueError('FNDDS: SHA-256 mismatch; review source before updating manifest')
+    source = {food['fdcId']: food for food in json.loads(path.read_text())['SurveyFoods']}
+    ids = {food['id'] for food in existing}
+    fdc_ids = {food['provenance'].get('fdcId') for food in existing}
+    names = {food['name'].casefold() for food in existing}
+    catalog, excluded = [], []
+    for row in sorted(mapping, key=lambda food: food['id']):
+        fid = row['fdcId']
+        if row['id'] in ids or fid in fdc_ids or row['name'].casefold() in names:
+            raise ValueError(f'{fid}: duplicate identity or concept')
+        ids.add(row['id'])
+        fdc_ids.add(fid)
+        names.add(row['name'].casefold())
+        original = source.get(fid)
+        if not original or original['dataType'] != 'Survey (FNDDS)' or original['description'] != row['sourceName']:
+            raise ValueError(f'{fid}: missing food, wrong dataset or changed description')
+        if (original['startDate'], original['endDate']) != ('1/1/2021', '12/31/2023'):
+            raise ValueError(f'{fid}: wrong FNDDS survey version')
+        if not row['name'].strip() or not row['synonyms'] or any(not isinstance(s, str) or not s.strip() for s in row['synonyms']):
+            raise ValueError(f'{fid}: Spanish name and search synonyms required')
+        if row['role'] not in ROLES or row['category'] not in {'beverage', 'mixed', 'dessert', 'veg'} or not row['meals'] or not set(row['meals']) <= MEALS or not set(row['tags']) <= TAGS:
+            raise ValueError(f'{fid}: invalid curation')
+        if row['pairingIds']:
+            raise ValueError(f'{fid}: FNDDS diary dishes must not add ingredient pairings')
+        tags = set(row['tags'])
+        if ('lactosa' in tags and 'lacteo' not in tags) or (tags & {'lacteo', 'huevo', 'carne', 'pescado', 'mariscos'} and 'animal' not in tags):
+            raise ValueError(f'{fid}: inconsistent restriction tags')
+        nutrients = {}
+        for field, spec in manifest['nutrients'].items():
+            matches = [n for n in original['foodNutrients'] if str(n['nutrient']['id']) == spec['id']]
+            if len(matches) > 1:
+                raise ValueError(f'{fid}: duplicate nutrient {field}')
+            if matches:
+                nutrient = matches[0]['nutrient']
+                if (nutrient['name'], nutrient['unitName'].upper()) != (spec['name'], spec['unit']):
+                    raise ValueError(f'{fid}: unexpected nutrient definition/unit')
+                nutrients[field] = matches[0].get('amount')
+        missing = [field for field in manifest['nutrients'] if not isinstance(nutrients.get(field), (int, float)) or not math.isfinite(nutrients[field]) or nutrients[field] < 0]
+        if missing:
+            excluded.append({'id': row['id'], 'fdcId': fid, 'missing': missing})
+            continue
+        if nutrients['kcal'] > 950 or any(nutrients[k] > 100 for k in ['protein', 'carbs', 'fat']) or sum(nutrients[k] for k in ['protein', 'carbs', 'fat']) > 101:
+            raise ValueError(f'{fid}: implausible nutrients')
+        portions = []
+        originals = {p['id']: p for p in original['foodPortions']}
+        for portion in row['portionMapping']:
+            src = originals.get(portion['sourceId'])
+            if not src or src['portionDescription'] != portion['sourceDescription'] or src['measureUnit']['id'] != 9999:
+                raise ValueError(f'{fid}: changed portion identity')
+            multiplier = portion.get('multiplier', 1)
+            # USDA's US cup = 8 US fluid ounces. Use only the explicit no-ice liquid weight.
+            if multiplier != 1 and not (multiplier == 8 and portion['sourceDescription'] == '1 fl oz (no ice)' and portion['label'] == '1 taza'):
+                raise ValueError(f'{fid}: unreviewed portion conversion')
+            grams = round(src['gramWeight'] * multiplier, 2)
+            if not re.match(r'^1 [a-záéíóúñ ]+$', portion['label']) or not isinstance(grams, (float, int)) or not math.isfinite(grams) or not 0 < grams <= MAX_PORTION_GRAMS:
+                raise ValueError(f'{fid}: invalid portion')
+            portions.append({'label': portion['label'], 'grams': grams})
+        if not 1 <= len(portions) <= MAX_PORTIONS or len({p['label'] for p in portions}) != len(portions):
+            raise ValueError(f'{fid}: reviewed household portions required')
+        portions.sort(key=lambda p: (p['grams'], p['label']))
+        if not any(p['grams'] == row['defaultGrams'] for p in portions) or row['servingGrams'] != row['defaultGrams']:
+            raise ValueError(f'{fid}: default must be a reviewed source portion')
+        food = {key: value for key, value in row.items() if key not in {'fdcId', 'portionMapping'}}
+        food.update(per100g=nutrients, portions=portions, verified=True, planningEligible=False, provenance={
+            'source': 'USDA FoodData Central', 'fdcId': fid, 'dataset': 'FNDDS',
+            'version': manifest['release'], 'license': 'CC0-1.0', 'importedAt': manifest['importedAt'],
+        })
+        catalog.append(food)
+    return catalog, excluded
+
+
 def render(catalog):
     return ('// Generated by scripts/import-foods.py. Do not edit.\n'
             "import type { CatalogFood } from './foods';\n\n"
@@ -170,10 +246,15 @@ def render(catalog):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path, help='Unzipped official SR Legacy CSV directory')
+    parser.add_argument('--fndds', type=Path, required=True, help='Official surveyDownload.json (FNDDS 2021-2023)')
     parser.add_argument('--check', action='store_true', help='Compare bytes without modifying files')
     args = parser.parse_args()
     mapping, own, manifest = [json.loads((DATA / name).read_text()) for name in ['food-mapping.json', 'unverified-foods.json', 'usda-release.json']]
     catalog, excluded = import_catalog(args.directory, mapping, own, manifest)
+    fndds_mapping, fndds_manifest = [json.loads((DATA / name).read_text()) for name in ['fndds-mapping.json', 'fndds-release.json']]
+    added, fndds_excluded = import_fndds(args.fndds, fndds_mapping, fndds_manifest, catalog)
+    catalog.extend(added)
+    excluded.extend(fndds_excluded)
     outputs = {OUTPUT: render(catalog), DATA / 'import-report.json': json.dumps({'excluded': excluded}, ensure_ascii=False, indent=2) + '\n'}
     for path, value in outputs.items():
         if args.check:

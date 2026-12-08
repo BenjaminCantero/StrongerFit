@@ -1,5 +1,6 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import Constants from 'expo-constants';
+import { Link } from 'expo-router';
 import { StyleSheet, View } from 'react-native';
 import { AppText } from '../../../components/ui/AppText';
 import { colors, radius, spacing } from '../../../theme';
@@ -35,10 +36,11 @@ export function AppInfoCard() {
         <View style={styles.documents}>
           <Ionicons name="document-text-outline" size={18} color={colors.muted} />
           <AppText variant="caption" tone="muted" style={styles.documentsText}>
-            Preguntas frecuentes, soporte, términos de servicio, política de privacidad y licencias de las fuentes
+            Preguntas frecuentes, soporte, términos de servicio y política de privacidad
             se publicarán antes de la beta.
           </AppText>
         </View>
+        <Link href="/food-sources" style={{ color: colors.brand, paddingVertical: spacing.sm }}>Fuentes y licencias de alimentos</Link>
       </View>
     </View>
   );

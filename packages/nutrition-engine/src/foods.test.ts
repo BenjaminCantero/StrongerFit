@@ -3,6 +3,8 @@ import { foodCatalog } from './foods';
 import { generateMealPlan, swapOptions } from './meal-plan';
 import original from '../data/usda-release.json';
 import local from '../data/unverified-foods.json';
+import fndds from '../data/fndds-mapping.json';
+import fnddsRelease from '../data/fndds-release.json';
 
 const targets = { kcal: 2100, protein: 130, carbs: 230, fat: 65 };
 
@@ -12,9 +14,11 @@ describe('catálogo USDA', () => {
     expect(new Set(ids).size).toBe(ids.length);
     expect(original.originalIds).toHaveLength(53);
     expect(ids).toEqual(expect.arrayContaining(original.originalIds));
-    // Meta del SRS v1.3: de 300 a 500 ítems; los verificados son los que cuentan para el mínimo.
+    // SR base is preserved; the focused FNDDS extension adds 300–500 diary foods.
     expect(foodCatalog.filter((food) => food.verified === true).length).toBeGreaterThanOrEqual(300);
-    expect(ids.length).toBeLessThanOrEqual(500);
+    expect(fndds.length).toBeGreaterThanOrEqual(300);
+    expect(fndds.length).toBeLessThanOrEqual(500);
+    expect(ids).toHaveLength(496 + fndds.length);
     for (const role of ['protein', 'dairy', 'carb', 'veg', 'fruit', 'fat']) {
       expect(foodCatalog.filter((food) => food.role === role).length).toBeGreaterThanOrEqual(30);
     }
@@ -23,7 +27,7 @@ describe('catálogo USDA', () => {
 
   it('cada ítem USDA conserva su fecha de importación y los originales no cambian', () => {
     // Lote original (manifiesto), ampliación CO-01 y alimentos comunes en Chile. Una fecha nueva exige actualizar esta lista a propósito.
-    const allowed = new Set([original.importedAt, '2026-11-26', '2026-12-04']);
+    const allowed = new Set([original.importedAt, '2026-11-26', '2026-12-04', fnddsRelease.importedAt]);
     expect(original.importedAt).toBe('2026-11-09');
     for (const food of foodCatalog) {
       if (!food.verified) continue;
@@ -32,6 +36,36 @@ describe('catálogo USDA', () => {
     }
     expect(foodCatalog.filter((food) => food.verified && food.provenance.importedAt === '2026-11-26').length).toBeGreaterThanOrEqual(70);
     expect(foodCatalog.filter((food) => food.verified && food.provenance.importedAt === '2026-12-04').length).toBeGreaterThanOrEqual(140);
+  });
+
+  it('conserva nombres españoles revisados, sinónimos, identidad y porciones FNDDS', () => {
+    const imported = foodCatalog.filter((food) => food.provenance.dataset === 'FNDDS');
+    expect(imported).toHaveLength(fndds.length);
+    expect(new Set(foodCatalog.map((food) => food.name.toLowerCase())).size).toBe(foodCatalog.length);
+    for (const row of fndds) {
+      const food = imported.find((food) => food.id === row.id)!;
+      expect(food.name).toBe(row.name);
+      expect(food.name).not.toMatch(/\b(with|without|sandwich|cheese|chicken|beef|coffee|juice|soup)\b/i);
+      expect(food.sourceName).toBe(row.sourceName);
+      expect(food.synonyms).toEqual(row.synonyms);
+      expect(food.synonyms?.length).toBeGreaterThan(0);
+      expect(food.portions.length).toBeGreaterThan(0);
+      expect(food.portions.some((p) => p.grams === food.defaultGrams)).toBe(true);
+      expect(food.provenance).toEqual({ source: 'USDA FoodData Central', dataset: 'FNDDS', fdcId: row.fdcId,
+        version: '2021-2023', license: 'CC0-1.0', importedAt: '2026-12-08' });
+      expect(food.category).toBe(row.category);
+      expect(food.planningEligible).toBe(false);
+    }
+  });
+
+  it('la ampliación del diario conserva la selección de minutas e intercambios', () => {
+    const input = { targets, exclusions: [], dietFocus: '' };
+    const base = foodCatalog.filter((food) => food.provenance.dataset !== 'FNDDS');
+    const before = generateMealPlan({ ...input, foods: base });
+    const after = generateMealPlan(input);
+    expect(after).toEqual(before);
+    if (!before.ok || !after.ok) throw new Error('expected complete meal plans');
+    expect(swapOptions(after.plan, 0, 'lunch', 0)).toEqual(swapOptions(before.plan, 0, 'lunch', 0, base));
   });
 
   it('exige procedencia completa y mantiene los valores propios no verificados', () => {
