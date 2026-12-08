@@ -55,8 +55,7 @@ mockup hasta que exista persistencia. Finalizar pide confirmación y presenta un
 resumen de los valores editados en esa vista previa.
 
 El panel de alimentos conserva gramos exactos al alternar unidades, recalcula el
-desglose y confirma en memoria los alimentos seleccionados. El catálogo se rotula
-como ejemplo, sin atribuciones ni etiquetas de verificación que no estén respaldadas.
+desglose y confirma en memoria los alimentos seleccionados. El catálogo incluido es el catálogo real importado; la procedencia está disponible bajo «Ver fuente». El aviso de vista previa aparece solo cuando se activa el modo de desarrollo.
 
 La estructura de implementación está descrita en
 [arquitectura de frontend](docs/architecture/frontend.md).

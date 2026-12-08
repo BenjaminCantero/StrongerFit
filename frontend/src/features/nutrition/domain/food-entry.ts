@@ -58,6 +58,34 @@ function newDraft(food: Food, meal: MealId = 'lunch'): FoodDraft {
 
 export type InitialFoodDraft = { meal?: MealId; entry?: FoodEntry };
 
+export function initialFoodChoices(foods: readonly Food[], entries: readonly { date: string; items: FoodEntry['items'] }[]): { label: string; foods: Food[] } {
+  const catalog = new Map(foods.map((food) => [food.id, food]));
+  const recent = new Map<string, Food>();
+  // Entries within each date arrive in creation order; later entries are more recent.
+  const ordered = entries.map((entry, index) => ({ entry, index }))
+    .sort((a, b) => b.entry.date.localeCompare(a.entry.date) || b.index - a.index);
+  for (const { entry } of ordered) {
+    for (const item of entry.items) {
+      const food = catalog.get(item.foodId);
+      if (food && !recent.has(food.id)) recent.set(food.id, food);
+    }
+  }
+  return recent.size ? { label: 'Recientes', foods: [...recent.values()].slice(0, 8) }
+    : { label: 'Sugeridos', foods: foods.slice(0, 8) };
+}
+
+export function resultCountLabel(count: number): string {
+  return `${count} ${count === 1 ? 'resultado' : 'resultados'}`;
+}
+
+export function mealForTime(date: Date): MealId {
+  const minutes = date.getHours() * 60 + date.getMinutes();
+  if (minutes < 11 * 60) return 'breakfast';
+  if (minutes < 16 * 60) return 'lunch';
+  if (minutes < 19 * 60 + 30) return 'snack';
+  return 'dinner';
+}
+
 export function isMealId(value: unknown): value is MealId {
   return typeof value === 'string' && ['breakfast', 'lunch', 'snack', 'dinner'].includes(value);
 }

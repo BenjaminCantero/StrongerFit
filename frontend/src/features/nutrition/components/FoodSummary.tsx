@@ -1,3 +1,5 @@
+import { useState } from 'react';
+import { AppPressable } from '../../../components/ui/AppPressable';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image, StyleSheet, View } from 'react-native';
 import { AppText } from '../../../components/ui/AppText';
@@ -8,6 +10,7 @@ import type { Food } from '../domain/food-entry';
 import { formatKcal } from '../presentation';
 
 export function FoodSummary({ food }: { food: Food }) {
+  const [expanded, setExpanded] = useState(false);
   return (
     <Card tone="low" style={styles.card}>
       <View style={styles.top}>
@@ -21,12 +24,16 @@ export function FoodSummary({ food }: { food: Food }) {
           <AppText variant="caption" tone="muted">Base: {formatKcal(food.per100g.kcal)} kcal / 100 g</AppText>
         </View>
       </View>
-      <View style={styles.note}>
+      <AppPressable accessibilityRole="button" accessibilityLabel="Ver fuente" accessibilityState={{ expanded }} onPress={() => setExpanded(!expanded)} style={styles.note}>
+        <Ionicons name="information-circle-outline" size={20} color={colors.brand} />
+        <AppText variant="label" tone="brand">{expanded ? 'Ocultar fuente' : 'Ver fuente'}</AppText>
+      </AppPressable>
+      {expanded && <View style={styles.note}>
         <Ionicons name="information-circle-outline" size={16} color={colors.brand} />
         <AppText variant="caption" tone="muted" style={styles.noteText}>{food.provenance?.source === 'USDA FoodData Central'
           ? `Fuente: USDA FoodData Central · ${food.provenance.dataset} ${food.provenance.version} · FDC ${food.provenance.fdcId} · ${food.provenance.license}. Importado: ${food.provenance.importedAt}.`
           : 'Fuente: catálogo propio de StrongerFit. Valores aproximados, no verificados. Disponible para registro manual; excluido de los planes de comidas automáticos.'}</AppText>
-      </View>
+      </View>}
     </Card>
   );
 }

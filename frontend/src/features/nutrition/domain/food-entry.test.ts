@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { foodsPreview } from '../data/foods.preview';
-import { canConfirm, createFoodEntry, draftTotals, foodEntryReducer, nutrientsForGrams, parseGrams, searchFoods,
+import { foodsCatalog } from '../data/foods.catalog';
+import { canConfirm, createFoodEntry, draftTotals, foodEntryReducer, initialFoodChoices, nutrientsForGrams, parseGrams, searchFoods,
   type FoodEntryState } from './food-entry';
 
-const initial = () => createFoodEntry(foodsPreview);
+const initial = () => createFoodEntry(foodsCatalog);
 
 describe('cantidad y nutrientes', () => {
   it('escala la base por 100 g y conserva precisión antes del redondeo de presentación', () => {
-    const nutrients = nutrientsForGrams(foodsPreview[0]!, 150);
+    const nutrients = nutrientsForGrams(foodsCatalog[0]!, 150);
     expect(nutrients.kcal).toBe(226.5);
     expect(nutrients.protein).toBe(45.81);
     expect(nutrients.carbs).toBe(0);
@@ -55,13 +55,15 @@ describe('cantidad y nutrientes', () => {
   });
 
   it('el catálogo del formulario expone las medidas caseras de los alimentos con USDA food_portion', () => {
-    const apple = foodsPreview.find((food) => food.id === 'apple');
+    const apple = foodsCatalog.find((food) => food.id === 'apple');
     expect(apple?.portions?.some((portion) => portion.label === '1 unidad mediana')).toBe(true);
   });
 
   it('acepta decimales locales y rechaza entradas vacías, negativas o no finitas', () => {
     expect(parseGrams('1,5', 'portions', 120)).toBe(180);
     expect(parseGrams('1.5', 'portions', 120)).toBe(180);
+    const portions = foodEntryReducer(initial(), { type: 'set-mode', mode: 'portions' });
+    expect(foodEntryReducer(portions, { type: 'set-quantity', value: '1,5' }).draft).toMatchObject({ quantity: '1,5', grams: 180 });
     for (const value of ['', '-1', 'NaN', 'Infinity', '2e3', '1,2,3', '1,1234567']) {
       const state = foodEntryReducer(initial(), { type: 'set-quantity', value });
       expect(state.draft.grams).toBeNull();
@@ -101,7 +103,7 @@ describe('selección y confirmación', () => {
     state = foodEntryReducer(state, { type: 'set-mode', mode: 'portions' });
     state = foodEntryReducer(state, { type: 'select-food', foodId: 'bread' });
     expect(state.draft).toEqual({ foodId: 'bread', meal: 'dinner', mode: 'grams', quantity: '50', grams: 50, sideIds: [] });
-    expect(foodsPreview[0]?.defaultGrams).toBe(150);
+    expect(foodsCatalog[0]?.defaultGrams).toBe(150);
   });
 
   it('confirma una sola vez y conserva un snapshot independiente de ediciones posteriores', () => {
@@ -123,8 +125,51 @@ describe('selección y confirmación', () => {
   });
 
   it('busca sin distinguir acentos, mayúsculas u orden de palabras', () => {
-    expect(searchFoods(foodsPreview, ' PLANCHA pechugá ').map((food) => food.id)).toEqual(['chicken']);
-    expect(searchFoods(foodsPreview, '')).toEqual([]);
-    expect(searchFoods(foodsPreview, 'alimento inexistente')).toEqual([]);
+    expect(searchFoods(foodsCatalog, ' PLANCHA pechugá ').map((food) => food.id)).toEqual(['chicken']);
+    expect(searchFoods(foodsCatalog, '')).toEqual([]);
+    expect(searchFoods(foodsCatalog, 'alimento inexistente')).toEqual([]);
+  });
+});
+
+
+describe('registro por hora y presentación', () => {
+  it('elige la comida usando la hora local y respeta los límites', async () => {
+    const { mealForTime } = await import('./food-entry');
+    for (const [hour, minute, meal] of [[0, 0, 'breakfast'], [10, 59, 'breakfast'], [11, 0, 'lunch'], [15, 59, 'lunch'], [16, 0, 'snack'], [19, 29, 'snack'], [19, 30, 'dinner']] as const) {
+      expect(mealForTime(new Date(2026, 0, 1, hour, minute))).toBe(meal);
+    }
+  });
+  it('pluraliza los resultados', async () => {
+    const { resultCountLabel } = await import('./food-entry');
+    expect([0, 1, 2].map(resultCountLabel)).toEqual(['0 resultados', '1 resultado', '2 resultados']);
+  });
+  it('actualiza energía al cambiar la porción y conserva la comida al seleccionar', () => {
+    let state = initial();
+    state = foodEntryReducer(state, { type: 'select-meal', meal: 'snack' });
+    state = foodEntryReducer(state, { type: 'select-food', foodId: foodsCatalog[0]!.id });
+    state = foodEntryReducer(state, { type: 'set-quantity', value: '50' });
+    expect(state.draft.meal).toBe('snack');
+    expect(draftTotals(state).kcal).toBeCloseTo(foodsCatalog[0]!.per100g.kcal / 2);
+    state = foodEntryReducer(state, { type: 'set-quantity', value: '0' });
+    expect(canConfirm(state)).toBe(false);
+  });
+});
+
+
+describe('alimentos iniciales', () => {
+  it('muestra alimentos únicos del catálogo, ordenados por fecha y registro más reciente', () => {
+    const item = (foodId: string) => ({ foodId, name: '', grams: 100, nutrients: { kcal: 0, protein: 0, carbs: 0, fat: 0 } });
+    const entries = [
+      { date: '2026-12-01', items: [item('chicken'), item('bread')] },
+      { date: '2026-12-02', items: [item('avocado'), item('missing')] },
+      { date: '2026-12-02', items: [item('bread'), item('chicken')] },
+    ];
+    const choices = initialFoodChoices(foodsCatalog, entries);
+    expect(choices.label).toBe('Recientes');
+    expect(choices.foods.map((food) => food.id)).toEqual(['bread', 'chicken', 'avocado']);
+  });
+
+  it('sugiere hasta ocho alimentos si no hay registros del catálogo', () => {
+    expect(initialFoodChoices(foodsCatalog, [])).toEqual({ label: 'Sugeridos', foods: foodsCatalog.slice(0, 8) });
   });
 });

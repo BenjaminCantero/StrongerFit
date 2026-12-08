@@ -11,7 +11,7 @@ features/nutrition/
 ├── domain/diary.ts             Fechas, snapshots, altas, edición, eliminación y balance
 ├── domain/food-entry.ts        Borrador, búsqueda, cantidades y nutrientes
 ├── domain/*.test.ts            Pruebas de dominio y estado compartido
-├── data/foods.preview.ts       Adaptador del catálogo importado
+├── data/foods.catalog.ts       Adaptador del catálogo importado
 ├── data/diary.preview.ts       Registros y metas ilustrativos de desarrollo
 ├── data/food-images.ts         Imágenes por ID, separadas del modelo
 ├── state/diary-store.ts        Adaptador Zustand, sin persistencia
