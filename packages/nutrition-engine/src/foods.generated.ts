@@ -21,6 +21,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled",
     "per100g": {
       "kcal": 151.0,
       "protein": 30.54,
@@ -54,6 +55,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Avocados, raw, all commercial varieties",
     "per100g": {
       "kcal": 160.0,
       "protein": 2.0,
@@ -163,6 +165,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "frutos-secos"
     ],
+    "sourceName": "Nuts, walnuts, english",
     "per100g": {
       "kcal": 654.0,
       "protein": 15.23,
@@ -200,6 +203,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Quinoa, cooked",
     "per100g": {
       "kcal": 120.0,
       "protein": 4.4,
@@ -237,6 +241,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Turkey, whole, breast, meat only, cooked, roasted",
     "per100g": {
       "kcal": 147.0,
       "protein": 30.13,
@@ -301,6 +306,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
     "per100g": {
       "kcal": 206.0,
       "protein": 22.1,
@@ -370,6 +376,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 86.0,
       "protein": 19.44,
@@ -435,6 +442,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Egg, whole, cooked, hard-boiled",
     "per100g": {
       "kcal": 155.0,
       "protein": 12.58,
@@ -477,6 +485,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Lentils, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 116.0,
       "protein": 9.02,
@@ -515,6 +524,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 164.0,
       "protein": 8.86,
@@ -584,6 +594,7 @@ export const foodCatalog: CatalogFood[] = [
       "lacteo",
       "animal"
     ],
+    "sourceName": "Yogurt, plain, skim milk",
     "per100g": {
       "kcal": 56.0,
       "protein": 5.73,
@@ -622,6 +633,7 @@ export const foodCatalog: CatalogFood[] = [
       "lacteo",
       "animal"
     ],
+    "sourceName": "Yogurt, Greek, plain, whole milk",
     "per100g": {
       "kcal": 97.0,
       "protein": 9.0,
@@ -655,6 +667,7 @@ export const foodCatalog: CatalogFood[] = [
       "lacteo",
       "animal"
     ],
+    "sourceName": "Milk, reduced fat, fluid, 2% milkfat, without added vitamin A and vitamin D",
     "per100g": {
       "kcal": 50.0,
       "protein": 3.3,
@@ -788,6 +801,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "soya"
     ],
+    "sourceName": "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D",
     "per100g": {
       "kcal": 33.0,
       "protein": 2.86,
@@ -824,6 +838,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "soya"
     ],
+    "sourceName": "Tofu yogurt",
     "per100g": {
       "kcal": 94.0,
       "protein": 3.5,
@@ -860,6 +875,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "frutos-secos"
     ],
+    "sourceName": "Beverages, almond milk, unsweetened, shelf stable",
     "per100g": {
       "kcal": 15.0,
       "protein": 0.4,
@@ -901,6 +917,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, whole-wheat, commercially prepared",
     "per100g": {
       "kcal": 252.0,
       "protein": 12.45,
@@ -936,6 +953,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Cereals, oats, regular and quick, not fortified, dry",
     "per100g": {
       "kcal": 379.0,
       "protein": 13.15,
@@ -970,6 +988,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Tortillas, ready-to-bake or -fry, corn",
     "per100g": {
       "kcal": 218.0,
       "protein": 5.7,
@@ -999,6 +1018,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Snacks, rice cakes, brown rice, plain, unsalted",
     "per100g": {
       "kcal": 387.0,
       "protein": 8.2,
@@ -1056,6 +1076,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Rice, white, long-grain, regular, unenriched, cooked without salt",
     "per100g": {
       "kcal": 130.0,
       "protein": 2.69,
@@ -1090,6 +1111,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 123.0,
       "protein": 2.74,
@@ -1128,6 +1150,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Pasta, cooked, unenriched, without added salt",
     "per100g": {
       "kcal": 158.0,
       "protein": 5.8,
@@ -1157,6 +1180,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Potatoes, boiled, cooked without skin, flesh, without salt",
     "per100g": {
       "kcal": 86.0,
       "protein": 1.71,
@@ -1203,6 +1227,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Sweet potato, cooked, baked in skin, flesh, without salt",
     "per100g": {
       "kcal": 90.0,
       "protein": 2.01,
@@ -1336,6 +1361,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, snap, green, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 35.0,
       "protein": 1.89,
@@ -1370,6 +1396,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Carrots, raw",
     "per100g": {
       "kcal": 41.0,
       "protein": 0.93,
@@ -1445,6 +1472,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Bananas, raw",
     "per100g": {
       "kcal": 89.0,
       "protein": 1.09,
@@ -1491,6 +1519,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 52.0,
       "protein": 0.26,
@@ -1537,6 +1566,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Oranges, raw, all commercial varieties",
     "per100g": {
       "kcal": 47.0,
       "protein": 0.94,
@@ -1575,6 +1605,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Strawberries, raw",
     "per100g": {
       "kcal": 32.0,
       "protein": 0.67,
@@ -1621,6 +1652,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Kiwifruit, green, raw",
     "per100g": {
       "kcal": 61.0,
       "protein": 1.14,
@@ -1657,6 +1689,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "frutos-secos"
     ],
+    "sourceName": "Nuts, almonds",
     "per100g": {
       "kcal": 579.0,
       "protein": 21.15,
@@ -1693,6 +1726,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Peanuts, all types, dry-roasted, without salt",
     "per100g": {
       "kcal": 587.0,
       "protein": 24.35,
@@ -1729,6 +1763,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 588.0,
       "protein": 21.93,
@@ -1767,6 +1802,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Oil, olive, salad or cooking",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -1809,6 +1845,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Olives, ripe, canned (small-extra large)",
     "per100g": {
       "kcal": 116.0,
       "protein": 0.84,
@@ -1853,6 +1890,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Seeds, pumpkin and squash seed kernels, dried",
     "per100g": {
       "kcal": 559.0,
       "protein": 30.23,
@@ -1887,6 +1925,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Seeds, chia seeds, dried",
     "per100g": {
       "kcal": 486.0,
       "protein": 16.54,
@@ -1923,6 +1962,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, white wheat",
     "per100g": {
       "kcal": 238.0,
       "protein": 10.66,
@@ -1957,6 +1997,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Oil, flaxseed, cold pressed",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.11,
@@ -1998,6 +2039,7 @@ export const foodCatalog: CatalogFood[] = [
       "lacteo",
       "animal"
     ],
+    "sourceName": "Cheese, cottage, lowfat, 1% milkfat, lactose reduced",
     "per100g": {
       "kcal": 74.0,
       "protein": 12.4,
@@ -2032,6 +2074,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Millet, puffed",
     "per100g": {
       "kcal": 354.0,
       "protein": 13.0,
@@ -2069,6 +2112,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Mollusks, scallop, (bay and sea), cooked, steamed",
     "per100g": {
       "kcal": 111.0,
       "protein": 20.54,
@@ -2098,6 +2142,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Lemons, raw, without peel",
     "per100g": {
       "kcal": 29.0,
       "protein": 1.1,
@@ -2127,6 +2172,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Prickly pears, raw",
     "per100g": {
       "kcal": 41.0,
       "protein": 0.73,
@@ -2161,6 +2207,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Raspberries, raw",
     "per100g": {
       "kcal": 52.0,
       "protein": 1.2,
@@ -2195,6 +2242,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Watermelon, raw",
     "per100g": {
       "kcal": 30.0,
       "protein": 0.61,
@@ -2229,6 +2277,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pineapple, canned, juice pack, drained",
     "per100g": {
       "kcal": 60.0,
       "protein": 0.51,
@@ -2263,6 +2312,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 63.0,
       "protein": 0.39,
@@ -2309,6 +2359,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 63.0,
       "protein": 0.2,
@@ -2358,6 +2409,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, leg (ham), rump half, separable lean only, cooked, roasted",
     "per100g": {
       "kcal": 165.0,
       "protein": 28.86,
@@ -2390,6 +2442,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",
     "per100g": {
       "kcal": 248.0,
       "protein": 27.09,
@@ -2422,6 +2475,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled",
     "per100g": {
       "kcal": 209.0,
       "protein": 25.61,
@@ -2454,6 +2508,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, shoulder, whole, separable lean and fat, cooked, roasted",
     "per100g": {
       "kcal": 292.0,
       "protein": 23.28,
@@ -2491,6 +2546,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, cured, bacon, cooked, baked",
     "per100g": {
       "kcal": 548.0,
       "protein": 35.73,
@@ -2527,6 +2583,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, potato",
     "per100g": {
       "kcal": 266.0,
       "protein": 12.5,
@@ -2560,6 +2617,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Snacks, popcorn, air-popped",
     "per100g": {
       "kcal": 387.0,
       "protein": 12.94,
@@ -2601,6 +2659,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, multi-grain (includes whole-grain)",
     "per100g": {
       "kcal": 265.0,
       "protein": 13.36,
@@ -2633,6 +2692,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Ham, turkey, sliced, extra lean, prepackaged or deli",
     "per100g": {
       "kcal": 134.0,
       "protein": 19.6,
@@ -2666,6 +2726,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, monterey, low fat",
     "per100g": {
       "kcal": 313.0,
       "protein": 28.2,
@@ -2712,6 +2773,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, swiss, low fat",
     "per100g": {
       "kcal": 179.0,
       "protein": 28.4,
@@ -2754,6 +2816,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Limes, raw",
     "per100g": {
       "kcal": 30.0,
       "protein": 0.7,
@@ -2783,6 +2846,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Plums, dried (prunes), uncooked",
     "per100g": {
       "kcal": 240.0,
       "protein": 2.18,
@@ -2812,6 +2876,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Quinces, raw",
     "per100g": {
       "kcal": 57.0,
       "protein": 0.4,
@@ -2841,6 +2906,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 299.0,
       "protein": 3.3,
@@ -2870,6 +2936,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 35.0,
       "protein": 0.43,
@@ -2899,6 +2966,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Dates, medjool",
     "per100g": {
       "kcal": 277.0,
       "protein": 1.81,
@@ -2928,6 +2996,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Clementines, raw",
     "per100g": {
       "kcal": 47.0,
       "protein": 0.85,
@@ -2957,6 +3026,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 59.0,
       "protein": 0.27,
@@ -3003,6 +3073,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 58.0,
       "protein": 0.44,
@@ -3049,6 +3120,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Raspberries, frozen, red, unsweetened",
     "per100g": {
       "kcal": 56.0,
       "protein": 1.15,
@@ -3078,6 +3150,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Kiwifruit, ZESPRI SunGold, raw",
     "per100g": {
       "kcal": 63.0,
       "protein": 1.02,
@@ -3107,6 +3180,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Plantains, green, boiled",
     "per100g": {
       "kcal": 121.0,
       "protein": 1.09,
@@ -3144,6 +3218,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, loin, whole, separable lean only, cooked, roasted",
     "per100g": {
       "kcal": 209.0,
       "protein": 28.62,
@@ -3176,6 +3251,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted",
     "per100g": {
       "kcal": 143.0,
       "protein": 26.17,
@@ -3208,6 +3284,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, fresh, loin, top loin (chops), boneless, separable lean only, cooked, broiled",
     "per100g": {
       "kcal": 173.0,
       "protein": 27.58,
@@ -3240,6 +3317,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pork, ground, 84% lean / 16% fat, cooked, pan-broiled",
     "per100g": {
       "kcal": 301.0,
       "protein": 27.14,
@@ -3269,6 +3347,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Artichokes, (globe or french), cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 53.0,
       "protein": 2.89,
@@ -3298,6 +3377,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Asparagus, raw",
     "per100g": {
       "kcal": 20.0,
       "protein": 2.2,
@@ -3332,6 +3412,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Asparagus, cooked, boiled, drained",
     "per100g": {
       "kcal": 22.0,
       "protein": 2.4,
@@ -3366,6 +3447,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt",
     "per100g": {
       "kcal": 81.0,
       "protein": 2.55,
@@ -3400,6 +3482,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cress, garden, raw",
     "per100g": {
       "kcal": 32.0,
       "protein": 2.6,
@@ -3434,6 +3517,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cucumber, with peel, raw",
     "per100g": {
       "kcal": 15.0,
       "protein": 0.65,
@@ -3468,6 +3552,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Endive, raw",
     "per100g": {
       "kcal": 17.0,
       "protein": 1.25,
@@ -3506,6 +3591,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Kale, raw",
     "per100g": {
       "kcal": 35.0,
       "protein": 2.92,
@@ -3540,6 +3626,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 31.0,
       "protein": 0.81,
@@ -3574,6 +3661,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Lettuce, butterhead (includes boston and bibb types), raw",
     "per100g": {
       "kcal": 13.0,
       "protein": 1.35,
@@ -3612,6 +3700,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Lettuce, red leaf, raw",
     "per100g": {
       "kcal": 13.0,
       "protein": 1.33,
@@ -3650,6 +3739,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, brown, italian, or crimini, raw",
     "per100g": {
       "kcal": 22.0,
       "protein": 2.5,
@@ -3684,6 +3774,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, shiitake, cooked, without salt",
     "per100g": {
       "kcal": 56.0,
       "protein": 1.56,
@@ -3713,6 +3804,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Pumpkin, raw",
     "per100g": {
       "kcal": 26.0,
       "protein": 1.0,
@@ -3742,6 +3834,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pumpkin, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 20.0,
       "protein": 0.72,
@@ -3771,6 +3864,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Spinach, raw",
     "per100g": {
       "kcal": 23.0,
       "protein": 2.86,
@@ -3809,6 +3903,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Spinach, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 23.0,
       "protein": 2.97,
@@ -3843,6 +3938,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 86.0,
       "protein": 1.57,
@@ -3879,6 +3975,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Sweet potato, cooked, boiled, without skin",
     "per100g": {
       "kcal": 76.0,
       "protein": 1.37,
@@ -3913,6 +4010,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Taro, cooked, without salt",
     "per100g": {
       "kcal": 142.0,
       "protein": 0.52,
@@ -3947,6 +4045,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Corn, sweet, white, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 97.0,
       "protein": 3.34,
@@ -3989,6 +4088,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peppers, sweet, red, sauteed",
     "per100g": {
       "kcal": 133.0,
       "protein": 1.04,
@@ -4027,6 +4127,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Potatoes, mashed, home-prepared, whole milk and butter added",
     "per100g": {
       "kcal": 113.0,
       "protein": 1.86,
@@ -4061,6 +4162,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, oyster, raw",
     "per100g": {
       "kcal": 33.0,
       "protein": 3.31,
@@ -4105,6 +4207,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, almond butter, plain, without salt added",
     "per100g": {
       "kcal": 614.0,
       "protein": 20.96,
@@ -4146,6 +4249,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, cooked, broiled",
     "per100g": {
       "kcal": 194.0,
       "protein": 27.82,
@@ -4178,6 +4282,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, rib, shortribs, separable lean and fat, choice, cooked, braised",
     "per100g": {
       "kcal": 471.0,
       "protein": 21.57,
@@ -4210,6 +4315,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, variety meats and by-products, liver, cooked, braised",
     "per100g": {
       "kcal": 191.0,
       "protein": 29.08,
@@ -4247,6 +4353,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, top sirloin, steak, separable lean only, trimmed to 0\" fat, all grades, cooked, broiled",
     "per100g": {
       "kcal": 183.0,
       "protein": 30.55,
@@ -4279,6 +4386,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, round, top round steak, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, grilled",
     "per100g": {
       "kcal": 162.0,
       "protein": 30.09,
@@ -4311,6 +4419,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, broiled",
     "per100g": {
       "kcal": 273.0,
       "protein": 26.43,
@@ -4342,6 +4451,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Millet, cooked",
     "per100g": {
       "kcal": 119.0,
       "protein": 3.51,
@@ -4376,6 +4486,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Quinoa, uncooked",
     "per100g": {
       "kcal": 368.0,
       "protein": 14.12,
@@ -4412,6 +4523,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Rice, brown, medium-grain, cooked (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 112.0,
       "protein": 2.32,
@@ -4446,6 +4558,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Rice, white, long-grain, regular, raw, enriched",
     "per100g": {
       "kcal": 365.0,
       "protein": 7.13,
@@ -4482,6 +4595,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pasta, gluten-free, corn, cooked",
     "per100g": {
       "kcal": 126.0,
       "protein": 2.63,
@@ -4520,6 +4634,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Pasta, homemade, made with egg, cooked",
     "per100g": {
       "kcal": 130.0,
       "protein": 5.28,
@@ -4551,6 +4666,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Noodles, japanese, soba, cooked",
     "per100g": {
       "kcal": 99.0,
       "protein": 5.06,
@@ -4589,6 +4705,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 149.0,
       "protein": 5.99,
@@ -4622,6 +4739,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Spaghetti, spinach, cooked",
     "per100g": {
       "kcal": 130.0,
       "protein": 4.58,
@@ -4660,6 +4778,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Noodles, egg, cooked, enriched, with added salt",
     "per100g": {
       "kcal": 138.0,
       "protein": 4.54,
@@ -4696,6 +4815,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Rice, white, medium-grain, cooked, unenriched",
     "per100g": {
       "kcal": 130.0,
       "protein": 2.38,
@@ -4732,6 +4852,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Rice, white, short-grain, cooked, unenriched",
     "per100g": {
       "kcal": 130.0,
       "protein": 2.36,
@@ -4766,6 +4887,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Melons, cantaloupe, raw",
     "per100g": {
       "kcal": 34.0,
       "protein": 0.84,
@@ -4802,6 +4924,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Olives, pickled, canned or bottled, green",
     "per100g": {
       "kcal": 145.0,
       "protein": 1.03,
@@ -4831,6 +4954,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 45.0,
       "protein": 0.7,
@@ -4865,6 +4989,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Tangerines, (mandarin oranges), raw",
     "per100g": {
       "kcal": 53.0,
       "protein": 0.81,
@@ -4907,6 +5032,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Passion-fruit, (granadilla), purple, raw",
     "per100g": {
       "kcal": 97.0,
       "protein": 2.2,
@@ -4941,6 +5067,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pears, raw",
     "per100g": {
       "kcal": 57.0,
       "protein": 0.36,
@@ -4987,6 +5114,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pineapple, raw, all varieties",
     "per100g": {
       "kcal": 50.0,
       "protein": 0.54,
@@ -5016,6 +5144,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pomegranates, raw",
     "per100g": {
       "kcal": 83.0,
       "protein": 1.67,
@@ -5045,6 +5174,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Lima beans, immature seeds, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 123.0,
       "protein": 6.81,
@@ -5079,6 +5209,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beets, raw",
     "per100g": {
       "kcal": 43.0,
       "protein": 1.61,
@@ -5113,6 +5244,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beets, cooked, boiled, drained",
     "per100g": {
       "kcal": 44.0,
       "protein": 1.68,
@@ -5147,6 +5279,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Artichokes, (globe or french), raw",
     "per100g": {
       "kcal": 47.0,
       "protein": 3.27,
@@ -5176,6 +5309,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Corn, sweet, yellow, canned, whole kernel, drained solids",
     "per100g": {
       "kcal": 67.0,
       "protein": 2.29,
@@ -5210,6 +5344,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cucumber, peeled, raw",
     "per100g": {
       "kcal": 10.0,
       "protein": 0.59,
@@ -5256,6 +5391,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Eggplant, raw",
     "per100g": {
       "kcal": 25.0,
       "protein": 0.98,
@@ -5290,6 +5426,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Eggplant, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 35.0,
       "protein": 0.83,
@@ -5319,6 +5456,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Kale, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 36.0,
       "protein": 2.94,
@@ -5353,6 +5491,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Leeks, (bulb and lower leaf-portion), raw",
     "per100g": {
       "kcal": 61.0,
       "protein": 1.5,
@@ -5391,6 +5530,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Lettuce, cos or romaine, raw",
     "per100g": {
       "kcal": 17.0,
       "protein": 1.23,
@@ -5429,6 +5569,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Lettuce, iceberg (includes crisphead types), raw",
     "per100g": {
       "kcal": 14.0,
       "protein": 0.9,
@@ -5463,6 +5604,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Lettuce, green leaf, raw",
     "per100g": {
       "kcal": 15.0,
       "protein": 1.36,
@@ -5501,6 +5643,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, white, raw",
     "per100g": {
       "kcal": 22.0,
       "protein": 3.09,
@@ -5547,6 +5690,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Mushrooms, white, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 28.0,
       "protein": 2.17,
@@ -5581,6 +5725,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, canned, drained solids",
     "per100g": {
       "kcal": 25.0,
       "protein": 1.87,
@@ -5627,6 +5772,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Mushrooms, portabella, raw",
     "per100g": {
       "kcal": 22.0,
       "protein": 2.11,
@@ -5661,6 +5807,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Radishes, raw",
     "per100g": {
       "kcal": 16.0,
       "protein": 0.68,
@@ -5711,6 +5858,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Soybeans, green, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 141.0,
       "protein": 12.35,
@@ -5745,6 +5893,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 34.0,
       "protein": 4.01,
@@ -5779,6 +5928,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Squash, summer, zucchini, includes skin, raw",
     "per100g": {
       "kcal": 17.0,
       "protein": 1.21,
@@ -5825,6 +5975,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 15.0,
       "protein": 1.14,
@@ -5859,6 +6010,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Squash, winter, acorn, cooked, baked, without salt",
     "per100g": {
       "kcal": 56.0,
       "protein": 1.12,
@@ -5893,6 +6045,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Squash, winter, butternut, raw",
     "per100g": {
       "kcal": 45.0,
       "protein": 1.0,
@@ -5927,6 +6080,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Squash, winter, butternut, cooked, baked, without salt",
     "per100g": {
       "kcal": 40.0,
       "protein": 0.9,
@@ -5961,6 +6115,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peppers, sweet, yellow, raw",
     "per100g": {
       "kcal": 27.0,
       "protein": 1.0,
@@ -5990,6 +6145,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Fennel, bulb, raw",
     "per100g": {
       "kcal": 31.0,
       "protein": 1.24,
@@ -6024,6 +6180,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Arugula, raw",
     "per100g": {
       "kcal": 25.0,
       "protein": 2.58,
@@ -6064,6 +6221,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, flaxseed",
     "per100g": {
       "kcal": 534.0,
       "protein": 18.29,
@@ -6096,6 +6254,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, brisket, flat half, separable lean and fat, trimmed to 0\" fat, choice, cooked, braised",
     "per100g": {
       "kcal": 221.0,
       "protein": 32.21,
@@ -6128,6 +6287,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, loin, top loin steak, boneless, lip off, separable lean only, trimmed to 0\" fat, choice, cooked, grilled",
     "per100g": {
       "kcal": 211.0,
       "protein": 29.22,
@@ -6159,6 +6319,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten"
     ],
     "pairingIds": [],
+    "sourceName": "Couscous, cooked",
     "per100g": {
       "kcal": 112.0,
       "protein": 3.79,
@@ -6188,6 +6349,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Hominy, canned, white",
     "per100g": {
       "kcal": 72.0,
       "protein": 1.48,
@@ -6222,6 +6384,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 367.0,
       "protein": 7.54,
@@ -6256,6 +6419,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Rice, white, long-grain, parboiled, enriched, cooked",
     "per100g": {
       "kcal": 123.0,
       "protein": 2.91,
@@ -6292,6 +6456,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Rice, white, glutinous, unenriched, cooked",
     "per100g": {
       "kcal": 97.0,
       "protein": 2.02,
@@ -6330,6 +6495,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Pasta, fresh-refrigerated, plain, cooked",
     "per100g": {
       "kcal": 131.0,
       "protein": 5.15,
@@ -6361,6 +6527,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Pasta, dry, enriched",
     "per100g": {
       "kcal": 371.0,
       "protein": 13.04,
@@ -6392,6 +6559,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Pasta, cooked, enriched, without added salt",
     "per100g": {
       "kcal": 158.0,
       "protein": 5.8,
@@ -6423,6 +6591,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Rice, white, long-grain, parboiled, unenriched, cooked",
     "per100g": {
       "kcal": 123.0,
       "protein": 2.91,
@@ -6461,6 +6630,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, fruit variety, nonfat",
     "per100g": {
       "kcal": 95.0,
       "protein": 4.4,
@@ -6495,6 +6665,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Mangos, raw",
     "per100g": {
       "kcal": 60.0,
       "protein": 0.82,
@@ -6524,6 +6695,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Melons, honeydew, raw",
     "per100g": {
       "kcal": 36.0,
       "protein": 0.54,
@@ -6553,6 +6725,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Nectarines, raw",
     "per100g": {
       "kcal": 44.0,
       "protein": 1.06,
@@ -6599,6 +6772,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 49.0,
       "protein": 0.91,
@@ -6628,6 +6802,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Papayas, raw",
     "per100g": {
       "kcal": 43.0,
       "protein": 0.47,
@@ -6657,6 +6832,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peaches, yellow, raw",
     "per100g": {
       "kcal": 39.0,
       "protein": 0.91,
@@ -6703,6 +6879,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Peaches, canned, juice pack, solids and liquids",
     "per100g": {
       "kcal": 44.0,
       "protein": 0.63,
@@ -6737,6 +6914,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Peaches, dried, sulfured, uncooked",
     "per100g": {
       "kcal": 239.0,
       "protein": 3.61,
@@ -6766,6 +6944,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Pears, canned, juice pack, solids and liquids",
     "per100g": {
       "kcal": 50.0,
       "protein": 0.34,
@@ -6795,6 +6974,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Persimmons, japanese, raw",
     "per100g": {
       "kcal": 70.0,
       "protein": 0.58,
@@ -6824,6 +7004,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Plums, raw",
     "per100g": {
       "kcal": 46.0,
       "protein": 0.7,
@@ -6858,6 +7039,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, snap, green, raw",
     "per100g": {
       "kcal": 31.0,
       "protein": 1.83,
@@ -6887,6 +7069,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, snap, green, frozen, cooked, boiled, drained without salt",
     "per100g": {
       "kcal": 28.0,
       "protein": 1.49,
@@ -6921,6 +7104,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beets, canned, drained solids",
     "per100g": {
       "kcal": 31.0,
       "protein": 0.91,
@@ -6967,6 +7151,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Broccoli, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 35.0,
       "protein": 2.38,
@@ -7001,6 +7186,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Broccoli, frozen, chopped, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 28.0,
       "protein": 3.1,
@@ -7035,6 +7221,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Brussels sprouts, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 36.0,
       "protein": 2.55,
@@ -7069,6 +7256,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cabbage, raw",
     "per100g": {
       "kcal": 25.0,
       "protein": 1.28,
@@ -7111,6 +7299,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cabbage, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 23.0,
       "protein": 1.27,
@@ -7149,6 +7338,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cabbage, red, raw",
     "per100g": {
       "kcal": 31.0,
       "protein": 1.43,
@@ -7191,6 +7381,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cabbage, red, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 29.0,
       "protein": 1.51,
@@ -7229,6 +7420,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cabbage, chinese (pe-tsai), raw",
     "per100g": {
       "kcal": 16.0,
       "protein": 1.2,
@@ -7263,6 +7455,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Carrots, frozen, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 37.0,
       "protein": 0.58,
@@ -7297,6 +7490,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cauliflower, raw",
     "per100g": {
       "kcal": 25.0,
       "protein": 1.92,
@@ -7326,6 +7520,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Celery, raw",
     "per100g": {
       "kcal": 14.0,
       "protein": 0.69,
@@ -7364,6 +7559,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Celery, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 18.0,
       "protein": 0.83,
@@ -7398,6 +7594,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Chard, swiss, raw",
     "per100g": {
       "kcal": 19.0,
       "protein": 1.8,
@@ -7436,6 +7633,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Corn, sweet, yellow, raw",
     "per100g": {
       "kcal": 86.0,
       "protein": 3.27,
@@ -7484,6 +7682,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 96.0,
       "protein": 3.41,
@@ -7513,6 +7712,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Onions, raw",
     "per100g": {
       "kcal": 40.0,
       "protein": 1.1,
@@ -7559,6 +7759,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Onions, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 44.0,
       "protein": 1.36,
@@ -7605,6 +7806,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Onions, yellow, sauteed",
     "per100g": {
       "kcal": 123.0,
       "protein": 0.95,
@@ -7639,6 +7841,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Onions, spring or scallions (includes tops and bulb), raw",
     "per100g": {
       "kcal": 32.0,
       "protein": 1.83,
@@ -7685,6 +7888,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peas, green, frozen, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 78.0,
       "protein": 5.15,
@@ -7719,6 +7923,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Potatoes, flesh and skin, raw",
     "per100g": {
       "kcal": 77.0,
       "protein": 2.05,
@@ -7753,6 +7958,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Tomatoes, red, ripe, cooked",
     "per100g": {
       "kcal": 18.0,
       "protein": 0.95,
@@ -7791,6 +7997,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Tomato products, canned, sauce",
     "per100g": {
       "kcal": 24.0,
       "protein": 1.2,
@@ -7825,6 +8032,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Turnips, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 22.0,
       "protein": 0.71,
@@ -7861,6 +8069,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Potatoes, baked, flesh and skin, without salt",
     "per100g": {
       "kcal": 93.0,
       "protein": 2.5,
@@ -7890,6 +8099,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peas, green, canned, no salt added, drained solids",
     "per100g": {
       "kcal": 69.0,
       "protein": 4.42,
@@ -7924,6 +8134,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peppers, sweet, red, raw",
     "per100g": {
       "kcal": 26.0,
       "protein": 0.99,
@@ -7970,6 +8181,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peppers, sweet, red, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 28.0,
       "protein": 0.92,
@@ -8008,6 +8220,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
     "per100g": {
       "kcal": 16.0,
       "protein": 0.79,
@@ -8056,6 +8269,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sesame seeds, whole, dried",
     "per100g": {
       "kcal": 573.0,
       "protein": 17.73,
@@ -8096,6 +8310,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sesame seeds, whole, roasted and toasted",
     "per100g": {
       "kcal": 565.0,
       "protein": 16.96,
@@ -8127,6 +8342,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sunflower seed butter, without salt",
     "per100g": {
       "kcal": 617.0,
       "protein": 17.28,
@@ -8163,6 +8379,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, almonds, dry roasted, without salt added",
     "per100g": {
       "kcal": 598.0,
       "protein": 20.96,
@@ -8194,6 +8411,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, cashew nuts, raw",
     "per100g": {
       "kcal": 553.0,
       "protein": 18.22,
@@ -8225,6 +8443,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, cashew butter, plain, without salt added",
     "per100g": {
       "kcal": 587.0,
       "protein": 17.56,
@@ -8261,6 +8480,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, coconut meat, raw",
     "per100g": {
       "kcal": 354.0,
       "protein": 3.33,
@@ -8301,6 +8521,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, coconut meat, dried (desiccated), not sweetened",
     "per100g": {
       "kcal": 660.0,
       "protein": 6.88,
@@ -8329,6 +8550,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Nuts, coconut water (liquid from coconuts)",
     "per100g": {
       "kcal": 19.0,
       "protein": 0.72,
@@ -8369,6 +8591,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, macadamia nuts, raw",
     "per100g": {
       "kcal": 718.0,
       "protein": 7.91,
@@ -8400,6 +8623,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, pecans",
     "per100g": {
       "kcal": 691.0,
       "protein": 9.17,
@@ -8436,6 +8660,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, pistachio nuts, raw",
     "per100g": {
       "kcal": 560.0,
       "protein": 20.16,
@@ -8472,6 +8697,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, pistachio nuts, dry roasted, without salt added",
     "per100g": {
       "kcal": 572.0,
       "protein": 21.05,
@@ -8508,6 +8734,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
     "per100g": {
       "kcal": 595.0,
       "protein": 17.0,
@@ -8543,6 +8770,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "frutos-secos"
     ],
+    "sourceName": "Nuts, chestnuts, european, roasted",
     "per100g": {
       "kcal": 245.0,
       "protein": 3.17,
@@ -8577,6 +8805,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Snacks, rice cakes, brown rice, buckwheat, unsalted",
     "per100g": {
       "kcal": 380.0,
       "protein": 9.0,
@@ -8608,6 +8837,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten"
     ],
     "pairingIds": [],
+    "sourceName": "Barley, pearled, cooked",
     "per100g": {
       "kcal": 123.0,
       "protein": 2.26,
@@ -8644,6 +8874,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten"
     ],
     "pairingIds": [],
+    "sourceName": "Bulgur, cooked",
     "per100g": {
       "kcal": 83.0,
       "protein": 3.08,
@@ -8682,6 +8913,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Broccoli, raw",
     "per100g": {
       "kcal": 34.0,
       "protein": 2.82,
@@ -8716,6 +8948,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cabbage, savoy, raw",
     "per100g": {
       "kcal": 27.0,
       "protein": 2.0,
@@ -8750,6 +8983,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Carrots, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 35.0,
       "protein": 0.76,
@@ -8788,6 +9022,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cauliflower, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 23.0,
       "protein": 1.84,
@@ -8817,6 +9052,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cauliflower, frozen, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 19.0,
       "protein": 1.61,
@@ -8846,6 +9082,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Chard, swiss, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 20.0,
       "protein": 1.88,
@@ -8880,6 +9117,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peas, green, raw",
     "per100g": {
       "kcal": 81.0,
       "protein": 5.42,
@@ -8914,6 +9152,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peas, green, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 84.0,
       "protein": 5.36,
@@ -8948,6 +9187,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peppers, sweet, green, raw",
     "per100g": {
       "kcal": 20.0,
       "protein": 0.86,
@@ -8994,6 +9234,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peppers, sweet, green, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 28.0,
       "protein": 0.92,
@@ -9025,6 +9266,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Potatoes, boiled, cooked in skin, flesh, without salt",
     "per100g": {
       "kcal": 87.0,
       "protein": 1.87,
@@ -9059,6 +9301,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Tomatoes, red, ripe, raw, year round average",
     "per100g": {
       "kcal": 18.0,
       "protein": 0.88,
@@ -9088,6 +9331,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Turnips, raw",
     "per100g": {
       "kcal": 28.0,
       "protein": 0.9,
@@ -9134,6 +9378,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Squash, summer, all varieties, raw",
     "per100g": {
       "kcal": 16.0,
       "protein": 1.21,
@@ -9180,6 +9425,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Squash, summer, all varieties, cooked, boiled, drained, without salt",
     "per100g": {
       "kcal": 20.0,
       "protein": 0.91,
@@ -9216,6 +9462,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
     "per100g": {
       "kcal": 574.0,
       "protein": 29.84,
@@ -9252,6 +9499,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sunflower seed kernels, dried",
     "per100g": {
       "kcal": 584.0,
       "protein": 20.78,
@@ -9288,6 +9536,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Seeds, sunflower seed kernels, dry roasted, without salt",
     "per100g": {
       "kcal": 582.0,
       "protein": 19.33,
@@ -9324,6 +9573,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, brazilnuts, dried, unblanched",
     "per100g": {
       "kcal": 659.0,
       "protein": 14.32,
@@ -9355,6 +9605,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, cashew nuts, dry roasted, without salt added",
     "per100g": {
       "kcal": 574.0,
       "protein": 15.31,
@@ -9391,6 +9642,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, hazelnuts or filberts",
     "per100g": {
       "kcal": 628.0,
       "protein": 14.95,
@@ -9427,6 +9679,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Nuts, hazelnuts or filberts, dry roasted, without salt added",
     "per100g": {
       "kcal": 646.0,
       "protein": 15.03,
@@ -9459,6 +9712,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos",
       "mani"
     ],
+    "sourceName": "Nuts, mixed nuts, dry roasted, with peanuts, without salt added",
     "per100g": {
       "kcal": 607.0,
       "protein": 19.5,
@@ -9496,6 +9750,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, round, bottom round, roast, separable lean only, trimmed to 0\" fat, all grades, cooked, roasted",
     "per100g": {
       "kcal": 177.0,
       "protein": 27.76,
@@ -9528,6 +9783,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, roasted",
     "per100g": {
       "kcal": 163.0,
       "protein": 29.85,
@@ -9559,6 +9815,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Amaranth grain, cooked",
     "per100g": {
       "kcal": 102.0,
       "protein": 3.8,
@@ -9595,6 +9852,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Buckwheat groats, roasted, cooked",
     "per100g": {
       "kcal": 92.0,
       "protein": 3.38,
@@ -9633,6 +9891,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, monterey",
     "per100g": {
       "kcal": 373.0,
       "protein": 24.48,
@@ -9679,6 +9938,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, mozzarella, whole milk",
     "per100g": {
       "kcal": 299.0,
       "protein": 22.17,
@@ -9717,6 +9977,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, mozzarella, part skim milk",
     "per100g": {
       "kcal": 254.0,
       "protein": 24.26,
@@ -9750,6 +10011,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, parmesan, hard",
     "per100g": {
       "kcal": 392.0,
       "protein": 35.75,
@@ -9783,6 +10045,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, port de salut",
     "per100g": {
       "kcal": 352.0,
       "protein": 23.78,
@@ -9829,6 +10092,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, provolone",
     "per100g": {
       "kcal": 351.0,
       "protein": 25.58,
@@ -9871,6 +10135,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, ricotta, whole milk",
     "per100g": {
       "kcal": 150.0,
       "protein": 7.54,
@@ -9909,6 +10174,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cream, fluid, light (coffee cream or table cream)",
     "per100g": {
       "kcal": 195.0,
       "protein": 2.96,
@@ -9951,6 +10217,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cream, fluid, heavy whipping",
     "per100g": {
       "kcal": 340.0,
       "protein": 2.84,
@@ -9989,6 +10256,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
     "per100g": {
       "kcal": 42.0,
       "protein": 3.37,
@@ -10027,6 +10295,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, buttermilk, fluid, cultured, lowfat",
     "per100g": {
       "kcal": 40.0,
       "protein": 3.31,
@@ -10065,6 +10334,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, dry, whole, with added vitamin D",
     "per100g": {
       "kcal": 496.0,
       "protein": 26.32,
@@ -10103,6 +10373,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, dry, nonfat, regular, without added vitamin A and vitamin D",
     "per100g": {
       "kcal": 362.0,
       "protein": 36.16,
@@ -10145,6 +10416,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, chocolate, lowfat, with added vitamin A and vitamin D",
     "per100g": {
       "kcal": 64.0,
       "protein": 3.46,
@@ -10183,6 +10455,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, plain, low fat",
     "per100g": {
       "kcal": 63.0,
       "protein": 5.25,
@@ -10221,6 +10494,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, vanilla, low fat.",
     "per100g": {
       "kcal": 85.0,
       "protein": 4.93,
@@ -10259,6 +10533,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 59.0,
       "protein": 10.19,
@@ -10292,6 +10567,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, Greek, strawberry, nonfat",
     "per100g": {
       "kcal": 82.0,
       "protein": 8.05,
@@ -10325,6 +10601,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, Greek, vanilla, nonfat",
     "per100g": {
       "kcal": 78.0,
       "protein": 8.64,
@@ -10358,6 +10635,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, Greek, plain, lowfat",
     "per100g": {
       "kcal": 73.0,
       "protein": 9.95,
@@ -10391,6 +10669,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Kefir, lowfat, plain, LIFEWAY",
     "per100g": {
       "kcal": 43.0,
       "protein": 3.79,
@@ -10429,6 +10708,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, vanilla, non-fat",
     "per100g": {
       "kcal": 78.0,
       "protein": 2.94,
@@ -10463,6 +10743,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Oil, sesame, salad or cooking",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -10505,6 +10786,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Oil, sunflower, linoleic, (approx. 65%)",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -10547,6 +10829,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Oil, grapeseed",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -10589,6 +10872,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Oil, corn, industrial and retail, all purpose salad or cooking",
     "per100g": {
       "kcal": 900.0,
       "protein": 0.0,
@@ -10634,6 +10918,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, liver, all classes, cooked, simmered",
     "per100g": {
       "kcal": 167.0,
       "protein": 24.46,
@@ -10666,6 +10951,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, breast, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 197.0,
       "protein": 29.8,
@@ -10703,6 +10989,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Turkey, whole, dark meat, cooked, roasted",
     "per100g": {
       "kcal": 173.0,
       "protein": 27.71,
@@ -10736,6 +11023,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, gouda",
     "per100g": {
       "kcal": 356.0,
       "protein": 24.94,
@@ -10769,6 +11057,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, gruyere",
     "per100g": {
       "kcal": 413.0,
       "protein": 29.81,
@@ -10815,6 +11104,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, mozzarella, low moisture, part-skim",
     "per100g": {
       "kcal": 295.0,
       "protein": 23.75,
@@ -10861,6 +11151,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, muenster",
     "per100g": {
       "kcal": 368.0,
       "protein": 23.41,
@@ -10907,6 +11198,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, ricotta, part skim milk",
     "per100g": {
       "kcal": 138.0,
       "protein": 11.39,
@@ -10945,6 +11237,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, swiss",
     "per100g": {
       "kcal": 393.0,
       "protein": 26.96,
@@ -10991,6 +11284,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cream, sour, cultured",
     "per100g": {
       "kcal": 198.0,
       "protein": 2.44,
@@ -11033,6 +11327,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, whole, 3.25% milkfat, with added vitamin D",
     "per100g": {
       "kcal": 61.0,
       "protein": 3.15,
@@ -11075,6 +11370,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
     "per100g": {
       "kcal": 50.0,
       "protein": 3.3,
@@ -11113,6 +11409,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Milk, goat, fluid, with added vitamin D",
     "per100g": {
       "kcal": 69.0,
       "protein": 3.56,
@@ -11151,6 +11448,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, plain, whole milk",
     "per100g": {
       "kcal": 61.0,
       "protein": 3.47,
@@ -11189,6 +11487,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Egg, whole, raw, fresh",
     "per100g": {
       "kcal": 143.0,
       "protein": 12.56,
@@ -11235,6 +11534,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, pasteurized process, American, without added vitamin D",
     "per100g": {
       "kcal": 371.0,
       "protein": 18.13,
@@ -11281,6 +11581,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Yogurt, Greek, strawberry, lowfat",
     "per100g": {
       "kcal": 105.0,
       "protein": 8.17,
@@ -11318,6 +11619,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Lard",
     "per100g": {
       "kcal": 902.0,
       "protein": 0.0,
@@ -11358,6 +11660,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Oil, peanut, salad or cooking",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -11402,6 +11705,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Oil, soybean, salad or cooking",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -11446,6 +11750,7 @@ export const foodCatalog: CatalogFood[] = [
       "frutos-secos"
     ],
     "pairingIds": [],
+    "sourceName": "Oil, coconut",
     "per100g": {
       "kcal": 892.0,
       "protein": 0.0,
@@ -11491,6 +11796,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 239.0,
       "protein": 27.3,
@@ -11528,6 +11834,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
     "per100g": {
       "kcal": 165.0,
       "protein": 31.02,
@@ -11565,6 +11872,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Turkey, all classes, breast, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 189.0,
       "protein": 28.71,
@@ -11597,6 +11905,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Frankfurter, meat and poultry, cooked, boiled",
     "per100g": {
       "kcal": 298.0,
       "protein": 10.31,
@@ -11629,6 +11938,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten",
       "frutos-secos"
     ],
+    "sourceName": "Cereals ready-to-eat, granola, homemade",
     "per100g": {
       "kcal": 489.0,
       "protein": 13.67,
@@ -11665,6 +11975,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt",
     "per100g": {
       "kcal": 71.0,
       "protein": 1.71,
@@ -11705,6 +12016,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Cereals, farina, enriched, assorted brands including CREAM OF WHEAT, quick (1-3 minutes), cooked with water, without salt",
     "per100g": {
       "kcal": 55.0,
       "protein": 1.82,
@@ -11745,6 +12057,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten"
     ],
     "pairingIds": [],
+    "sourceName": "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
     "per100g": {
       "kcal": 68.0,
       "protein": 2.37,
@@ -11774,6 +12087,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Apples, raw, without skin",
     "per100g": {
       "kcal": 48.0,
       "protein": 0.27,
@@ -11820,6 +12134,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Applesauce, canned, unsweetened, without added ascorbic acid (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 42.0,
       "protein": 0.17,
@@ -11854,6 +12169,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Apricots, raw",
     "per100g": {
       "kcal": 48.0,
       "protein": 1.4,
@@ -11890,6 +12206,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Avocados, raw, California",
     "per100g": {
       "kcal": 167.0,
       "protein": 1.96,
@@ -11919,6 +12236,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Blackberries, frozen, unsweetened",
     "per100g": {
       "kcal": 64.0,
       "protein": 1.18,
@@ -11948,6 +12266,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Blueberries, raw",
     "per100g": {
       "kcal": 57.0,
       "protein": 0.74,
@@ -11982,6 +12301,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cherries, sweet, raw",
     "per100g": {
       "kcal": 63.0,
       "protein": 1.06,
@@ -12011,6 +12331,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 308.0,
       "protein": 0.17,
@@ -12045,6 +12366,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Dates, deglet noor",
     "per100g": {
       "kcal": 282.0,
       "protein": 2.45,
@@ -12082,6 +12404,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, ground, 95% lean meat / 5% fat, patty, cooked, pan-broiled",
     "per100g": {
       "kcal": 164.0,
       "protein": 25.8,
@@ -12114,6 +12437,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned",
     "per100g": {
       "kcal": 230.0,
       "protein": 28.45,
@@ -12146,6 +12470,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
     "per100g": {
       "kcal": 246.0,
       "protein": 24.04,
@@ -12182,6 +12507,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, wheat, sprouted",
     "per100g": {
       "kcal": 188.0,
       "protein": 13.16,
@@ -12211,6 +12537,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beverages, rice milk, unsweetened",
     "per100g": {
       "kcal": 47.0,
       "protein": 0.28,
@@ -12243,6 +12570,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, cod, Atlantic, cooked, dry heat",
     "per100g": {
       "kcal": 105.0,
       "protein": 22.83,
@@ -12280,6 +12608,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",
     "per100g": {
       "kcal": 119.0,
       "protein": 22.78,
@@ -12317,6 +12646,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Crustaceans, shrimp, mixed species, canned",
     "per100g": {
       "kcal": 100.0,
       "protein": 20.42,
@@ -12354,6 +12684,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Mollusks, clam, mixed species, cooked, moist heat",
     "per100g": {
       "kcal": 148.0,
       "protein": 25.55,
@@ -12391,6 +12722,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, clam, mixed species, canned, drained solids",
     "per100g": {
       "kcal": 142.0,
       "protein": 24.25,
@@ -12428,6 +12760,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, oyster, eastern, wild, raw",
     "per100g": {
       "kcal": 51.0,
       "protein": 5.71,
@@ -12470,6 +12803,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, chinook, smoked, (lox), regular",
     "per100g": {
       "kcal": 117.0,
       "protein": 18.28,
@@ -12502,6 +12836,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, tuna, light, canned in water, without salt, drained solids",
     "per100g": {
       "kcal": 116.0,
       "protein": 25.51,
@@ -12534,6 +12869,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, mackerel, Pacific and jack, mixed species, cooked, dry heat",
     "per100g": {
       "kcal": 201.0,
       "protein": 25.73,
@@ -12571,6 +12907,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, chinook, cooked, dry heat",
     "per100g": {
       "kcal": 231.0,
       "protein": 25.72,
@@ -12608,6 +12945,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, pink, cooked, dry heat",
     "per100g": {
       "kcal": 153.0,
       "protein": 24.58,
@@ -12645,6 +12983,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, trout, mixed species, cooked, dry heat",
     "per100g": {
       "kcal": 190.0,
       "protein": 26.63,
@@ -12682,6 +13021,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, tuna, yellowfin, fresh, cooked, dry heat",
     "per100g": {
       "kcal": 130.0,
       "protein": 29.15,
@@ -12714,6 +13054,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Crustaceans, crab, dungeness, cooked, moist heat",
     "per100g": {
       "kcal": 110.0,
       "protein": 22.32,
@@ -12746,6 +13087,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Crustaceans, spiny lobster, mixed species, cooked, moist heat",
     "per100g": {
       "kcal": 143.0,
       "protein": 26.41,
@@ -12778,6 +13120,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Bologna, beef and pork",
     "per100g": {
       "kcal": 308.0,
       "protein": 15.2,
@@ -12811,6 +13154,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, brie",
     "per100g": {
       "kcal": 334.0,
       "protein": 20.75,
@@ -12849,6 +13193,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Cheese, cottage, creamed, large or small curd",
     "per100g": {
       "kcal": 98.0,
       "protein": 11.12,
@@ -12882,6 +13227,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, cottage, lowfat, 2% milkfat",
     "per100g": {
       "kcal": 81.0,
       "protein": 10.45,
@@ -12915,6 +13261,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Egg, white, raw, fresh",
     "per100g": {
       "kcal": 52.0,
       "protein": 10.9,
@@ -12957,6 +13304,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Egg, yolk, raw, fresh",
     "per100g": {
       "kcal": 322.0,
       "protein": 15.86,
@@ -13001,6 +13349,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Egg, whole, cooked, omelet",
     "per100g": {
       "kcal": 154.0,
       "protein": 10.57,
@@ -13044,6 +13393,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Egg, whole, cooked, poached",
     "per100g": {
       "kcal": 143.0,
       "protein": 12.51,
@@ -13085,6 +13435,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Egg, whole, cooked, scrambled",
     "per100g": {
       "kcal": 149.0,
       "protein": 9.99,
@@ -13131,6 +13482,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
     "per100g": {
       "kcal": 61.0,
       "protein": 3.15,
@@ -13169,6 +13521,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Oil, canola",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -13211,6 +13564,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Oil, sunflower, high oleic (70% and over)",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -13253,6 +13607,7 @@ export const foodCatalog: CatalogFood[] = [
       "lunch"
     ],
     "tags": [],
+    "sourceName": "Margarine, regular, 80% fat, composite, tub, with salt",
     "per100g": {
       "kcal": 713.0,
       "protein": 0.22,
@@ -13294,6 +13649,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, roasted",
     "per100g": {
       "kcal": 155.0,
       "protein": 24.24,
@@ -13326,6 +13682,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, drumstick, meat only, cooked, stewed",
     "per100g": {
       "kcal": 169.0,
       "protein": 27.5,
@@ -13363,6 +13720,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, leg, meat only, cooked, roasted",
     "per100g": {
       "kcal": 174.0,
       "protein": 24.22,
@@ -13395,6 +13753,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
     "per100g": {
       "kcal": 179.0,
       "protein": 24.76,
@@ -13427,6 +13786,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
     "per100g": {
       "kcal": 195.0,
       "protein": 25.0,
@@ -13464,6 +13824,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, wing, meat only, cooked, roasted",
     "per100g": {
       "kcal": 203.0,
       "protein": 30.46,
@@ -13493,6 +13854,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Lentils, raw",
     "per100g": {
       "kcal": 352.0,
       "protein": 24.63,
@@ -13531,6 +13893,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Lupins, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 119.0,
       "protein": 15.57,
@@ -13565,6 +13928,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Peas, green, split, mature seeds, raw",
     "per100g": {
       "kcal": 364.0,
       "protein": 23.12,
@@ -13599,6 +13963,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Peas, split, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 118.0,
       "protein": 8.34,
@@ -13639,6 +14004,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Peanuts, all types, raw",
     "per100g": {
       "kcal": 567.0,
       "protein": 25.8,
@@ -13675,6 +14041,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Soymilk, original and vanilla, unfortified",
     "per100g": {
       "kcal": 54.0,
       "protein": 3.27,
@@ -13711,6 +14078,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Soymilk, original and vanilla, with added calcium, vitamins A and D",
     "per100g": {
       "kcal": 43.0,
       "protein": 2.6,
@@ -13749,6 +14117,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Tempeh, cooked",
     "per100g": {
       "kcal": 195.0,
       "protein": 19.91,
@@ -13780,6 +14149,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Peanut butter, chunk style, without salt",
     "per100g": {
       "kcal": 589.0,
       "protein": 24.06,
@@ -13822,6 +14192,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Tofu, raw, firm, prepared with calcium sulfate",
     "per100g": {
       "kcal": 144.0,
       "protein": 17.27,
@@ -13860,6 +14231,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Tofu, raw, regular, prepared with calcium sulfate",
     "per100g": {
       "kcal": 76.0,
       "protein": 8.08,
@@ -13897,6 +14269,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Lamb, loin, separable lean only, trimmed to 1/4\" fat, choice, cooked, broiled",
     "per100g": {
       "kcal": 216.0,
       "protein": 29.99,
@@ -13929,6 +14302,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Game meat, rabbit, domesticated, composite of cuts, cooked, roasted",
     "per100g": {
       "kcal": 197.0,
       "protein": 29.06,
@@ -13961,6 +14335,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Lamb, leg, shank half, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted",
     "per100g": {
       "kcal": 217.0,
       "protein": 26.73,
@@ -13997,6 +14372,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, cracked-wheat",
     "per100g": {
       "kcal": 260.0,
       "protein": 8.7,
@@ -14042,6 +14418,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, french or vienna (includes sourdough)",
     "per100g": {
       "kcal": 272.0,
       "protein": 10.75,
@@ -14083,6 +14460,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Bread, oatmeal",
     "per100g": {
       "kcal": 269.0,
       "protein": 8.4,
@@ -14124,6 +14502,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, rye",
     "per100g": {
       "kcal": 259.0,
       "protein": 8.5,
@@ -14165,6 +14544,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, whole-wheat, commercially prepared, toasted",
     "per100g": {
       "kcal": 306.0,
       "protein": 16.27,
@@ -14201,6 +14581,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Crackers, saltines (includes oyster, soda, soup)",
     "per100g": {
       "kcal": 418.0,
       "protein": 9.46,
@@ -14237,6 +14618,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",
     "per100g": {
       "kcal": 310.0,
       "protein": 10.86,
@@ -14273,6 +14655,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Rolls, dinner, whole-wheat",
     "per100g": {
       "kcal": 266.0,
       "protein": 8.7,
@@ -14314,6 +14697,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Rolls, french",
     "per100g": {
       "kcal": 277.0,
       "protein": 8.6,
@@ -14350,6 +14734,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya",
       "animal"
     ],
+    "sourceName": "Rolls, hamburger or hotdog, plain",
     "per100g": {
       "kcal": 279.0,
       "protein": 9.77,
@@ -14382,6 +14767,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
     "per100g": {
       "kcal": 213.0,
       "protein": 27.1,
@@ -14414,6 +14800,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Pate, chicken liver, canned",
     "per100g": {
       "kcal": 201.0,
       "protein": 13.45,
@@ -14451,6 +14838,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Salami, dry or hard, pork",
     "per100g": {
       "kcal": 407.0,
       "protein": 22.58,
@@ -14483,6 +14871,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Turkey breast, sliced, prepackaged",
     "per100g": {
       "kcal": 106.0,
       "protein": 14.81,
@@ -14517,6 +14906,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Figs, raw",
     "per100g": {
       "kcal": 74.0,
       "protein": 0.75,
@@ -14559,6 +14949,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Grapefruit, raw, pink and red and white, all areas",
     "per100g": {
       "kcal": 32.0,
       "protein": 0.63,
@@ -14601,6 +14992,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Groundcherries, (cape-gooseberries or poha), raw",
     "per100g": {
       "kcal": 53.0,
       "protein": 1.9,
@@ -14635,6 +15027,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Guavas, common, raw",
     "per100g": {
       "kcal": 68.0,
       "protein": 2.55,
@@ -14671,6 +15064,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Pasta, gluten-free, corn and rice flour, cooked",
     "per100g": {
       "kcal": 179.0,
       "protein": 3.2,
@@ -14704,6 +15098,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Butter, salted",
     "per100g": {
       "kcal": 717.0,
       "protein": 0.85,
@@ -14746,6 +15141,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 403.0,
       "protein": 22.87,
@@ -14792,6 +15188,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, cottage, lowfat, 1% milkfat",
     "per100g": {
       "kcal": 72.0,
       "protein": 12.39,
@@ -14825,6 +15222,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, cream",
     "per100g": {
       "kcal": 350.0,
       "protein": 6.15,
@@ -14867,6 +15265,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, edam",
     "per100g": {
       "kcal": 357.0,
       "protein": 24.99,
@@ -14900,6 +15299,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, feta",
     "per100g": {
       "kcal": 265.0,
       "protein": 14.21,
@@ -14934,6 +15334,7 @@ export const foodCatalog: CatalogFood[] = [
       "huevo",
       "animal"
     ],
+    "sourceName": "Egg, whole, cooked, fried",
     "per100g": {
       "kcal": 196.0,
       "protein": 13.61,
@@ -14972,6 +15373,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Butter, without salt",
     "per100g": {
       "kcal": 717.0,
       "protein": 0.85,
@@ -15014,6 +15416,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",
     "per100g": {
       "kcal": 35.0,
       "protein": 3.37,
@@ -15052,6 +15455,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Cheese, goat, soft type",
     "per100g": {
       "kcal": 264.0,
       "protein": 18.52,
@@ -15081,6 +15485,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Oil, avocado",
     "per100g": {
       "kcal": 884.0,
       "protein": 0.0,
@@ -15126,6 +15531,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 191.0,
       "protein": 23.35,
@@ -15158,6 +15564,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, leg, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 184.0,
       "protein": 24.03,
@@ -15190,6 +15597,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 232.0,
       "protein": 23.26,
@@ -15222,6 +15630,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Chicken, broilers or fryers, wing, meat and skin, cooked, roasted",
     "per100g": {
       "kcal": 254.0,
       "protein": 23.79,
@@ -15254,6 +15663,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, mackerel, Pacific and jack, mixed species, raw",
     "per100g": {
       "kcal": 158.0,
       "protein": 20.07,
@@ -15291,6 +15701,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, mackerel, spanish, cooked, dry heat",
     "per100g": {
       "kcal": 158.0,
       "protein": 23.59,
@@ -15328,6 +15739,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, pollock, Alaska, cooked, dry heat (may contain additives to retain moisture)",
     "per100g": {
       "kcal": 111.0,
       "protein": 23.48,
@@ -15365,6 +15777,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, sockeye, cooked, dry heat",
     "per100g": {
       "kcal": 156.0,
       "protein": 26.48,
@@ -15402,6 +15815,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, swordfish, cooked, dry heat",
     "per100g": {
       "kcal": 172.0,
       "protein": 23.45,
@@ -15434,6 +15848,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, tuna, light, canned in oil, drained solids",
     "per100g": {
       "kcal": 198.0,
       "protein": 29.13,
@@ -15466,6 +15881,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, salmon, coho, farmed, cooked, dry heat",
     "per100g": {
       "kcal": 178.0,
       "protein": 24.3,
@@ -15503,6 +15919,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, trout, rainbow, farmed, raw",
     "per100g": {
       "kcal": 141.0,
       "protein": 19.94,
@@ -15540,6 +15957,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, trout, rainbow, farmed, cooked, dry heat",
     "per100g": {
       "kcal": 168.0,
       "protein": 23.8,
@@ -15574,6 +15992,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, black, mature seeds, raw",
     "per100g": {
       "kcal": 341.0,
       "protein": 21.6,
@@ -15612,6 +16031,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beans, black, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 132.0,
       "protein": 8.86,
@@ -15646,6 +16066,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 136.0,
       "protein": 9.34,
@@ -15680,6 +16101,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, kidney, red, mature seeds, raw",
     "per100g": {
       "kcal": 337.0,
       "protein": 22.53,
@@ -15718,6 +16140,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, navy, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 140.0,
       "protein": 8.23,
@@ -15752,6 +16175,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 110.0,
       "protein": 7.6,
@@ -15786,6 +16210,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
     "per100g": {
       "kcal": 378.0,
       "protein": 20.47,
@@ -15824,6 +16249,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
     "per100g": {
       "kcal": 139.0,
       "protein": 7.05,
@@ -15856,6 +16282,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Sausage, pork, chorizo, link or ground, raw",
     "per100g": {
       "kcal": 296.0,
       "protein": 13.63,
@@ -15888,6 +16315,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Ham, sliced, regular (approximately 11% fat)",
     "per100g": {
       "kcal": 164.0,
       "protein": 16.6,
@@ -15924,6 +16352,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Cereals ready-to-eat, wheat germ, toasted, plain",
     "per100g": {
       "kcal": 382.0,
       "protein": 29.1,
@@ -15960,6 +16389,7 @@ export const foodCatalog: CatalogFood[] = [
       "gluten"
     ],
     "pairingIds": [],
+    "sourceName": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
     "per100g": {
       "kcal": 71.0,
       "protein": 2.54,
@@ -15998,6 +16428,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Cereals ready-to-eat, rice, puffed, fortified",
     "per100g": {
       "kcal": 402.0,
       "protein": 6.3,
@@ -16034,6 +16465,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Cereals ready-to-eat, wheat, puffed, fortified",
     "per100g": {
       "kcal": 364.0,
       "protein": 14.7,
@@ -16068,6 +16500,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Apples, raw, without skin, cooked, boiled",
     "per100g": {
       "kcal": 53.0,
       "protein": 0.26,
@@ -16102,6 +16535,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
     "per100g": {
       "kcal": 46.0,
       "protein": 0.1,
@@ -16136,6 +16570,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Apricots, dried, sulfured, uncooked",
     "per100g": {
       "kcal": 241.0,
       "protein": 3.39,
@@ -16165,6 +16600,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Blackberries, raw",
     "per100g": {
       "kcal": 43.0,
       "protein": 1.39,
@@ -16199,6 +16635,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 51.0,
       "protein": 0.42,
@@ -16228,6 +16665,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Cherimoya, raw",
     "per100g": {
       "kcal": 75.0,
       "protein": 1.57,
@@ -16257,6 +16695,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Cherries, sour, red, raw",
     "per100g": {
       "kcal": 50.0,
       "protein": 1.0,
@@ -16286,6 +16725,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Currants, european black, raw",
     "per100g": {
       "kcal": 63.0,
       "protein": 1.4,
@@ -16323,6 +16763,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
     "per100g": {
       "kcal": 232.0,
       "protein": 24.62,
@@ -16355,6 +16796,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, chuck, arm pot roast, separable lean only, trimmed to 1/8\" fat, all grades, cooked, braised",
     "per100g": {
       "kcal": 214.0,
       "protein": 34.66,
@@ -16386,6 +16828,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Tortillas, ready-to-bake or -fry, whole wheat",
     "per100g": {
       "kcal": 310.0,
       "protein": 9.76,
@@ -16418,6 +16861,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, anchovy, european, canned in oil, drained solids",
     "per100g": {
       "kcal": 210.0,
       "protein": 28.89,
@@ -16450,6 +16894,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, flatfish (flounder and sole species), cooked, dry heat",
     "per100g": {
       "kcal": 86.0,
       "protein": 15.24,
@@ -16487,6 +16932,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Crustaceans, crab, alaska king, cooked, moist heat",
     "per100g": {
       "kcal": 97.0,
       "protein": 19.35,
@@ -16519,6 +16965,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
     "per100g": {
       "kcal": 71.0,
       "protein": 13.61,
@@ -16564,6 +17011,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, clam, mixed species, raw",
     "per100g": {
       "kcal": 86.0,
       "protein": 14.67,
@@ -16609,6 +17057,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, mussel, blue, raw",
     "per100g": {
       "kcal": 86.0,
       "protein": 11.9,
@@ -16658,6 +17107,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Mollusks, mussel, blue, cooked, moist heat",
     "per100g": {
       "kcal": 172.0,
       "protein": 23.8,
@@ -16690,6 +17140,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, octopus, common, raw",
     "per100g": {
       "kcal": 82.0,
       "protein": 14.91,
@@ -16722,6 +17173,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, scallop, mixed species, raw",
     "per100g": {
       "kcal": 69.0,
       "protein": 12.06,
@@ -16754,6 +17206,7 @@ export const foodCatalog: CatalogFood[] = [
       "mariscos",
       "animal"
     ],
+    "sourceName": "Mollusks, squid, mixed species, raw",
     "per100g": {
       "kcal": 92.0,
       "protein": 15.58,
@@ -16786,6 +17239,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Mollusks, octopus, common, cooked, moist heat",
     "per100g": {
       "kcal": 164.0,
       "protein": 29.82,
@@ -16819,6 +17273,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Soybeans, mature cooked, boiled, without salt",
     "per100g": {
       "kcal": 172.0,
       "protein": 18.21,
@@ -16857,6 +17312,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beans, kidney, red, mature seeds, canned, drained solids",
     "per100g": {
       "kcal": 124.0,
       "protein": 7.98,
@@ -16887,6 +17343,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Hummus, commercial",
     "per100g": {
       "kcal": 237.0,
       "protein": 7.78,
@@ -16927,6 +17384,7 @@ export const foodCatalog: CatalogFood[] = [
       "soya"
     ],
     "pairingIds": [],
+    "sourceName": "Soymilk, chocolate, unfortified",
     "per100g": {
       "kcal": 63.0,
       "protein": 2.26,
@@ -16961,6 +17419,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Figs, dried, uncooked",
     "per100g": {
       "kcal": 249.0,
       "protein": 3.3,
@@ -16995,6 +17454,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, juice pack, solids and liquids",
     "per100g": {
       "kcal": 46.0,
       "protein": 0.46,
@@ -17029,6 +17489,7 @@ export const foodCatalog: CatalogFood[] = [
       "snack"
     ],
     "tags": [],
+    "sourceName": "Grapefruit, raw, pink and red, all areas",
     "per100g": {
       "kcal": 42.0,
       "protein": 0.77,
@@ -17058,6 +17519,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Grapes, red or green (European type, such as Thompson seedless), raw",
     "per100g": {
       "kcal": 69.0,
       "protein": 0.72,
@@ -17095,6 +17557,7 @@ export const foodCatalog: CatalogFood[] = [
       "carne",
       "animal"
     ],
+    "sourceName": "Beef, ground, 93% lean meat /7% fat, patty, cooked, pan-broiled",
     "per100g": {
       "kcal": 182.0,
       "protein": 25.56,
@@ -17131,6 +17594,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, pita, white, enriched",
     "per100g": {
       "kcal": 275.0,
       "protein": 9.1,
@@ -17167,6 +17631,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, pita, whole-wheat",
     "per100g": {
       "kcal": 262.0,
       "protein": 9.8,
@@ -17203,6 +17668,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Bread, white, commercially prepared (includes soft bread crumbs)",
     "per100g": {
       "kcal": 266.0,
       "protein": 8.85,
@@ -17247,6 +17713,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Crackers, melba toast, plain",
     "per100g": {
       "kcal": 390.0,
       "protein": 12.1,
@@ -17281,6 +17748,7 @@ export const foodCatalog: CatalogFood[] = [
       "lactosa",
       "animal"
     ],
+    "sourceName": "Croissants, butter",
     "per100g": {
       "kcal": 406.0,
       "protein": 8.2,
@@ -17312,6 +17780,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "gluten"
     ],
+    "sourceName": "Tortillas, ready-to-bake or -fry, flour, refrigerated",
     "per100g": {
       "kcal": 306.0,
       "protein": 8.2,
@@ -17344,6 +17813,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, mackerel, jack, canned, drained solids",
     "per100g": {
       "kcal": 156.0,
       "protein": 23.19,
@@ -17381,6 +17851,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
     "per100g": {
       "kcal": 208.0,
       "protein": 24.62,
@@ -17418,6 +17889,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, sardine, Pacific, canned in tomato sauce, drained solids with bone",
     "per100g": {
       "kcal": 185.0,
       "protein": 20.86,
@@ -17455,6 +17927,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, tuna, white, canned in water, drained solids",
     "per100g": {
       "kcal": 128.0,
       "protein": 23.62,
@@ -17487,6 +17960,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, whiting, mixed species, cooked, dry heat",
     "per100g": {
       "kcal": 116.0,
       "protein": 23.48,
@@ -17524,6 +17998,7 @@ export const foodCatalog: CatalogFood[] = [
       "pescado",
       "animal"
     ],
+    "sourceName": "Fish, salmon, Atlantic, farmed, raw",
     "per100g": {
       "kcal": 208.0,
       "protein": 20.42,
@@ -17561,6 +18036,7 @@ export const foodCatalog: CatalogFood[] = [
       "animal"
     ],
     "pairingIds": [],
+    "sourceName": "Fish, tilapia, cooked, dry heat",
     "per100g": {
       "kcal": 128.0,
       "protein": 26.15,
@@ -17595,6 +18071,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, great northern, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 118.0,
       "protein": 8.33,
@@ -17629,6 +18106,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 127.0,
       "protein": 8.67,
@@ -17667,6 +18145,7 @@ export const foodCatalog: CatalogFood[] = [
       "dinner"
     ],
     "tags": [],
+    "sourceName": "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)",
     "per100g": {
       "kcal": 347.0,
       "protein": 21.42,
@@ -17705,6 +18184,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beans, pinto, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 143.0,
       "protein": 9.01,
@@ -17743,6 +18223,7 @@ export const foodCatalog: CatalogFood[] = [
     ],
     "tags": [],
     "pairingIds": [],
+    "sourceName": "Beans, white, mature seeds, cooked, boiled, without salt",
     "per100g": {
       "kcal": 139.0,
       "protein": 9.73,
@@ -17783,6 +18264,7 @@ export const foodCatalog: CatalogFood[] = [
     "tags": [
       "mani"
     ],
+    "sourceName": "Peanuts, all types, oil-roasted, without salt",
     "per100g": {
       "kcal": 599.0,
       "protein": 28.03,
@@ -17798,6 +18280,18577 @@ export const foodCatalog: CatalogFood[] = [
       "version": "2018-04",
       "license": "CC0-1.0",
       "importedAt": "2026-11-26"
+    }
+  },
+  {
+    "id": "fndds-2705503",
+    "sourceName": "Milk shake, home recipe, chocolate",
+    "name": "Batido de leche con chocolate casero",
+    "synonyms": [
+      "licuado de leche con chocolate casero"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 224,
+    "defaultGrams": 224,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 120,
+      "protein": 3.47,
+      "carbs": 13.5,
+      "fat": 6.14
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 224
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705503,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705504",
+    "sourceName": "Milk shake, home recipe, flavors other than chocolate",
+    "name": "Batido de leche casero de otros sabores",
+    "synonyms": [
+      "licuado de leche casero de otros sabores"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 224,
+    "defaultGrams": 224,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 113,
+      "protein": 3.35,
+      "carbs": 11.4,
+      "fat": 5.98
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 224
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705504,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705514",
+    "sourceName": "Fruit smoothie, with whole fruit and dairy",
+    "name": "Batido de fruta entera con lácteos",
+    "synonyms": [
+      "licuado de fruta entera con lácteos"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 216,
+    "defaultGrams": 216,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 66.0,
+      "protein": 2.32,
+      "carbs": 12.0,
+      "fat": 1.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 216
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 540
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 864
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 1080
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705514,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705515",
+    "sourceName": "Fruit smoothie, with whole fruit and dairy, added protein",
+    "name": "Batido de fruta entera con lácteos y proteína añadida",
+    "synonyms": [
+      "licuado de fruta entera con lácteos y proteína añadida"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 216,
+    "defaultGrams": 216,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 79.0,
+      "protein": 7.35,
+      "carbs": 10.0,
+      "fat": 1.24
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 216
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 540
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 864
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 1080
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705515,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705630",
+    "sourceName": "Ice cream, vanilla",
+    "name": "Helado de vainilla",
+    "synonyms": [
+      "helado sabor vainilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 207,
+      "protein": 3.5,
+      "carbs": 23.6,
+      "fat": 11.0
+    },
+    "portions": [
+      {
+        "label": "1 envase individual",
+        "grams": 75
+      },
+      {
+        "label": "1 taza",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705630,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705632",
+    "sourceName": "Ice cream, chocolate",
+    "name": "Helado de chocolate",
+    "synonyms": [
+      "helado sabor chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 216,
+      "protein": 3.8,
+      "carbs": 28.2,
+      "fat": 11.0
+    },
+    "portions": [
+      {
+        "label": "1 envase individual",
+        "grams": 75
+      },
+      {
+        "label": "1 taza",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705632,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705634",
+    "sourceName": "Ice cream, soft serve, vanilla",
+    "name": "Helado de vainilla de máquina",
+    "synonyms": [
+      "helado sabor vainilla de máquina"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 175,
+    "defaultGrams": 175,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 180,
+      "protein": 4.78,
+      "carbs": 29.5,
+      "fat": 4.83
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705634,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705635",
+    "sourceName": "Ice cream, soft serve, chocolate",
+    "name": "Helado de chocolate de máquina",
+    "synonyms": [
+      "helado sabor chocolate de máquina"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 175,
+    "defaultGrams": 175,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 187,
+      "protein": 5.0,
+      "carbs": 25.7,
+      "fat": 7.19
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705635,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705639",
+    "sourceName": "Ice cream bar, vanilla, chocolate coated",
+    "name": "Paleta de helado de vainilla cubierta de chocolate",
+    "synonyms": [
+      "helado de vainilla en palito con cobertura de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 331,
+      "protein": 4.1,
+      "carbs": 24.5,
+      "fat": 24.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705639,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705642",
+    "sourceName": "Ice cream sandwich, vanilla",
+    "name": "Sándwich de helado de vainilla",
+    "synonyms": [
+      "galletas rellenas de helado de vainilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 264,
+      "protein": 4.28,
+      "carbs": 35.9,
+      "fat": 11.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 75
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705642,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705643",
+    "sourceName": "Ice cream sandwich, chocolate",
+    "name": "Sándwich de helado de chocolate",
+    "synonyms": [
+      "galletas rellenas de helado de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 270,
+      "protein": 4.5,
+      "carbs": 39.3,
+      "fat": 11.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 75
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705643,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705645",
+    "sourceName": "Ice cream cone, scooped, vanilla",
+    "name": "Cono de helado de vainilla",
+    "synonyms": [
+      "cucurucho de helado de vainilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 125,
+    "defaultGrams": 125,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 215,
+      "protein": 3.68,
+      "carbs": 25.8,
+      "fat": 10.8
+    },
+    "portions": [
+      {
+        "label": "1 cono",
+        "grams": 125
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705645,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705648",
+    "sourceName": "Ice cream cone, scooped, chocolate",
+    "name": "Cono de helado de chocolate",
+    "synonyms": [
+      "cucurucho de helado de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 125,
+    "defaultGrams": 125,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 224,
+      "protein": 3.97,
+      "carbs": 30.2,
+      "fat": 10.8
+    },
+    "portions": [
+      {
+        "label": "1 cono",
+        "grams": 125
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705648,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705661",
+    "sourceName": "Ice cream sundae, hot fudge topping",
+    "name": "Copa de helado con salsa de chocolate caliente",
+    "synonyms": [
+      "helado en copa con salsa caliente de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 140,
+    "defaultGrams": 140,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 243,
+      "protein": 3.7,
+      "carbs": 31.9,
+      "fat": 11.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705661,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705662",
+    "sourceName": "Ice cream sundae, caramel topping",
+    "name": "Copa de helado con caramelo",
+    "synonyms": [
+      "helado en copa con salsa de caramelo"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 140,
+    "defaultGrams": 140,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 213,
+      "protein": 2.95,
+      "carbs": 30.6,
+      "fat": 9.18
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 140
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705662,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705679",
+    "sourceName": "Pudding, chocolate, NFS",
+    "name": "Postre de leche de chocolate",
+    "synonyms": [
+      "pudín de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 260,
+    "defaultGrams": 260,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 142,
+      "protein": 2.09,
+      "carbs": 23.0,
+      "fat": 4.6
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 260
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705679,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705680",
+    "sourceName": "Pudding, bread",
+    "name": "Budín de pan",
+    "synonyms": [
+      "pudín de pan"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 156,
+      "protein": 5.6,
+      "carbs": 23.5,
+      "fat": 4.86
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705680,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705683",
+    "sourceName": "Flan",
+    "name": "Flan",
+    "synonyms": [
+      "flan de leche"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 260,
+    "defaultGrams": 260,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 178,
+      "protein": 5.23,
+      "carbs": 28.2,
+      "fat": 4.94
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 260
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705683,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705685",
+    "sourceName": "Pudding, rice",
+    "name": "Arroz con leche de postre",
+    "synonyms": [
+      "postre de arroz con leche"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 260,
+    "defaultGrams": 260,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 108,
+      "protein": 3.23,
+      "carbs": 18.4,
+      "fat": 2.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 260
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705685,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705794",
+    "sourceName": "Cheese sandwich, NFS",
+    "name": "Sándwich de queso",
+    "synonyms": [
+      "pan con queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 297,
+      "protein": 12.5,
+      "carbs": 31.9,
+      "fat": 13.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705794,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705797",
+    "sourceName": "Cheese sandwich, cheddar cheese, on white bread",
+    "name": "Sándwich de queso cheddar en pan blanco",
+    "synonyms": [
+      "pan con queso cheddar en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 325,
+      "protein": 15.1,
+      "carbs": 30.0,
+      "fat": 16.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705797,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705798",
+    "sourceName": "Cheese sandwich, cheddar cheese, on wheat bread",
+    "name": "Sándwich de queso cheddar en pan de trigo",
+    "synonyms": [
+      "pan con queso cheddar en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 323,
+      "protein": 16.3,
+      "carbs": 27.7,
+      "fat": 16.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705798,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705801",
+    "sourceName": "Grilled cheese sandwich, NFS",
+    "name": "Sándwich de queso a la plancha",
+    "synonyms": [
+      "pan con queso a la plancha"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 116,
+    "defaultGrams": 116,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 343,
+      "protein": 11.0,
+      "carbs": 28.1,
+      "fat": 20.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 116
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705801,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705804",
+    "sourceName": "Grilled cheese sandwich, cheddar cheese, on white bread",
+    "name": "Sándwich de queso cheddar a la plancha en pan blanco",
+    "synonyms": [
+      "pan con queso cheddar a la plancha en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 116,
+    "defaultGrams": 116,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 368,
+      "protein": 13.4,
+      "carbs": 26.4,
+      "fat": 23.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 116
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705804,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2705805",
+    "sourceName": "Grilled cheese sandwich, cheddar cheese, on wheat bread",
+    "name": "Sándwich de queso cheddar a la plancha en pan de trigo",
+    "synonyms": [
+      "pan con queso cheddar a la plancha en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 116,
+    "defaultGrams": 116,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 366,
+      "protein": 14.4,
+      "carbs": 24.4,
+      "fat": 23.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 116
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2705805,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706711",
+    "sourceName": "Paella with seafood",
+    "name": "Paella con productos del mar",
+    "synonyms": [
+      "paella de mariscos"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "mariscos"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 143,
+      "protein": 8.03,
+      "carbs": 16.4,
+      "fat": 4.76
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706711,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706885",
+    "sourceName": "Barbecue beef sandwich, on white bun",
+    "name": "Sándwich de vacuno a la barbacoa en pan blanco",
+    "synonyms": [
+      "sándwich de res a la barbacoa en pan blanco",
+      "pan con vacuno a la barbacoa en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 245,
+      "protein": 16.5,
+      "carbs": 24.9,
+      "fat": 8.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706885,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706888",
+    "sourceName": "Cheeseburger, NFS",
+    "name": "Hamburguesa con queso en pan",
+    "synonyms": [
+      "burger con queso en pan"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 165,
+    "defaultGrams": 165,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 17.9,
+      "carbs": 18.7,
+      "fat": 16.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 165
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706888,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706895",
+    "sourceName": "Cheeseburger, on white bun, 1 small patty",
+    "name": "Hamburguesa chica con queso en pan blanco",
+    "synonyms": [
+      "burger chica con queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 298,
+      "protein": 17.6,
+      "carbs": 19.6,
+      "fat": 16.0
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706895,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706901",
+    "sourceName": "Cheeseburger, on white bun, 1 medium patty",
+    "name": "Hamburguesa mediana con queso en pan blanco",
+    "synonyms": [
+      "burger mediana con queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 165,
+    "defaultGrams": 165,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 17.9,
+      "carbs": 18.7,
+      "fat": 16.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 165
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706901,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706903",
+    "sourceName": "Cheeseburger, on white bun, 1 large patty",
+    "name": "Hamburguesa grande con queso en pan blanco",
+    "synonyms": [
+      "burger grande con queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 210,
+    "defaultGrams": 210,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 299,
+      "protein": 18.7,
+      "carbs": 15.3,
+      "fat": 17.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 210
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706903,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706905",
+    "sourceName": "Double cheeseburger, on white bun, 2 small patties",
+    "name": "Hamburguesa doble chica con queso en pan blanco",
+    "synonyms": [
+      "burger doble chica con queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 205,
+    "defaultGrams": 205,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 19.3,
+      "carbs": 13.3,
+      "fat": 17.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706905,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706920",
+    "sourceName": "Hamburger, NFS",
+    "name": "Hamburguesa en pan",
+    "synonyms": [
+      "burger en pan"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 145,
+    "defaultGrams": 145,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 288,
+      "protein": 17.5,
+      "carbs": 20.7,
+      "fat": 14.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 145
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706920,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706927",
+    "sourceName": "Hamburger, on white bun, 1 small patty",
+    "name": "Hamburguesa chica en pan blanco",
+    "synonyms": [
+      "burger chica en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 287,
+      "protein": 17.1,
+      "carbs": 22.2,
+      "fat": 13.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 115
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706927,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706932",
+    "sourceName": "Hamburger, on white bun, 1 medium patty",
+    "name": "Hamburguesa mediana en pan blanco",
+    "synonyms": [
+      "burger mediana en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 145,
+    "defaultGrams": 145,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 288,
+      "protein": 17.5,
+      "carbs": 20.7,
+      "fat": 14.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 145
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706932,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706934",
+    "sourceName": "Hamburger, on white bun, 1 large patty",
+    "name": "Hamburguesa grande en pan blanco",
+    "synonyms": [
+      "burger grande en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 175,
+    "defaultGrams": 175,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 289,
+      "protein": 18.4,
+      "carbs": 17.1,
+      "fat": 15.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706934,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706938",
+    "sourceName": "Double hamburger, on white bun, 2 medium patties",
+    "name": "Hamburguesa doble mediana en pan blanco",
+    "synonyms": [
+      "burger doble mediana en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 290,
+      "protein": 19.5,
+      "carbs": 13.0,
+      "fat": 17.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706938,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706945",
+    "sourceName": "Meatball sandwich or sub",
+    "name": "Sándwich de albóndigas",
+    "synonyms": [
+      "pan con albóndigas"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 207,
+      "protein": 11.3,
+      "carbs": 21.3,
+      "fat": 8.23
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706945,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706953",
+    "sourceName": "Roast beef sandwich on white",
+    "name": "Sándwich de vacuno asado en pan blanco",
+    "synonyms": [
+      "sándwich de res asado en pan blanco",
+      "pan con vacuno asado en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 194,
+      "protein": 13.9,
+      "carbs": 25.8,
+      "fat": 3.64
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706953,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706954",
+    "sourceName": "Roast beef sandwich on white, with cheese",
+    "name": "Sándwich de vacuno asado y queso en pan blanco",
+    "synonyms": [
+      "sándwich de res asado y queso en pan blanco",
+      "pan con vacuno asado y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 219,
+      "protein": 14.9,
+      "carbs": 22.6,
+      "fat": 7.44
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706954,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706958",
+    "sourceName": "Steak sandwich or sub on white",
+    "name": "Sándwich de bistec en pan blanco",
+    "synonyms": [
+      "pan con bistec en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 249,
+      "protein": 17.9,
+      "carbs": 25.4,
+      "fat": 8.07
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706958,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706960",
+    "sourceName": "Cheese steak sandwich or sub on white",
+    "name": "Sándwich de bistec y queso en pan blanco",
+    "synonyms": [
+      "pan con bistec y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 145,
+    "defaultGrams": 145,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 270,
+      "protein": 18.4,
+      "carbs": 21.5,
+      "fat": 12.0
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 75
+      },
+      {
+        "label": "1 unidad",
+        "grams": 145
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 220
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706960,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706962",
+    "sourceName": "Gyro sandwich",
+    "name": "Sándwich gyro",
+    "synonyms": [
+      "pan pita con carne estilo gyro"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 184,
+      "protein": 11.2,
+      "carbs": 18.8,
+      "fat": 6.76
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706962,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706964",
+    "sourceName": "Ham sandwich on white",
+    "name": "Sándwich de jamón en pan blanco",
+    "synonyms": [
+      "pan con jamón en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 187,
+      "protein": 12.9,
+      "carbs": 25.6,
+      "fat": 3.66
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706964,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706965",
+    "sourceName": "Ham sandwich on white, with cheese",
+    "name": "Sándwich de jamón y queso en pan blanco",
+    "synonyms": [
+      "pan con jamón y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 213,
+      "protein": 14.1,
+      "carbs": 22.4,
+      "fat": 7.46
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706965,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706966",
+    "sourceName": "Ham sandwich on wheat",
+    "name": "Sándwich de jamón en pan de trigo",
+    "synonyms": [
+      "pan con jamón en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 185,
+      "protein": 14.0,
+      "carbs": 23.6,
+      "fat": 3.86
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706966,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706967",
+    "sourceName": "Ham sandwich on wheat, with cheese",
+    "name": "Sándwich de jamón y queso en pan de trigo",
+    "synonyms": [
+      "pan con jamón y queso en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 212,
+      "protein": 14.9,
+      "carbs": 20.8,
+      "fat": 7.62
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706967,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706970",
+    "sourceName": "Ham sandwich wrap",
+    "name": "Wrap de jamón",
+    "synonyms": [
+      "tortilla enrollada de jamón"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 230,
+      "protein": 13.5,
+      "carbs": 22.5,
+      "fat": 9.38
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706970,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706973",
+    "sourceName": "Cuban sandwich",
+    "name": "Sándwich cubano",
+    "synonyms": [
+      "sándwich estilo cubano"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 190,
+    "defaultGrams": 190,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 228,
+      "protein": 15.9,
+      "carbs": 16.3,
+      "fat": 10.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 190
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706973,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706975",
+    "sourceName": "Barbecue pork sandwich, on white bun",
+    "name": "Sándwich de cerdo a la barbacoa en pan blanco",
+    "synonyms": [
+      "pan con cerdo a la barbacoa en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 243,
+      "protein": 15.0,
+      "carbs": 24.9,
+      "fat": 8.83
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706975,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706979",
+    "sourceName": "Bacon, lettuce, tomato sandwich on white",
+    "name": "Sándwich de tocino, lechuga y tomate en pan blanco",
+    "synonyms": [
+      "pan con tocino, lechuga y tomate en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 105,
+    "defaultGrams": 105,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 231,
+      "protein": 10.9,
+      "carbs": 29.7,
+      "fat": 7.54
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 105
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706979,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706981",
+    "sourceName": "Turkey sandwich on white",
+    "name": "Sándwich de pavo en pan blanco",
+    "synonyms": [
+      "pan con pavo en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 189,
+      "protein": 12.0,
+      "carbs": 26.5,
+      "fat": 3.68
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706981,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706982",
+    "sourceName": "Turkey sandwich on white, with cheese",
+    "name": "Sándwich de pavo y queso en pan blanco",
+    "synonyms": [
+      "pan con pavo y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 215,
+      "protein": 13.3,
+      "carbs": 23.2,
+      "fat": 7.47
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706982,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706983",
+    "sourceName": "Turkey sandwich on wheat",
+    "name": "Sándwich de pavo en pan de trigo",
+    "synonyms": [
+      "pan con pavo en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 187,
+      "protein": 13.0,
+      "carbs": 24.6,
+      "fat": 3.88
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706983,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706984",
+    "sourceName": "Turkey sandwich on wheat, with cheese",
+    "name": "Sándwich de pavo y queso en pan de trigo",
+    "synonyms": [
+      "pan con pavo y queso en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 214,
+      "protein": 14.2,
+      "carbs": 21.6,
+      "fat": 7.64
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706984,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706987",
+    "sourceName": "Turkey sandwich wrap",
+    "name": "Wrap de pavo",
+    "synonyms": [
+      "tortilla enrollada de pavo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 232,
+      "protein": 12.8,
+      "carbs": 23.3,
+      "fat": 9.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706987,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706990",
+    "sourceName": "Chicken salad sandwich on white",
+    "name": "Sándwich de ensalada de pollo en pan blanco",
+    "synonyms": [
+      "pan con ensalada de pollo en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 246,
+      "protein": 12.4,
+      "carbs": 18.3,
+      "fat": 13.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706990,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706991",
+    "sourceName": "Chicken salad sandwich on wheat",
+    "name": "Sándwich de ensalada de pollo en pan de trigo",
+    "synonyms": [
+      "pan con ensalada de pollo en pan de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 245,
+      "protein": 13.1,
+      "carbs": 17.1,
+      "fat": 13.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706991,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706992",
+    "sourceName": "Chicken salad sandwich wrap",
+    "name": "Wrap de ensalada de pollo",
+    "synonyms": [
+      "tortilla enrollada de ensalada de pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 269,
+      "protein": 12.9,
+      "carbs": 17.0,
+      "fat": 16.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706992,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706993",
+    "sourceName": "Club sandwich on white",
+    "name": "Sándwich club en pan blanco",
+    "synonyms": [
+      "club sándwich en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 130,
+    "defaultGrams": 130,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 222,
+      "protein": 15.1,
+      "carbs": 23.1,
+      "fat": 7.48
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706993,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2706994",
+    "sourceName": "Club sandwich on white, with cheese",
+    "name": "Sándwich club con queso en pan blanco",
+    "synonyms": [
+      "club sándwich con queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 155,
+    "defaultGrams": 155,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 241,
+      "protein": 15.8,
+      "carbs": 20.6,
+      "fat": 10.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 155
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2706994,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707008",
+    "sourceName": "Chicken fillet sandwich, fried, on white bun",
+    "name": "Sándwich de pollo frito en pan blanco",
+    "synonyms": [
+      "pan con pollo frito en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 140,
+    "defaultGrams": 140,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 269,
+      "protein": 12.4,
+      "carbs": 28.1,
+      "fat": 11.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 140
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 280
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707008,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707009",
+    "sourceName": "Chicken fillet sandwich, fried, on white bun; with cheese",
+    "name": "Sándwich de pollo frito y queso en pan blanco",
+    "synonyms": [
+      "pan con pollo frito y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 161,
+    "defaultGrams": 161,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 280,
+      "protein": 13.5,
+      "carbs": 25.2,
+      "fat": 13.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 80
+      },
+      {
+        "label": "1 unidad",
+        "grams": 161
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 322
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707009,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707012",
+    "sourceName": "Chicken fillet sandwich, grilled, on white bun",
+    "name": "Sándwich de pollo a la plancha en pan blanco",
+    "synonyms": [
+      "pan con pollo a la plancha en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 140,
+    "defaultGrams": 140,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 216,
+      "protein": 21.8,
+      "carbs": 19.7,
+      "fat": 4.84
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 140
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 280
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707012,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707013",
+    "sourceName": "Chicken fillet sandwich, grilled, on white bun, with cheese",
+    "name": "Sándwich de pollo a la plancha y queso en pan blanco",
+    "synonyms": [
+      "pan con pollo a la plancha y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 161,
+    "defaultGrams": 161,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 235,
+      "protein": 21.6,
+      "carbs": 17.8,
+      "fat": 7.92
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 80
+      },
+      {
+        "label": "1 unidad",
+        "grams": 161
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 322
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707013,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707027",
+    "sourceName": "Fish sandwich, fried, on white bun",
+    "name": "Sándwich de pescado frito en pan blanco",
+    "synonyms": [
+      "pan con pescado frito en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "pescado"
+    ],
+    "servingGrams": 130,
+    "defaultGrams": 130,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 236,
+      "protein": 14.5,
+      "carbs": 25.7,
+      "fat": 8.16
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 65
+      },
+      {
+        "label": "1 unidad",
+        "grams": 130
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 260
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707027,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707031",
+    "sourceName": "Fish sandwich, grilled",
+    "name": "Sándwich de pescado a la plancha",
+    "synonyms": [
+      "pan con pescado a la plancha"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "pescado"
+    ],
+    "servingGrams": 130,
+    "defaultGrams": 130,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 180,
+      "protein": 16.1,
+      "carbs": 21.2,
+      "fat": 3.29
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 65
+      },
+      {
+        "label": "1 unidad",
+        "grams": 130
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 260
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707031,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707033",
+    "sourceName": "Sardine sandwich",
+    "name": "Sándwich de sardina",
+    "synonyms": [
+      "pan con sardina"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "pescado"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 234,
+      "protein": 17.9,
+      "carbs": 21.9,
+      "fat": 7.96
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 67
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707033,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707034",
+    "sourceName": "Tuna salad sandwich on white",
+    "name": "Sándwich de ensalada de atún en pan blanco",
+    "synonyms": [
+      "pan con ensalada de atún en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "pescado"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 218,
+      "protein": 9.86,
+      "carbs": 18.3,
+      "fat": 11.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707034,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707035",
+    "sourceName": "Tuna salad sandwich on white, with cheese",
+    "name": "Sándwich de ensalada de atún y queso en pan blanco",
+    "synonyms": [
+      "pan con ensalada de atún y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa",
+      "pescado"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 233,
+      "protein": 11.0,
+      "carbs": 16.9,
+      "fat": 13.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 100
+      },
+      {
+        "label": "1 unidad",
+        "grams": 200
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 300
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707035,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707040",
+    "sourceName": "Bologna sandwich on white",
+    "name": "Sándwich de mortadela en pan blanco",
+    "synonyms": [
+      "pan con mortadela en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 274,
+      "protein": 9.87,
+      "carbs": 28.5,
+      "fat": 13.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707040,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707041",
+    "sourceName": "Bologna sandwich on white, with cheese",
+    "name": "Sándwich de mortadela y queso en pan blanco",
+    "synonyms": [
+      "pan con mortadela y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 287,
+      "protein": 11.5,
+      "carbs": 24.9,
+      "fat": 15.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707041,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707046",
+    "sourceName": "Salami sandwich on white",
+    "name": "Sándwich de salame en pan blanco",
+    "synonyms": [
+      "pan con salame en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 321,
+      "protein": 15.0,
+      "carbs": 25.8,
+      "fat": 17.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707046,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707047",
+    "sourceName": "Salami sandwich on white, with cheese",
+    "name": "Sándwich de salame y queso en pan blanco",
+    "synonyms": [
+      "pan con salame y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 326,
+      "protein": 15.9,
+      "carbs": 22.6,
+      "fat": 18.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707047,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707056",
+    "sourceName": "Hot dog sandwich, NFS, on white bun",
+    "name": "Hot dog en pan blanco (base sin agregados)",
+    "synonyms": [
+      "hotdog en pan blanco (base sin agregados)",
+      "completo base sin agregados en pan blanco (base sin agregados)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 10.8,
+      "carbs": 23.7,
+      "fat": 17.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707056,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707057",
+    "sourceName": "Hot dog sandwich, NFS, on wheat bun",
+    "name": "Hot dog en pan de trigo (base sin agregados)",
+    "synonyms": [
+      "hotdog en pan de trigo (base sin agregados)",
+      "completo base sin agregados en pan de trigo (base sin agregados)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 290,
+      "protein": 11.6,
+      "carbs": 21.6,
+      "fat": 17.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707057,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707068",
+    "sourceName": "Hot dog sandwich, turkey, on white bun",
+    "name": "Hot dog de pavo en pan blanco",
+    "synonyms": [
+      "hotdog de pavo en pan blanco",
+      "completo base sin agregados de pavo en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 102,
+    "defaultGrams": 102,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 248,
+      "protein": 11.1,
+      "carbs": 24.2,
+      "fat": 11.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 102
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707068,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707076",
+    "sourceName": "Hot dog sandwich, vegetarian, on bun",
+    "name": "Hot dog vegetariano en pan",
+    "synonyms": [
+      "hotdog vegetariano en pan",
+      "completo base sin agregados vegetariano en pan"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 251,
+      "protein": 15.8,
+      "carbs": 24.3,
+      "fat": 9.89
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 115
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707076,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707089",
+    "sourceName": "Turkey and ham sandwich on white",
+    "name": "Sándwich de pavo y jamón en pan blanco",
+    "synonyms": [
+      "pan con pavo y jamón en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 145,
+    "defaultGrams": 145,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 172,
+      "protein": 13.1,
+      "carbs": 21.2,
+      "fat": 3.68
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 145
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707089,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707090",
+    "sourceName": "Turkey and ham sandwich on white, with cheese",
+    "name": "Sándwich de pavo, jamón y queso en pan blanco",
+    "synonyms": [
+      "pan con pavo, jamón y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 165,
+    "defaultGrams": 165,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 195,
+      "protein": 14.0,
+      "carbs": 19.2,
+      "fat": 6.83
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 165
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707090,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707123",
+    "sourceName": "Soup, meatball",
+    "name": "Sopa de albóndigas",
+    "synonyms": [
+      "caldo con albóndigas"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 52.0,
+      "protein": 2.65,
+      "carbs": 5.53,
+      "fat": 2.17
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707123,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707128",
+    "sourceName": "Soup, sopa or caldo de res",
+    "name": "Caldo de vacuno estilo latinoamericano",
+    "synonyms": [
+      "caldo de res estilo latinoamericano"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 71.0,
+      "protein": 5.91,
+      "carbs": 4.04,
+      "fat": 3.4
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707128,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707131",
+    "sourceName": "Soup, pork or ham",
+    "name": "Sopa de cerdo o jamón",
+    "synonyms": [
+      "caldo de cerdo o jamón"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 48.0,
+      "protein": 3.14,
+      "carbs": 4.04,
+      "fat": 2.17
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707131,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707132",
+    "sourceName": "Soup, broth",
+    "name": "Caldo de carne o ave",
+    "synonyms": [
+      "consomé de carne o ave"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 6.0,
+      "protein": 0.89,
+      "carbs": 0.24,
+      "fat": 0.22
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707132,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707134",
+    "sourceName": "Soup, chicken",
+    "name": "Sopa de pollo",
+    "synonyms": [
+      "caldo de pollo"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 3.44,
+      "carbs": 4.04,
+      "fat": 1.14
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707134,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707137",
+    "sourceName": "Soup, cream of chicken",
+    "name": "Crema de pollo",
+    "synonyms": [
+      "sopa cremosa de pollo"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 91.0,
+      "protein": 4.0,
+      "carbs": 6.79,
+      "fat": 5.42
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707137,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707143",
+    "sourceName": "Soup, fish or shrimp",
+    "name": "Sopa de pescado o camarón",
+    "synonyms": [
+      "caldo de pescado o camarones"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "mariscos",
+      "pescado"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 30.0,
+      "protein": 2.58,
+      "carbs": 4.04,
+      "fat": 0.47
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707143,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707280",
+    "sourceName": "Egg salad sandwich on white",
+    "name": "Sándwich de ensalada de huevo en pan blanco",
+    "synonyms": [
+      "pan con ensalada de huevo en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 180,
+    "defaultGrams": 180,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 260,
+      "protein": 9.98,
+      "carbs": 17.1,
+      "fat": 16.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 90
+      },
+      {
+        "label": "1 unidad",
+        "grams": 180
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 270
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707280,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707282",
+    "sourceName": "Soup, egg drop",
+    "name": "Sopa de huevo",
+    "synonyms": [
+      "caldo con huevo"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 1.16,
+      "carbs": 4.29,
+      "fat": 0.61
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707282,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707307",
+    "sourceName": "Egg sandwich on white bread",
+    "name": "Sándwich de huevo en pan blanco",
+    "synonyms": [
+      "pan con huevo en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 115,
+    "defaultGrams": 115,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 228,
+      "protein": 10.5,
+      "carbs": 26.1,
+      "fat": 9.05
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 60
+      },
+      {
+        "label": "1 unidad",
+        "grams": 115
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707307,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707308",
+    "sourceName": "Egg sandwich on white bread, with cheese",
+    "name": "Sándwich de huevo y queso en pan blanco",
+    "synonyms": [
+      "pan con huevo y queso en pan blanco"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 248,
+      "protein": 12.0,
+      "carbs": 22.8,
+      "fat": 12.0
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 70
+      },
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707308,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707319",
+    "sourceName": "Egg sandwich on croissant",
+    "name": "Sándwich de huevo en croissant",
+    "synonyms": [
+      "pan con huevo en croissant"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 309,
+      "protein": 11.4,
+      "carbs": 21.4,
+      "fat": 19.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 205
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707319,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707453",
+    "sourceName": "Soup, bean",
+    "name": "Sopa de porotos",
+    "synonyms": [
+      "sopa de frijoles"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 67.0,
+      "protein": 3.76,
+      "carbs": 11.6,
+      "fat": 0.76
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707453,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707455",
+    "sourceName": "Soup, miso or tofu",
+    "name": "Sopa de miso o tofu",
+    "synonyms": [
+      "caldo de miso o tofu"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "soya"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 24.0,
+      "protein": 2.21,
+      "carbs": 2.3,
+      "fat": 0.85
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707455,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707457",
+    "sourceName": "Soup, bean, with meat",
+    "name": "Sopa de porotos con carne",
+    "synonyms": [
+      "sopa de frijoles con carne"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 84.0,
+      "protein": 5.88,
+      "carbs": 10.0,
+      "fat": 2.35
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707457,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707459",
+    "sourceName": "Soup, split pea",
+    "name": "Sopa de arvejas partidas",
+    "synonyms": [
+      "sopa de guisantes partidos"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 61.0,
+      "protein": 3.55,
+      "carbs": 10.6,
+      "fat": 0.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707459,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707462",
+    "sourceName": "Soup, lentil",
+    "name": "Sopa de lentejas",
+    "synonyms": [
+      "caldo de lentejas"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 60.0,
+      "protein": 3.82,
+      "carbs": 10.2,
+      "fat": 0.69
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707462,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707463",
+    "sourceName": "Soup, lentil, with meat",
+    "name": "Sopa de lentejas con carne",
+    "synonyms": [
+      "caldo de lentejas con carne"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 78.0,
+      "protein": 5.94,
+      "carbs": 8.76,
+      "fat": 2.3
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707463,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707483",
+    "sourceName": "Falafel sandwich",
+    "name": "Sándwich de falafel",
+    "synonyms": [
+      "pan con falafel"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 215,
+    "defaultGrams": 215,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 265,
+      "protein": 6.22,
+      "carbs": 27.0,
+      "fat": 14.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 215
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707483,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707549",
+    "sourceName": "Peanut butter sandwich, NFS",
+    "name": "Sándwich de mantequilla de maní",
+    "synonyms": [
+      "sándwich de mantequilla de cacahuete",
+      "pan con mantequilla de maní"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten",
+      "mani"
+    ],
+    "servingGrams": 92,
+    "defaultGrams": 92,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 382,
+      "protein": 13.9,
+      "carbs": 39.8,
+      "fat": 20.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 92
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707549,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707554",
+    "sourceName": "Peanut butter and jelly sandwich, NFS",
+    "name": "Sándwich de mantequilla de maní y mermelada",
+    "synonyms": [
+      "sándwich de mantequilla de cacahuete y mermelada",
+      "pan con mantequilla de maní y mermelada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten",
+      "mani"
+    ],
+    "servingGrams": 112,
+    "defaultGrams": 112,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 361,
+      "protein": 11.4,
+      "carbs": 45.2,
+      "fat": 16.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 112
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707554,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707855",
+    "sourceName": "Cake or cupcake, apple",
+    "name": "Queque de manzana",
+    "synonyms": [
+      "bizcocho de manzana"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 376,
+      "protein": 2.41,
+      "carbs": 52.5,
+      "fat": 17.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707855,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707856",
+    "sourceName": "Cake or cupcake, banana",
+    "name": "Queque de plátano",
+    "synonyms": [
+      "bizcocho de plátano"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 379,
+      "protein": 2.47,
+      "carbs": 53.1,
+      "fat": 17.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707856,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707857",
+    "sourceName": "Cake or cupcake, Black Forest",
+    "name": "Torta selva negra",
+    "synonyms": [
+      "pastel selva negra"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 228,
+      "protein": 3.49,
+      "carbs": 31.3,
+      "fat": 10.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707857,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707859",
+    "sourceName": "Cake or cupcake, carrot",
+    "name": "Queque de zanahoria",
+    "synonyms": [
+      "bizcocho de zanahoria"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 374,
+      "protein": 2.49,
+      "carbs": 51.8,
+      "fat": 17.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707859,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707860",
+    "sourceName": "Cake or cupcake, coconut",
+    "name": "Queque de coco",
+    "synonyms": [
+      "bizcocho de coco"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 368,
+      "protein": 2.5,
+      "carbs": 54.5,
+      "fat": 15.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707860,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707868",
+    "sourceName": "Cake or cupcake, chocolate, no icing",
+    "name": "Queque de chocolate sin cobertura",
+    "synonyms": [
+      "bizcocho de chocolate sin cobertura"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 303,
+      "protein": 5.08,
+      "carbs": 43.3,
+      "fat": 13.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 75
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707868,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707877",
+    "sourceName": "Ice cream cake",
+    "name": "Torta de helado",
+    "synonyms": [
+      "pastel de helado"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 138,
+    "defaultGrams": 138,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 283,
+      "protein": 2.95,
+      "carbs": 39.3,
+      "fat": 12.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 138
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707877,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707878",
+    "sourceName": "Cake, jelly roll",
+    "name": "Brazo de reina con mermelada",
+    "synonyms": [
+      "brazo de gitano con mermelada"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 285,
+      "protein": 3.14,
+      "carbs": 64.5,
+      "fat": 1.52
+    },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 100
+      },
+      {
+        "label": "1 taza",
+        "grams": 100
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707878,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707879",
+    "sourceName": "Cake or cupcake, lemon",
+    "name": "Queque de limón",
+    "synonyms": [
+      "bizcocho de limón"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 339,
+      "protein": 2.42,
+      "carbs": 51.9,
+      "fat": 13.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 100
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707879,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707880",
+    "sourceName": "Cake or cupcake, marble",
+    "name": "Queque marmolado",
+    "synonyms": [
+      "bizcocho marmolado"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 347,
+      "protein": 3.07,
+      "carbs": 52.6,
+      "fat": 15.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 100
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707880,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707887",
+    "sourceName": "Cake or cupcake, strawberry",
+    "name": "Queque de frutilla",
+    "synonyms": [
+      "queque de fresa",
+      "bizcocho de frutilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 326,
+      "protein": 2.22,
+      "carbs": 50.2,
+      "fat": 12.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 90
+      },
+      {
+        "label": "1 taza",
+        "grams": 100
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 175
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707887,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707889",
+    "sourceName": "Cake, tres leche",
+    "name": "Torta tres leches",
+    "synonyms": [
+      "pastel tres leches"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 270,
+      "protein": 6.39,
+      "carbs": 42.0,
+      "fat": 8.67
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707889,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707904",
+    "sourceName": "Cookie, brownie, without icing",
+    "name": "Brownie sin cobertura",
+    "synonyms": [
+      "bizcocho brownie sin cobertura"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 405,
+      "protein": 4.8,
+      "carbs": 63.9,
+      "fat": 16.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 90
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707904,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707909",
+    "sourceName": "Cookie, chocolate chip",
+    "name": "Galleta con chips de chocolate",
+    "synonyms": [
+      "galleta con chispas de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 492,
+      "protein": 5.1,
+      "carbs": 65.4,
+      "fat": 24.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707909,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707920",
+    "sourceName": "Cookie, chocolate sandwich",
+    "name": "Galleta de chocolate rellena",
+    "synonyms": [
+      "galleta rellena sabor chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 14,
+    "defaultGrams": 14,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 464,
+      "protein": 5.21,
+      "carbs": 71.0,
+      "fat": 19.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 14
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 36
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707920,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707927",
+    "sourceName": "Cookie, coconut",
+    "name": "Galleta de coco",
+    "synonyms": [
+      "galleta con coco"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 460,
+      "protein": 3.02,
+      "carbs": 61.2,
+      "fat": 22.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707927,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707945",
+    "sourceName": "Cookie, oatmeal",
+    "name": "Galleta de avena",
+    "synonyms": [
+      "galleta con avena"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 450,
+      "protein": 6.2,
+      "carbs": 68.7,
+      "fat": 18.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707945,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707946",
+    "sourceName": "Cookie, oatmeal, with raisins",
+    "name": "Galleta de avena con pasas",
+    "synonyms": [
+      "galleta de avena con uvas pasas"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 450,
+      "protein": 6.2,
+      "carbs": 68.7,
+      "fat": 18.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707946,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707949",
+    "sourceName": "Cookie, oatmeal, with chocolate chips",
+    "name": "Galleta de avena con chips de chocolate",
+    "synonyms": [
+      "galleta de avena con chispas de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 457,
+      "protein": 5.72,
+      "carbs": 67.6,
+      "fat": 20.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707949,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707952",
+    "sourceName": "Cookie, peanut butter",
+    "name": "Galleta de mantequilla de maní",
+    "synonyms": [
+      "galleta de mantequilla de cacahuete"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "mani"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 473,
+      "protein": 8.92,
+      "carbs": 58.2,
+      "fat": 23.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707952,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707964",
+    "sourceName": "Cookie, shortbread",
+    "name": "Galleta de mantequilla tipo shortbread",
+    "synonyms": [
+      "galleta escocesa de mantequilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 20,
+    "defaultGrams": 20,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 514,
+      "protein": 5.37,
+      "carbs": 63.8,
+      "fat": 26.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707964,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707971",
+    "sourceName": "Marie biscuit",
+    "name": "Galleta María",
+    "synonyms": [
+      "galleta tipo maría"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 7,
+    "defaultGrams": 7,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 406,
+      "protein": 7.05,
+      "carbs": 70.5,
+      "fat": 10.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 7
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707971,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707973",
+    "sourceName": "Cookie, sugar wafer",
+    "name": "Galleta wafer",
+    "synonyms": [
+      "galleta de barquillo"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 4,
+    "defaultGrams": 4,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 502,
+      "protein": 3.84,
+      "carbs": 70.6,
+      "fat": 23.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 4
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 8
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 9
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707973,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707975",
+    "sourceName": "Cookie, vanilla sandwich",
+    "name": "Galleta de vainilla rellena",
+    "synonyms": [
+      "galleta rellena sabor vainilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 14,
+    "defaultGrams": 14,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 483,
+      "protein": 4.5,
+      "carbs": 72.1,
+      "fat": 20.0
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 14
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 36
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707975,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707991",
+    "sourceName": "Cookie, gluten free",
+    "name": "Galleta sin gluten",
+    "synonyms": [
+      "galleta libre de gluten"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 30,
+    "defaultGrams": 30,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 474,
+      "protein": 2.19,
+      "carbs": 76.0,
+      "fat": 17.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 30
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 45
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707991,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707995",
+    "sourceName": "Pie, apple",
+    "name": "Tarta de manzana",
+    "synonyms": [
+      "tartaleta de manzana"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 2.7,
+      "carbs": 37.6,
+      "fat": 15.3
+    },
+    "portions": [
+      {
+        "label": "1 rebanada chica",
+        "grams": 75
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 150
+      },
+      {
+        "label": "1 rebanada grande",
+        "grams": 250
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707995,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2707998",
+    "sourceName": "Pie, blueberry",
+    "name": "Tarta de arándanos",
+    "synonyms": [
+      "tartaleta de arándanos"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 300,
+      "protein": 2.82,
+      "carbs": 38.0,
+      "fat": 15.5
+    },
+    "portions": [
+      {
+        "label": "1 rebanada chica",
+        "grams": 75
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 150
+      },
+      {
+        "label": "1 rebanada grande",
+        "grams": 250
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2707998,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708002",
+    "sourceName": "Pie, peach",
+    "name": "Tarta de durazno",
+    "synonyms": [
+      "tarta de melocotón",
+      "tartaleta de durazno"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 296,
+      "protein": 2.83,
+      "carbs": 37.1,
+      "fat": 15.3
+    },
+    "portions": [
+      {
+        "label": "1 rebanada chica",
+        "grams": 75
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 150
+      },
+      {
+        "label": "1 rebanada grande",
+        "grams": 250
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708002,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708003",
+    "sourceName": "Pie, strawberry",
+    "name": "Tarta de frutilla",
+    "synonyms": [
+      "tarta de fresa",
+      "tartaleta de frutilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 289,
+      "protein": 2.88,
+      "carbs": 44.2,
+      "fat": 11.6
+    },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 150
+      },
+      {
+        "label": "1 unidad individual",
+        "grams": 150
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708003,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708014",
+    "sourceName": "Pie, lemon meringue",
+    "name": "Pie de limón con merengue",
+    "synonyms": [
+      "tarta de limón con merengue"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 294,
+      "protein": 4.53,
+      "carbs": 43.7,
+      "fat": 11.3
+    },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 150
+      },
+      {
+        "label": "1 unidad individual",
+        "grams": 150
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708014,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708057",
+    "sourceName": "Empanada, fruit",
+    "name": "Empanada dulce de fruta (receta USDA)",
+    "synonyms": [
+      "empanada rellena de fruta (receta usda)"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 260,
+      "protein": 2.67,
+      "carbs": 37.0,
+      "fat": 11.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 75
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708057,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708217",
+    "sourceName": "Popcorn, movie theater, with added butter",
+    "name": "Cabritas de cine con mantequilla añadida",
+    "synonyms": [
+      "palomitas de maíz de cine con mantequilla añadida"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 14,
+    "defaultGrams": 14,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 656,
+      "protein": 4.96,
+      "carbs": 31.6,
+      "fat": 58.8
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 14
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708217,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708219",
+    "sourceName": "Popcorn, air-popped, no butter added",
+    "name": "Cabritas hechas con aire sin mantequilla",
+    "synonyms": [
+      "palomitas de maíz hechas con aire sin mantequilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 8,
+    "defaultGrams": 8,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 385,
+      "protein": 12.9,
+      "carbs": 77.5,
+      "fat": 4.52
+    },
+    "portions": [
+      {
+        "label": "1 taza de cabritas",
+        "grams": 8
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708219,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708221",
+    "sourceName": "Popcorn, popped in oil, no butter added",
+    "name": "Cabritas hechas en aceite sin mantequilla",
+    "synonyms": [
+      "palomitas de maíz hechas en aceite sin mantequilla"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 11,
+    "defaultGrams": 11,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 498,
+      "protein": 8.96,
+      "carbs": 57.9,
+      "fat": 28.0
+    },
+    "portions": [
+      {
+        "label": "1 taza de cabritas",
+        "grams": 11
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708221,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708224",
+    "sourceName": "Popcorn, microwave, plain",
+    "name": "Cabritas de microondas simples",
+    "synonyms": [
+      "palomitas de maíz de microondas simples"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 11,
+    "defaultGrams": 11,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 518,
+      "protein": 9.13,
+      "carbs": 55.0,
+      "fat": 30.6
+    },
+    "portions": [
+      {
+        "label": "1 taza de cabritas",
+        "grams": 11
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708224,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708239",
+    "sourceName": "Popcorn, caramel coated",
+    "name": "Cabritas acarameladas",
+    "synonyms": [
+      "palomitas de maíz acarameladas"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 428,
+      "protein": 3.77,
+      "carbs": 78.5,
+      "fat": 12.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 35
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708239,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708240",
+    "sourceName": "Popcorn, caramel coated, with nuts",
+    "name": "Cabritas acarameladas con frutos secos",
+    "synonyms": [
+      "palomitas de maíz acarameladas con frutos secos"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "frutos-secos"
+    ],
+    "servingGrams": 42,
+    "defaultGrams": 42,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 397,
+      "protein": 6.35,
+      "carbs": 80.1,
+      "fat": 7.74
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 42
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708240,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708304",
+    "sourceName": "Pancakes, plain",
+    "name": "Panqueques simples",
+    "synonyms": [
+      "tortitas simples"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 282,
+      "protein": 7.41,
+      "carbs": 35.3,
+      "fat": 12.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 90
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708304,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708306",
+    "sourceName": "Pancakes, fruit",
+    "name": "Panqueques de fruta",
+    "synonyms": [
+      "tortitas de fruta"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 232,
+      "protein": 5.86,
+      "carbs": 30.6,
+      "fat": 9.54
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 90
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708306,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708308",
+    "sourceName": "Pancakes, chocolate",
+    "name": "Panqueques de chocolate",
+    "synonyms": [
+      "tortitas de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 341,
+      "protein": 7.68,
+      "carbs": 41.2,
+      "fat": 15.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 90
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708308,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708309",
+    "sourceName": "Pancakes, whole grain",
+    "name": "Panqueques integrales",
+    "synonyms": [
+      "tortitas integrales"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 50,
+    "defaultGrams": 50,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 273,
+      "protein": 7.86,
+      "carbs": 32.9,
+      "fat": 12.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 20
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 90
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708309,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708325",
+    "sourceName": "Waffle, plain",
+    "name": "Waffle simple",
+    "synonyms": [
+      "gofre simple"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 373,
+      "protein": 8.7,
+      "carbs": 41.5,
+      "fat": 18.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 40
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 75
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 125
+      },
+      {
+        "label": "1 unidad gruesa",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708325,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708326",
+    "sourceName": "Waffle, fruit",
+    "name": "Waffle de fruta",
+    "synonyms": [
+      "gofre de fruta"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 307,
+      "protein": 6.94,
+      "carbs": 36.2,
+      "fat": 14.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 40
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 75
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 125
+      },
+      {
+        "label": "1 unidad gruesa",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708326,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708327",
+    "sourceName": "Waffle, chocolate",
+    "name": "Waffle de chocolate",
+    "synonyms": [
+      "gofre de chocolate"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 437,
+      "protein": 9.07,
+      "carbs": 48.6,
+      "fat": 22.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 40
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 75
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 125
+      },
+      {
+        "label": "1 unidad gruesa",
+        "grams": 135
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708327,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708335",
+    "sourceName": "French toast, plain",
+    "name": "Tostadas francesas",
+    "synonyms": [
+      "torrijas"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 65,
+    "defaultGrams": 65,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 273,
+      "protein": 10.4,
+      "carbs": 32.3,
+      "fat": 11.4
+    },
+    "portions": [
+      {
+        "label": "1 rebanada",
+        "grams": 65
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708335,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708342",
+    "sourceName": "Crepe, plain",
+    "name": "Crepe simple",
+    "synonyms": [
+      "crepa simple"
+    ],
+    "role": "carb",
+    "category": "dessert",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 65,
+    "defaultGrams": 65,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 224,
+      "protein": 8.85,
+      "carbs": 22.0,
+      "fat": 11.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 65
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708342,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708383",
+    "sourceName": "Oatmeal, regular or quick, made with milk, no added fat",
+    "name": "Avena cocida con leche sin grasa añadida",
+    "synonyms": [
+      "cereal de avena cocida con leche sin grasa añadida"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 116,
+      "protein": 5.56,
+      "carbs": 16.2,
+      "fat": 3.25
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708383,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708384",
+    "sourceName": "Oatmeal, regular or quick, made with milk, fat added",
+    "name": "Avena cocida con leche y grasa añadida",
+    "synonyms": [
+      "cereal de avena cocida con leche y grasa añadida"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 128,
+      "protein": 5.48,
+      "carbs": 16.0,
+      "fat": 4.75
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708384,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708385",
+    "sourceName": "Oatmeal, regular or quick, made with non-dairy milk, no added fat",
+    "name": "Avena cocida con bebida vegetal sin grasa añadida",
+    "synonyms": [
+      "cereal de avena cocida con bebida vegetal sin grasa añadida"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 95.0,
+      "protein": 3.35,
+      "carbs": 14.4,
+      "fat": 2.71
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708385,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708389",
+    "sourceName": "Oatmeal, instant, plain, made with milk, no added fat",
+    "name": "Avena instantánea preparada con leche sin grasa añadida",
+    "synonyms": [
+      "cereal de avena instantánea preparada con leche sin grasa añadida"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 111,
+      "protein": 4.96,
+      "carbs": 17.1,
+      "fat": 3.04
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708389,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708395",
+    "sourceName": "Oatmeal, instant, fruit flavored, no added fat",
+    "name": "Avena instantánea sabor fruta sin grasa añadida",
+    "synonyms": [
+      "cereal de avena instantánea sabor fruta sin grasa añadida"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 100,
+      "protein": 2.34,
+      "carbs": 20.1,
+      "fat": 1.19
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708395,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708416",
+    "sourceName": "Rice, cooked, with milk",
+    "name": "Arroz cocido con leche",
+    "synonyms": [
+      "arroz preparado con leche"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 144,
+      "protein": 5.13,
+      "carbs": 25.0,
+      "fat": 2.31
+    },
+    "portions": [
+      {
+        "label": "1 taza cocida",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708416,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708515",
+    "sourceName": "Taco, corn tortilla, beef, cheese",
+    "name": "Taco de vacuno y queso en tortilla de maíz",
+    "synonyms": [
+      "taco de res y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 249,
+      "protein": 15.5,
+      "carbs": 15.3,
+      "fat": 13.9
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708515,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708516",
+    "sourceName": "Taco, corn tortilla, beef, with beans, cheese",
+    "name": "Taco de vacuno, porotos y queso en tortilla de maíz",
+    "synonyms": [
+      "taco de vacuno, frijoles y queso en tortilla de maíz",
+      "taco de res, porotos y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 212,
+      "protein": 10.6,
+      "carbs": 19.1,
+      "fat": 10.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708516,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708517",
+    "sourceName": "Taco, corn tortilla, pork, cheese",
+    "name": "Taco de cerdo y queso en tortilla de maíz",
+    "synonyms": [
+      "taco con cerdo y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 251,
+      "protein": 14.8,
+      "carbs": 15.3,
+      "fat": 14.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708517,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708519",
+    "sourceName": "Taco, corn tortilla, chicken, cheese",
+    "name": "Taco de pollo y queso en tortilla de maíz",
+    "synonyms": [
+      "taco con pollo y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 211,
+      "protein": 16.2,
+      "carbs": 15.3,
+      "fat": 9.6
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708519,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708520",
+    "sourceName": "Taco, corn tortilla, chicken, with beans, cheese",
+    "name": "Taco de pollo, porotos y queso en tortilla de maíz",
+    "synonyms": [
+      "taco de pollo, frijoles y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 193,
+      "protein": 11.0,
+      "carbs": 19.1,
+      "fat": 8.44
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708520,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708521",
+    "sourceName": "Taco, corn tortilla, with beans, cheese",
+    "name": "Taco de porotos y queso en tortilla de maíz",
+    "synonyms": [
+      "taco de frijoles y queso en tortilla de maíz"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 176,
+      "protein": 5.8,
+      "carbs": 23.0,
+      "fat": 7.28
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708521,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708522",
+    "sourceName": "Taco, flour tortilla, beef, cheese",
+    "name": "Taco de vacuno y queso en tortilla de trigo",
+    "synonyms": [
+      "taco de res y queso en tortilla de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 257,
+      "protein": 16.7,
+      "carbs": 18.9,
+      "fat": 12.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708522,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708526",
+    "sourceName": "Taco, flour tortilla, chicken, cheese",
+    "name": "Taco de pollo y queso en tortilla de trigo",
+    "synonyms": [
+      "taco con pollo y queso en tortilla de trigo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 220,
+      "protein": 17.5,
+      "carbs": 18.9,
+      "fat": 7.91
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 105
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708526,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708529",
+    "sourceName": "Taco, fish",
+    "name": "Taco de pescado",
+    "synonyms": [
+      "taco con pescado"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "pescado"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 275,
+      "protein": 11.6,
+      "carbs": 23.0,
+      "fat": 15.3
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 100
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 150
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708529,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708532",
+    "sourceName": "Taco, with beans, no cheese",
+    "name": "Taco de porotos sin queso",
+    "synonyms": [
+      "taco de frijoles sin queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 167,
+      "protein": 5.0,
+      "carbs": 24.0,
+      "fat": 6.18
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 50
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 100
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 150
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708532,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708533",
+    "sourceName": "Taco, cheese only",
+    "name": "Taco de queso",
+    "synonyms": [
+      "taco relleno de queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 275,
+      "protein": 12.2,
+      "carbs": 27.8,
+      "fat": 13.4
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 70
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 140
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708533,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708535",
+    "sourceName": "Burrito, beef, cheese",
+    "name": "Burrito de vacuno y queso",
+    "synonyms": [
+      "burrito de res y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 267,
+      "protein": 13.3,
+      "carbs": 28.3,
+      "fat": 10.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 95
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 190
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 285
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708535,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708538",
+    "sourceName": "Burrito, beef, with beans and rice, cheese",
+    "name": "Burrito de vacuno, porotos, arroz y queso",
+    "synonyms": [
+      "burrito de vacuno, frijoles, arroz y queso",
+      "burrito de res, porotos, arroz y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 225,
+      "protein": 10.8,
+      "carbs": 26.0,
+      "fat": 8.29
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708538,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708542",
+    "sourceName": "Burrito, pork, with beans and rice, cheese",
+    "name": "Burrito de cerdo, porotos, arroz y queso",
+    "synonyms": [
+      "burrito de cerdo, frijoles, arroz y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 226,
+      "protein": 10.5,
+      "carbs": 26.0,
+      "fat": 8.52
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708542,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708543",
+    "sourceName": "Burrito, chicken, cheese",
+    "name": "Burrito de pollo y queso",
+    "synonyms": [
+      "burrito con pollo y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 244,
+      "protein": 13.7,
+      "carbs": 28.3,
+      "fat": 8.06
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708543,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708546",
+    "sourceName": "Burrito, chicken, with beans and rice, cheese",
+    "name": "Burrito de pollo, porotos, arroz y queso",
+    "synonyms": [
+      "burrito de pollo, frijoles, arroz y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 209,
+      "protein": 11.1,
+      "carbs": 26.0,
+      "fat": 6.45
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708546,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708547",
+    "sourceName": "Burrito, with beans, no cheese",
+    "name": "Burrito de porotos sin queso",
+    "synonyms": [
+      "burrito de frijoles sin queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 188,
+      "protein": 7.41,
+      "carbs": 30.8,
+      "fat": 3.95
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708547,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708549",
+    "sourceName": "Burrito, with beans and rice, cheese",
+    "name": "Burrito de porotos, arroz y queso",
+    "synonyms": [
+      "burrito de frijoles, arroz y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 202,
+      "protein": 6.89,
+      "carbs": 32.2,
+      "fat": 4.87
+    },
+    "portions": [
+      {
+        "label": "1 unidad miniatura",
+        "grams": 110
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 220
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 330
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708549,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708566",
+    "sourceName": "Enchilada, beef",
+    "name": "Enchilada de vacuno",
+    "synonyms": [
+      "enchilada de res"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 170,
+    "defaultGrams": 170,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 191,
+      "protein": 9.76,
+      "carbs": 14.6,
+      "fat": 10.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 150
+      },
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708566,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708568",
+    "sourceName": "Enchilada, chicken",
+    "name": "Enchilada de pollo",
+    "synonyms": [
+      "enchilada rellena de pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 170,
+    "defaultGrams": 170,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 178,
+      "protein": 10.0,
+      "carbs": 14.6,
+      "fat": 9.02
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 150
+      },
+      {
+        "label": "1 taza",
+        "grams": 170
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708568,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708577",
+    "sourceName": "Nachos, cheese only",
+    "name": "Nachos con queso",
+    "synonyms": [
+      "totopos con queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 266,
+      "protein": 4.46,
+      "carbs": 27.8,
+      "fat": 15.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708577,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708579",
+    "sourceName": "Nachos, beef or pork, with beans",
+    "name": "Nachos con vacuno o cerdo y porotos",
+    "synonyms": [
+      "nachos con vacuno o cerdo y frijoles",
+      "nachos con res o cerdo y porotos"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 220,
+      "protein": 9.28,
+      "carbs": 18.3,
+      "fat": 12.4
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708579,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708581",
+    "sourceName": "Nachos, chicken, with beans",
+    "name": "Nachos con pollo y porotos",
+    "synonyms": [
+      "nachos con pollo y frijoles"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 135,
+    "defaultGrams": 135,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 203,
+      "protein": 9.62,
+      "carbs": 18.3,
+      "fat": 10.5
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 135
+      },
+      {
+        "label": "1 unidad",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708581,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708591",
+    "sourceName": "Quesadilla, cheese only",
+    "name": "Quesadilla de queso",
+    "synonyms": [
+      "tortilla rellena de queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 95,
+    "defaultGrams": 95,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 316,
+      "protein": 13.4,
+      "carbs": 28.6,
+      "fat": 16.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 95
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708591,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708592",
+    "sourceName": "Quesadilla, beef or pork",
+    "name": "Quesadilla de vacuno o cerdo",
+    "synonyms": [
+      "quesadilla de res o cerdo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 95,
+    "defaultGrams": 95,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 305,
+      "protein": 14.1,
+      "carbs": 27.3,
+      "fat": 15.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 95
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708592,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708593",
+    "sourceName": "Quesadilla, chicken",
+    "name": "Quesadilla de pollo",
+    "synonyms": [
+      "quesadilla con pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 95,
+    "defaultGrams": 95,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 287,
+      "protein": 14.4,
+      "carbs": 27.3,
+      "fat": 13.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 95
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708593,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708594",
+    "sourceName": "Quesadilla, with vegetables",
+    "name": "Quesadilla de verduras",
+    "synonyms": [
+      "quesadilla con vegetales"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 95,
+    "defaultGrams": 95,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 253,
+      "protein": 8.14,
+      "carbs": 29.2,
+      "fat": 11.3
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 95
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708594,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708604",
+    "sourceName": "Fajita, chicken",
+    "name": "Fajita de pollo",
+    "synonyms": [
+      "fajita con pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 206,
+      "protein": 11.3,
+      "carbs": 18.0,
+      "fat": 9.8
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 95
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708604,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708605",
+    "sourceName": "Fajita, beef or pork",
+    "name": "Fajita de vacuno o cerdo",
+    "synonyms": [
+      "fajita de res o cerdo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 231,
+      "protein": 12.1,
+      "carbs": 18.0,
+      "fat": 12.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 95
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708605,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708606",
+    "sourceName": "Fajita, shrimp",
+    "name": "Fajita de camarón",
+    "synonyms": [
+      "fajita con camarones"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "mariscos"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 189,
+      "protein": 8.33,
+      "carbs": 18.4,
+      "fat": 8.92
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 95
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708606,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708607",
+    "sourceName": "Fajita, vegetable",
+    "name": "Fajita de verduras",
+    "synonyms": [
+      "fajita con vegetales"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 120,
+    "defaultGrams": 120,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 166,
+      "protein": 3.22,
+      "carbs": 20.4,
+      "fat": 7.84
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 95
+      },
+      {
+        "label": "1 taza",
+        "grams": 120
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708607,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708615",
+    "sourceName": "Pizza, cheese, from restaurant or fast food, thin crust",
+    "name": "Pizza de queso de restaurante, masa delgada",
+    "synonyms": [
+      "pizza con queso de restaurante, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 86,
+    "defaultGrams": 86,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 266,
+      "protein": 11.4,
+      "carbs": 33.3,
+      "fat": 9.69
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 59
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 63
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 86
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 86
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708615,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708616",
+    "sourceName": "Pizza, cheese, from restaurant or fast food, medium crust",
+    "name": "Pizza de queso de restaurante, masa mediana",
+    "synonyms": [
+      "pizza con queso de restaurante, masa mediana"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 119,
+    "defaultGrams": 119,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 266,
+      "protein": 11.4,
+      "carbs": 33.3,
+      "fat": 9.69
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 80
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 86
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 119
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 119
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708616,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708617",
+    "sourceName": "Pizza, cheese, from restaurant or fast food, thick crust",
+    "name": "Pizza de queso de restaurante, masa gruesa",
+    "synonyms": [
+      "pizza con queso de restaurante, masa gruesa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 132,
+    "defaultGrams": 132,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 271,
+      "protein": 10.8,
+      "carbs": 33.2,
+      "fat": 10.5
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 90
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 93
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 132
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 132
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708617,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708618",
+    "sourceName": "Pizza, cheese, stuffed crust",
+    "name": "Pizza de queso con borde relleno",
+    "synonyms": [
+      "pizza con queso con borde relleno"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 148,
+    "defaultGrams": 148,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 274,
+      "protein": 12.2,
+      "carbs": 30.0,
+      "fat": 11.6
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 100
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 148
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 148
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708618,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708626",
+    "sourceName": "Pizza, cheese, with vegetables, from restaurant or fast food, thin crust",
+    "name": "Pizza de queso y verduras de restaurante, masa delgada",
+    "synonyms": [
+      "pizza con queso y verduras de restaurante, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 234,
+      "protein": 9.96,
+      "carbs": 29.9,
+      "fat": 8.37
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 68
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 73
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 100
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 100
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708626,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708628",
+    "sourceName": "Pizza, cheese, with vegetables, from restaurant or fast food, thick crust",
+    "name": "Pizza de queso y verduras de restaurante, masa gruesa",
+    "synonyms": [
+      "pizza con queso y verduras de restaurante, masa gruesa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 149,
+    "defaultGrams": 149,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 245,
+      "protein": 9.74,
+      "carbs": 30.4,
+      "fat": 9.39
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 94
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 104
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 149
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 149
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708628,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708632",
+    "sourceName": "Pizza, cheese, with fruit, thin crust",
+    "name": "Pizza de queso y fruta, masa delgada",
+    "synonyms": [
+      "pizza con queso y fruta, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 104,
+    "defaultGrams": 104,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 230,
+      "protein": 9.51,
+      "carbs": 30.0,
+      "fat": 8.06
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 71
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 76
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 104
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 104
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708632,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708639",
+    "sourceName": "Pizza with pepperoni, from restaurant or fast food, thin crust",
+    "name": "Pizza de pepperoni de restaurante, masa delgada",
+    "synonyms": [
+      "pizza con pepperoni de restaurante, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 91,
+    "defaultGrams": 91,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 282,
+      "protein": 11.7,
+      "carbs": 32.0,
+      "fat": 11.9
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 62
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 66
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 91
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 91
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708639,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708641",
+    "sourceName": "Pizza with pepperoni, from restaurant or fast food, thick crust",
+    "name": "Pizza de pepperoni de restaurante, masa gruesa",
+    "synonyms": [
+      "pizza con pepperoni de restaurante, masa gruesa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 139,
+    "defaultGrams": 139,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 287,
+      "protein": 11.5,
+      "carbs": 31.8,
+      "fat": 12.6
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 96
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 112
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 139
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 139
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708641,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708650",
+    "sourceName": "Pizza with meat other than pepperoni, from restaurant or fast food, thin crust",
+    "name": "Pizza de carne de restaurante, masa delgada",
+    "synonyms": [
+      "pizza con carne de restaurante, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 104,
+    "defaultGrams": 104,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 280,
+      "protein": 11.5,
+      "carbs": 30.6,
+      "fat": 12.4
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 71
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 80
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 104
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 104
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708650,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708663",
+    "sourceName": "Pizza with meat and vegetables, from restaurant or fast food, thin crust",
+    "name": "Pizza de carne y verduras de restaurante, masa delgada",
+    "synonyms": [
+      "pizza con carne y verduras de restaurante, masa delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 113,
+    "defaultGrams": 113,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 241,
+      "protein": 11.6,
+      "carbs": 26.6,
+      "fat": 9.87
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 77
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 82
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 113
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 113
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708663,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708674",
+    "sourceName": "Pizza, no cheese, thin crust",
+    "name": "Pizza sin queso, masa delgada",
+    "synonyms": [
+      "pizza de masa delgada sin queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 75,
+    "defaultGrams": 75,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 276,
+      "protein": 7.46,
+      "carbs": 31.0,
+      "fat": 13.7
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 51
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 54
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 75
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 75
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708674,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708684",
+    "sourceName": "Calzone, with cheese, meatless",
+    "name": "Calzone de queso sin carne",
+    "synonyms": [
+      "pizza cerrada de queso sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 424,
+    "defaultGrams": 424,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 389,
+      "protein": 17.6,
+      "carbs": 29.5,
+      "fat": 22.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 424
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708684,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708685",
+    "sourceName": "Calzone, with meat and cheese",
+    "name": "Calzone de carne y queso",
+    "synonyms": [
+      "pizza cerrada de carne y queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 424,
+    "defaultGrams": 424,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 343,
+      "protein": 14.8,
+      "carbs": 31.3,
+      "fat": 17.7
+    },
+    "portions": [
+      {
+        "label": "1 unidad",
+        "grams": 424
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708685,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708687",
+    "sourceName": "Pizza, cheese, whole wheat thin crust",
+    "name": "Pizza de queso, masa integral delgada",
+    "synonyms": [
+      "pizza con queso, masa integral delgada"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 119,
+    "defaultGrams": 119,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 267,
+      "protein": 11.8,
+      "carbs": 28.6,
+      "fat": 12.4
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 80
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 86
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 119
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 119
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708687,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708693",
+    "sourceName": "Pizza, cheese, gluten-free thin crust",
+    "name": "Pizza de queso, masa delgada sin gluten",
+    "synonyms": [
+      "pizza con queso, masa delgada sin gluten"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 119,
+    "defaultGrams": 119,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 264,
+      "protein": 8.73,
+      "carbs": 26.5,
+      "fat": 13.6
+    },
+    "portions": [
+      {
+        "label": "1 rebanada de pizza chica",
+        "grams": 80
+      },
+      {
+        "label": "1 rebanada de pizza mediana",
+        "grams": 86
+      },
+      {
+        "label": "1 rebanada",
+        "grams": 119
+      },
+      {
+        "label": "1 rebanada de pizza grande",
+        "grams": 119
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708693,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708710",
+    "sourceName": "Empanada, no meat",
+    "name": "Empanada sin carne (receta USDA)",
+    "synonyms": [
+      "empanada vegetariana (receta usda)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 265,
+      "protein": 5.75,
+      "carbs": 31.5,
+      "fat": 13.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708710,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708711",
+    "sourceName": "Empanada, beef",
+    "name": "Empanada de vacuno (receta USDA)",
+    "synonyms": [
+      "empanada de res (receta usda)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 333,
+      "protein": 12.1,
+      "carbs": 27.4,
+      "fat": 19.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708711,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708712",
+    "sourceName": "Empanada, beef, with vegetables",
+    "name": "Empanada de vacuno y verduras (receta USDA)",
+    "synonyms": [
+      "empanada de res y verduras (receta usda)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 291,
+      "protein": 7.19,
+      "carbs": 29.9,
+      "fat": 16.0
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708712,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708713",
+    "sourceName": "Empanada, chicken",
+    "name": "Empanada de pollo (receta USDA)",
+    "synonyms": [
+      "empanada rellena de pollo (receta usda)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 309,
+      "protein": 12.6,
+      "carbs": 27.4,
+      "fat": 16.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708713,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708714",
+    "sourceName": "Empanada, chicken, with vegetables",
+    "name": "Empanada de pollo y verduras (receta USDA)",
+    "synonyms": [
+      "empanada de pollo y vegetales (receta usda)"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 35,
+    "defaultGrams": 35,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 283,
+      "protein": 7.35,
+      "carbs": 29.9,
+      "fat": 15.1
+    },
+    "portions": [
+      {
+        "label": "1 unidad chica",
+        "grams": 35
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 130
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708714,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708721",
+    "sourceName": "Gnocchi, cheese",
+    "name": "Ñoquis de queso",
+    "synonyms": [
+      "gnocchi de queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 70,
+    "defaultGrams": 70,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 178,
+      "protein": 8.51,
+      "carbs": 9.38,
+      "fat": 12.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 70
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708721,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708722",
+    "sourceName": "Gnocchi, potato",
+    "name": "Ñoquis de papa",
+    "synonyms": [
+      "gnocchi de papa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 188,
+    "defaultGrams": 188,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 135,
+      "protein": 2.44,
+      "carbs": 17.2,
+      "fat": 6.33
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 26
+      },
+      {
+        "label": "1 taza",
+        "grams": 188
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708722,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708732",
+    "sourceName": "Spinach quiche, meatless",
+    "name": "Quiche de espinaca sin carne",
+    "synonyms": [
+      "tarta salada de espinaca sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 160,
+    "defaultGrams": 160,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 299,
+      "protein": 10.3,
+      "carbs": 11.7,
+      "fat": 23.5
+    },
+    "portions": [
+      {
+        "label": "1 unidad individual",
+        "grams": 113
+      },
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708732,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708733",
+    "sourceName": "Cheese quiche, meatless",
+    "name": "Quiche de queso sin carne",
+    "synonyms": [
+      "tarta salada de queso sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 160,
+    "defaultGrams": 160,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 365,
+      "protein": 11.9,
+      "carbs": 13.7,
+      "fat": 29.2
+    },
+    "portions": [
+      {
+        "label": "1 unidad individual",
+        "grams": 113
+      },
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708733,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708753",
+    "sourceName": "Lasagna with meat, home recipe",
+    "name": "Lasaña de carne casera",
+    "synonyms": [
+      "lasagna de carne casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 206,
+      "protein": 13.6,
+      "carbs": 13.1,
+      "fat": 10.9
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708753,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708755",
+    "sourceName": "Lasagna with meat and spinach",
+    "name": "Lasaña de carne y espinaca",
+    "synonyms": [
+      "lasagna de carne y espinaca"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 207,
+      "protein": 13.3,
+      "carbs": 13.8,
+      "fat": 10.8
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708755,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708756",
+    "sourceName": "Lasagna with chicken or turkey",
+    "name": "Lasaña de pollo o pavo",
+    "synonyms": [
+      "lasagna de pollo o pavo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 205,
+      "protein": 13.7,
+      "carbs": 14.0,
+      "fat": 10.4
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708756,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708758",
+    "sourceName": "Lasagna, meatless",
+    "name": "Lasaña sin carne",
+    "synonyms": [
+      "lasagna sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 130,
+      "protein": 6.54,
+      "carbs": 13.8,
+      "fat": 5.33
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708758,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708759",
+    "sourceName": "Lasagna, meatless, with vegetables",
+    "name": "Lasaña de verduras sin carne",
+    "synonyms": [
+      "lasagna de verduras sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 188,
+      "protein": 11.2,
+      "carbs": 14.5,
+      "fat": 9.38
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708759,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708763",
+    "sourceName": "Ravioli, meat-filled, no sauce",
+    "name": "Ravioles de carne sin salsa",
+    "synonyms": [
+      "raviolis de carne sin salsa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 160,
+    "defaultGrams": 160,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 190,
+      "protein": 12.6,
+      "carbs": 17.7,
+      "fat": 7.42
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708763,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708764",
+    "sourceName": "Ravioli, meat-filled, with tomato sauce or meat sauce",
+    "name": "Ravioles de carne con salsa de tomate o carne",
+    "synonyms": [
+      "raviolis de carne con salsa de tomate o carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 148,
+      "protein": 8.74,
+      "carbs": 14.5,
+      "fat": 6.25
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 35
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708764,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708767",
+    "sourceName": "Ravioli, cheese-filled, no sauce",
+    "name": "Ravioles de queso sin salsa",
+    "synonyms": [
+      "raviolis de queso sin salsa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 160,
+    "defaultGrams": 160,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 173,
+      "protein": 7.39,
+      "carbs": 21.7,
+      "fat": 6.25
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 15
+      },
+      {
+        "label": "1 taza",
+        "grams": 160
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708767,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708768",
+    "sourceName": "Ravioli, cheese-filled, with tomato sauce",
+    "name": "Ravioles de queso con salsa de tomate",
+    "synonyms": [
+      "raviolis de queso con salsa de tomate"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 98.0,
+      "protein": 3.98,
+      "carbs": 15.2,
+      "fat": 2.3
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 38
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708768,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708771",
+    "sourceName": "Ravioli, cheese-filled, with cream sauce",
+    "name": "Ravioles de queso con salsa de crema",
+    "synonyms": [
+      "raviolis de queso con salsa de crema"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 160,
+      "protein": 6.06,
+      "carbs": 16.2,
+      "fat": 7.91
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 38
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708771,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708774",
+    "sourceName": "Ravioli, cheese and spinach filled, with tomato sauce",
+    "name": "Ravioles de queso y espinaca con salsa de tomate",
+    "synonyms": [
+      "raviolis de queso y espinaca con salsa de tomate"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 117,
+      "protein": 5.19,
+      "carbs": 16.8,
+      "fat": 3.37
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 38
+      },
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708774,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708790",
+    "sourceName": "Tortellini, meat-filled, no sauce",
+    "name": "Tortellini de carne sin salsa",
+    "synonyms": [
+      "tortelinis de carne sin salsa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "huevo"
+    ],
+    "servingGrams": 190,
+    "defaultGrams": 190,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 190,
+      "protein": 12.3,
+      "carbs": 18.0,
+      "fat": 7.51
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 190
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708790,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708792",
+    "sourceName": "Tortellini, cheese-filled, no sauce",
+    "name": "Tortellini de queso sin salsa",
+    "synonyms": [
+      "tortelinis de queso sin salsa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 236,
+      "protein": 10.4,
+      "carbs": 36.2,
+      "fat": 5.56
+    },
+    "portions": [
+      {
+        "label": "1 trozo",
+        "grams": 4.8
+      },
+      {
+        "label": "1 taza",
+        "grams": 150
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708792,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708799",
+    "sourceName": "Lo mein, meatless",
+    "name": "Fideos lo mein sin carne",
+    "synonyms": [
+      "pasta lo mein sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 121,
+      "protein": 4.77,
+      "carbs": 20.2,
+      "fat": 2.35
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708799,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708803",
+    "sourceName": "Lo mein, with chicken",
+    "name": "Fideos lo mein con pollo",
+    "synonyms": [
+      "pasta lo mein con pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 130,
+      "protein": 9.15,
+      "carbs": 16.2,
+      "fat": 3.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708803,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708806",
+    "sourceName": "Pad Thai with chicken",
+    "name": "Pad thai con pollo",
+    "synonyms": [
+      "fideos tailandeses con pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 200,
+    "defaultGrams": 200,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 154,
+      "protein": 8.13,
+      "carbs": 14.4,
+      "fat": 7.5
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 200
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708806,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708811",
+    "sourceName": "Macaroni or noodles with cheese",
+    "name": "Fideos con queso",
+    "synonyms": [
+      "pasta con queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 223,
+      "protein": 8.68,
+      "carbs": 23.1,
+      "fat": 10.5
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708811,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708817",
+    "sourceName": "Macaroni or noodles with cheese and tuna",
+    "name": "Fideos con queso y atún",
+    "synonyms": [
+      "pasta con queso y atún"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "huevo",
+      "lacteo",
+      "lactosa",
+      "pescado"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 164,
+      "protein": 7.59,
+      "carbs": 18.2,
+      "fat": 6.79
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708817,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708818",
+    "sourceName": "Macaroni or noodles with cheese and meat",
+    "name": "Fideos con queso y carne",
+    "synonyms": [
+      "pasta con queso y carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 210,
+      "protein": 11.8,
+      "carbs": 15.1,
+      "fat": 11.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708818,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708820",
+    "sourceName": "Macaroni or noodles with cheese and tomato",
+    "name": "Fideos con queso y tomate",
+    "synonyms": [
+      "pasta con queso y tomate"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 148,
+      "protein": 3.94,
+      "carbs": 18.7,
+      "fat": 6.53
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708820,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708821",
+    "sourceName": "Macaroni or noodles with cheese and frankfurters or hot dogs",
+    "name": "Fideos con queso y vienesas",
+    "synonyms": [
+      "fideos con queso y salchichas",
+      "pasta con queso y vienesas"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 209,
+      "protein": 6.17,
+      "carbs": 18.7,
+      "fat": 12.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708821,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708823",
+    "sourceName": "Macaroni or noodles with cheese and chicken or turkey",
+    "name": "Fideos con queso y pollo o pavo",
+    "synonyms": [
+      "pasta con queso y pollo o pavo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 178,
+      "protein": 12.5,
+      "carbs": 14.8,
+      "fat": 7.61
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708823,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708824",
+    "sourceName": "Macaroni or noodles with cheese, whole grain",
+    "name": "Fideos integrales con queso",
+    "synonyms": [
+      "pasta integral con queso"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 230,
+    "defaultGrams": 230,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 219,
+      "protein": 8.77,
+      "carbs": 22.7,
+      "fat": 10.9
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 230
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708824,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708827",
+    "sourceName": "Pasta with vegetables, no sauce or dressing",
+    "name": "Pasta con verduras sin salsa",
+    "synonyms": [
+      "fideos con verduras sin salsa"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 150,
+    "defaultGrams": 150,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 144,
+      "protein": 4.46,
+      "carbs": 23.1,
+      "fat": 3.54
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 150
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708827,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708831",
+    "sourceName": "Pasta with tomato-based sauce, home recipe",
+    "name": "Pasta con salsa de tomate casera",
+    "synonyms": [
+      "fideos con salsa de tomate casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 106,
+      "protein": 3.69,
+      "carbs": 19.9,
+      "fat": 1.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708831,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708834",
+    "sourceName": "Pasta with tomato-based sauce, and added vegetables, home recipe",
+    "name": "Pasta con salsa de tomate y verduras casera",
+    "synonyms": [
+      "fideos con salsa de tomate y verduras casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 104,
+      "protein": 3.74,
+      "carbs": 19.6,
+      "fat": 1.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708834,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708838",
+    "sourceName": "Pasta with tomato-based sauce and meat, home recipe",
+    "name": "Pasta con salsa de tomate y carne casera",
+    "synonyms": [
+      "fideos con salsa de tomate y carne casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 125,
+      "protein": 5.86,
+      "carbs": 19.2,
+      "fat": 2.58
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708838,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708844",
+    "sourceName": "Pasta with tomato-based sauce and poultry, home recipe",
+    "name": "Pasta con salsa de tomate y ave casera",
+    "synonyms": [
+      "fideos con salsa de tomate y ave casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 118,
+      "protein": 6.04,
+      "carbs": 19.2,
+      "fat": 1.74
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708844,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708850",
+    "sourceName": "Pasta with tomato-based sauce and seafood, home recipe",
+    "name": "Pasta con salsa de tomate y productos del mar casera",
+    "synonyms": [
+      "fideos con salsa de tomate y productos del mar casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "mariscos"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 113,
+      "protein": 5.58,
+      "carbs": 19.4,
+      "fat": 1.19
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708850,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708856",
+    "sourceName": "Pasta with cream sauce, home recipe",
+    "name": "Pasta con salsa de crema casera",
+    "synonyms": [
+      "fideos con salsa de crema casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 154,
+      "protein": 4.03,
+      "carbs": 16.8,
+      "fat": 7.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708856,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708859",
+    "sourceName": "Pasta with cream sauce and added vegetables, from home recipe",
+    "name": "Pasta con salsa de crema y verduras casera",
+    "synonyms": [
+      "fideos con salsa de crema y verduras casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 141,
+      "protein": 4.0,
+      "carbs": 17.3,
+      "fat": 6.04
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708859,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708862",
+    "sourceName": "Pasta with cream sauce and meat, home recipe",
+    "name": "Pasta con salsa de crema y carne casera",
+    "synonyms": [
+      "fideos con salsa de crema y carne casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 164,
+      "protein": 6.14,
+      "carbs": 16.7,
+      "fat": 7.87
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708862,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708868",
+    "sourceName": "Pasta with cream sauce and poultry, home recipe",
+    "name": "Pasta con salsa de crema y ave casera",
+    "synonyms": [
+      "fideos con salsa de crema y ave casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 157,
+      "protein": 6.32,
+      "carbs": 16.7,
+      "fat": 7.03
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708868,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708874",
+    "sourceName": "Pasta with cream sauce and seafood, home recipe",
+    "name": "Pasta con salsa de crema y productos del mar casera",
+    "synonyms": [
+      "fideos con salsa de crema y productos del mar casera"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "gluten",
+      "lacteo",
+      "lactosa",
+      "mariscos"
+    ],
+    "servingGrams": 250,
+    "defaultGrams": 250,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 152,
+      "protein": 5.86,
+      "carbs": 17.0,
+      "fat": 6.48
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 250
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708874,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708951",
+    "sourceName": "Rice, fried, meatless",
+    "name": "Arroz frito sin carne",
+    "synonyms": [
+      "arroz salteado sin carne"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 166,
+    "defaultGrams": 166,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 174,
+      "protein": 3.84,
+      "carbs": 32.5,
+      "fat": 3.19
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 166
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708951,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708953",
+    "sourceName": "Rice, fried, with chicken",
+    "name": "Arroz frito con pollo",
+    "synonyms": [
+      "arroz salteado con pollo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 198,
+    "defaultGrams": 198,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 173,
+      "protein": 7.28,
+      "carbs": 27.6,
+      "fat": 3.66
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 198
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708953,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708954",
+    "sourceName": "Rice, fried, with pork",
+    "name": "Arroz frito con cerdo",
+    "synonyms": [
+      "arroz salteado con cerdo"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 198,
+    "defaultGrams": 198,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 179,
+      "protein": 7.56,
+      "carbs": 27.6,
+      "fat": 4.16
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 198
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708954,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708955",
+    "sourceName": "Rice, fried, with beef",
+    "name": "Arroz frito con vacuno",
+    "synonyms": [
+      "arroz frito con res"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 198,
+    "defaultGrams": 198,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 178,
+      "protein": 7.86,
+      "carbs": 27.6,
+      "fat": 4.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 198
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708955,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708956",
+    "sourceName": "Rice, fried, with shrimp",
+    "name": "Arroz frito con camarón",
+    "synonyms": [
+      "arroz salteado con camarones"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "mariscos"
+    ],
+    "servingGrams": 198,
+    "defaultGrams": 198,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 166,
+      "protein": 6.68,
+      "carbs": 27.8,
+      "fat": 2.97
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 198
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708956,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2708980",
+    "sourceName": "Rice with stewed beans, Puerto Rican style",
+    "name": "Arroz con porotos guisados, estilo puertorriqueño",
+    "synonyms": [
+      "arroz con frijoles guisados, estilo puertorriqueño"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 188,
+    "defaultGrams": 188,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 138,
+      "protein": 3.66,
+      "carbs": 23.0,
+      "fat": 3.23
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 188
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2708980,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709090",
+    "sourceName": "Rice with raisins",
+    "name": "Arroz con pasas",
+    "synonyms": [
+      "arroz con uvas pasas"
+    ],
+    "role": "carb",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 185,
+    "defaultGrams": 185,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 162,
+      "protein": 2.65,
+      "carbs": 32.1,
+      "fat": 2.58
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 185
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709090,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709146",
+    "sourceName": "Soup, rice",
+    "name": "Sopa de arroz",
+    "synonyms": [
+      "caldo con arroz"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 3.54,
+      "carbs": 6.78,
+      "fat": 1.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709146,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709149",
+    "sourceName": "Soup, chicken noodle",
+    "name": "Sopa de pollo con fideos",
+    "synonyms": [
+      "sopa de pollo con pasta"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 53.0,
+      "protein": 3.84,
+      "carbs": 6.21,
+      "fat": 1.4
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709149,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709152",
+    "sourceName": "Soup, ramen noodles, water added",
+    "name": "Sopa de ramen preparada con agua",
+    "synonyms": [
+      "caldo ramen preparado con agua"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 66.0,
+      "protein": 1.53,
+      "carbs": 9.04,
+      "fat": 2.64
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709152,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709160",
+    "sourceName": "Soup, wonton",
+    "name": "Sopa de wantán",
+    "synonyms": [
+      "sopa wantan"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 33.0,
+      "protein": 2.39,
+      "carbs": 2.95,
+      "fat": 1.31
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709160,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709176",
+    "sourceName": "Grapefruit juice, 100%, freshly squeezed",
+    "name": "Jugo de pomelo recién exprimido",
+    "synonyms": [
+      "zumo de pomelo recién exprimido"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 39.0,
+      "protein": 0.5,
+      "carbs": 9.2,
+      "fat": 0.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709176,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709181",
+    "sourceName": "Lemon juice, 100%, freshly squeezed",
+    "name": "Jugo de limón recién exprimido",
+    "synonyms": [
+      "zumo de limón recién exprimido"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 22.0,
+      "protein": 0.35,
+      "carbs": 6.9,
+      "fat": 0.24
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709181,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709188",
+    "sourceName": "Orange juice, 100%, canned, bottled or in a carton",
+    "name": "Jugo de naranja envasado 100 %",
+    "synonyms": [
+      "zumo de naranja envasado 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 47.0,
+      "protein": 0.77,
+      "carbs": 10.2,
+      "fat": 0.34
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709188,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709193",
+    "sourceName": "Tangerine juice, 100%",
+    "name": "Jugo de mandarina 100 %",
+    "synonyms": [
+      "zumo de mandarina 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 43.0,
+      "protein": 0.5,
+      "carbs": 10.1,
+      "fat": 0.2
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709193,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709194",
+    "sourceName": "Fruit juice blend, citrus, 100% juice",
+    "name": "Jugo de cítricos mixtos 100 %",
+    "synonyms": [
+      "zumo de cítricos mixtos 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 47.0,
+      "protein": 0.77,
+      "carbs": 10.2,
+      "fat": 0.34
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709194,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709322",
+    "sourceName": "Blackberry juice, 100%",
+    "name": "Jugo de mora 100 %",
+    "synonyms": [
+      "zumo de mora 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 38.0,
+      "protein": 0.3,
+      "carbs": 7.8,
+      "fat": 0.6
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709322,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709324",
+    "sourceName": "Cranberry juice, 100%, not a blend",
+    "name": "Jugo de cranberry 100 %",
+    "synonyms": [
+      "zumo de cranberry 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 32.0,
+      "protein": 0.0,
+      "carbs": 7.26,
+      "fat": 0.34
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709324,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709325",
+    "sourceName": "Grape juice, 100%",
+    "name": "Jugo de uva 100 %",
+    "synonyms": [
+      "zumo de uva 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 66.0,
+      "protein": 0.18,
+      "carbs": 15.7,
+      "fat": 0.28
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709325,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709327",
+    "sourceName": "Papaya juice, 100%",
+    "name": "Jugo de papaya 100 %",
+    "synonyms": [
+      "zumo de papaya 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 57.0,
+      "protein": 0.17,
+      "carbs": 14.5,
+      "fat": 0.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709327,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709328",
+    "sourceName": "Passion fruit juice, 100%",
+    "name": "Jugo de maracuyá 100 %",
+    "synonyms": [
+      "zumo de maracuyá 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 0.39,
+      "carbs": 13.6,
+      "fat": 0.05
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709328,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709329",
+    "sourceName": "Pineapple juice, 100%",
+    "name": "Jugo de piña 100 %",
+    "synonyms": [
+      "zumo de piña 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 53.0,
+      "protein": 0.36,
+      "carbs": 12.9,
+      "fat": 0.12
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709329,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709330",
+    "sourceName": "Pomegranate juice, 100%",
+    "name": "Jugo de granada 100 %",
+    "synonyms": [
+      "zumo de granada 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 54.0,
+      "protein": 0.15,
+      "carbs": 13.1,
+      "fat": 0.29
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709330,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709331",
+    "sourceName": "Prune juice, 100%",
+    "name": "Jugo de ciruela deshidratada 100 %",
+    "synonyms": [
+      "zumo de ciruela deshidratada 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 71.0,
+      "protein": 0.61,
+      "carbs": 17.4,
+      "fat": 0.03
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709331,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709332",
+    "sourceName": "Strawberry juice, 100%",
+    "name": "Jugo de frutilla 100 %",
+    "synonyms": [
+      "jugo de fresa 100 %",
+      "zumo de frutilla 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 23.0,
+      "protein": 0.42,
+      "carbs": 5.17,
+      "fat": 0.14
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709332,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709333",
+    "sourceName": "Watermelon juice, 100%",
+    "name": "Jugo de sandía 100 %",
+    "synonyms": [
+      "zumo de sandía 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 30.0,
+      "protein": 0.61,
+      "carbs": 7.55,
+      "fat": 0.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709333,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709334",
+    "sourceName": "Fruit smoothie, with whole fruit, no dairy",
+    "name": "Batido de fruta entera sin lácteos",
+    "synonyms": [
+      "licuado de fruta entera sin lácteos"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 216,
+    "defaultGrams": 216,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 54.0,
+      "protein": 0.61,
+      "carbs": 12.7,
+      "fat": 0.35
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 216
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 540
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 864
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 1080
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709334,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709336",
+    "sourceName": "Fruit smoothie, with whole fruit, non-dairy",
+    "name": "Batido de fruta entera con bebida vegetal",
+    "synonyms": [
+      "licuado de fruta entera con bebida vegetal"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 216,
+    "defaultGrams": 216,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 60.0,
+      "protein": 1.45,
+      "carbs": 11.6,
+      "fat": 1.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 216
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 540
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 864
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 1080
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709336,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709341",
+    "sourceName": "Apricot nectar",
+    "name": "Néctar de damasco",
+    "synonyms": [
+      "jugo tipo néctar de damasco"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 56.0,
+      "protein": 0.17,
+      "carbs": 13.6,
+      "fat": 0.45
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709341,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709342",
+    "sourceName": "Banana nectar",
+    "name": "Néctar de plátano",
+    "synonyms": [
+      "jugo tipo néctar de plátano"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 74.0,
+      "protein": 0.26,
+      "carbs": 18.0,
+      "fat": 0.13
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709342,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709344",
+    "sourceName": "Guava nectar",
+    "name": "Néctar de guayaba",
+    "synonyms": [
+      "jugo tipo néctar de guayaba"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 48.0,
+      "protein": 0.3,
+      "carbs": 13.3,
+      "fat": 0.07
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709344,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709345",
+    "sourceName": "Mango nectar",
+    "name": "Néctar de mango",
+    "synonyms": [
+      "jugo tipo néctar de mango"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 0.11,
+      "carbs": 13.1,
+      "fat": 0.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709345,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709346",
+    "sourceName": "Peach nectar",
+    "name": "Néctar de durazno",
+    "synonyms": [
+      "néctar de melocotón",
+      "jugo tipo néctar de durazno"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 49.0,
+      "protein": 0.1,
+      "carbs": 11.6,
+      "fat": 0.57
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709346,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709347",
+    "sourceName": "Papaya nectar",
+    "name": "Néctar de papaya",
+    "synonyms": [
+      "jugo tipo néctar de papaya"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 57.0,
+      "protein": 0.17,
+      "carbs": 14.5,
+      "fat": 0.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709347,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709348",
+    "sourceName": "Passion fruit nectar",
+    "name": "Néctar de maracuyá",
+    "synonyms": [
+      "jugo tipo néctar de maracuyá"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 69.0,
+      "protein": 0.16,
+      "carbs": 17.4,
+      "fat": 0.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709348,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709349",
+    "sourceName": "Pear nectar",
+    "name": "Néctar de pera",
+    "synonyms": [
+      "jugo tipo néctar de pera"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 60.0,
+      "protein": 0.11,
+      "carbs": 15.8,
+      "fat": 0.01
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709349,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709350",
+    "sourceName": "Soursop, nectar",
+    "name": "Néctar de guanábana",
+    "synonyms": [
+      "jugo tipo néctar de guanábana"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 59.0,
+      "protein": 0.11,
+      "carbs": 14.9,
+      "fat": 0.17
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709350,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709556",
+    "sourceName": "Soup, potato",
+    "name": "Sopa de papa",
+    "synonyms": [
+      "sopa de patata"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 90.0,
+      "protein": 1.51,
+      "carbs": 10.5,
+      "fat": 4.71
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709556,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709659",
+    "sourceName": "Soup, broccoli cheese",
+    "name": "Sopa de brócoli con queso",
+    "synonyms": [
+      "sopa de brócoli y queso"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 82.0,
+      "protein": 4.26,
+      "carbs": 6.08,
+      "fat": 4.54
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709659,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709682",
+    "sourceName": "Beet juice",
+    "name": "Jugo de betarraga",
+    "synonyms": [
+      "jugo de remolacha",
+      "zumo de betarraga"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 25.0,
+      "protein": 0.72,
+      "carbs": 5.91,
+      "fat": 0.06
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709682,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709683",
+    "sourceName": "Carrot juice, 100%",
+    "name": "Jugo de zanahoria 100 %",
+    "synonyms": [
+      "zumo de zanahoria 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 0.95,
+      "carbs": 9.28,
+      "fat": 0.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709683,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709718",
+    "sourceName": "Soup, pumpkin",
+    "name": "Sopa de zapallo",
+    "synonyms": [
+      "sopa de calabaza"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 72.0,
+      "protein": 1.1,
+      "carbs": 6.86,
+      "fat": 4.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709718,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709728",
+    "sourceName": "Tomato juice, 100%",
+    "name": "Jugo de tomate 100 %",
+    "synonyms": [
+      "zumo de tomate 100 %"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 23.0,
+      "protein": 0.86,
+      "carbs": 4.32,
+      "fat": 0.29
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709728,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709757",
+    "sourceName": "Soup, tomato",
+    "name": "Sopa de tomate",
+    "synonyms": [
+      "caldo de tomate"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 19.0,
+      "protein": 0.65,
+      "carbs": 3.64,
+      "fat": 0.41
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709757,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2709758",
+    "sourceName": "Soup, cream of tomato",
+    "name": "Crema de tomate",
+    "synonyms": [
+      "sopa cremosa de tomate"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 70.0,
+      "protein": 1.21,
+      "carbs": 6.39,
+      "fat": 4.68
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2709758,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710106",
+    "sourceName": "Soup, gazpacho",
+    "name": "Gazpacho",
+    "synonyms": [
+      "sopa fría de tomate"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 26.0,
+      "protein": 0.81,
+      "carbs": 4.49,
+      "fat": 0.63
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710106,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710107",
+    "sourceName": "Soup, cream of mushroom",
+    "name": "Crema de champiñones",
+    "synonyms": [
+      "sopa cremosa de champiñones"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 74.0,
+      "protein": 2.1,
+      "carbs": 5.7,
+      "fat": 4.76
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710107,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710108",
+    "sourceName": "Soup, French onion",
+    "name": "Sopa de cebolla francesa",
+    "synonyms": [
+      "sopa de cebolla estilo francés"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 108,
+      "protein": 5.45,
+      "carbs": 11.8,
+      "fat": 4.47
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710108,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710109",
+    "sourceName": "Soup, cream of vegetable",
+    "name": "Crema de verduras",
+    "synonyms": [
+      "sopa cremosa de verduras"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 255,
+    "defaultGrams": 255,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 78.0,
+      "protein": 1.41,
+      "carbs": 7.83,
+      "fat": 4.72
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 255
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710109,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710113",
+    "sourceName": "Soup, vegetable",
+    "name": "Sopa de verduras",
+    "synonyms": [
+      "sopa de vegetales"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 0.84,
+      "carbs": 5.08,
+      "fat": 0.45
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710113,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710114",
+    "sourceName": "Soup, minestrone",
+    "name": "Sopa minestrone",
+    "synonyms": [
+      "sopa italiana minestrone"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.71,
+      "carbs": 7.3,
+      "fat": 0.5
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710114,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710116",
+    "sourceName": "Soup, vegetable, with meat",
+    "name": "Sopa de verduras con carne",
+    "synonyms": [
+      "sopa de vegetales con carne"
+    ],
+    "role": "veg",
+    "category": "mixed",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "carne"
+    ],
+    "servingGrams": 245,
+    "defaultGrams": 245,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 44.0,
+      "protein": 3.36,
+      "carbs": 4.04,
+      "fat": 1.6
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 245
+      },
+      {
+        "label": "1 envase individual",
+        "grams": 440
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710116,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710375",
+    "sourceName": "Coffee, brewed",
+    "name": "Café de grano preparado",
+    "synonyms": [
+      "café filtrado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.12,
+      "carbs": 0.0,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710375,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710377",
+    "sourceName": "Coffee, Turkish",
+    "name": "Café turco",
+    "synonyms": [
+      "café a la turca"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 0.11,
+      "carbs": 6.47,
+      "fat": 0.04
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710377,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710378",
+    "sourceName": "Coffee, espresso",
+    "name": "Café espresso",
+    "synonyms": [
+      "café expreso"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 9.0,
+      "protein": 0.12,
+      "carbs": 1.67,
+      "fat": 0.18
+    },
+    "portions": [
+      {
+        "label": "1 taza de espresso",
+        "grams": 60
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710378,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710379",
+    "sourceName": "Coffee, espresso, decaffeinated",
+    "name": "Café espresso descafeinado",
+    "synonyms": [
+      "café expreso descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 9.0,
+      "protein": 0.1,
+      "carbs": 1.69,
+      "fat": 0.18
+    },
+    "portions": [
+      {
+        "label": "1 taza de espresso",
+        "grams": 60
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710379,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710380",
+    "sourceName": "Coffee, brewed, flavored",
+    "name": "Café de grano saborizado",
+    "synonyms": [
+      "café de grano con sabor"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.12,
+      "carbs": 0.0,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710380,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710381",
+    "sourceName": "Coffee, Cuban",
+    "name": "Café cubano",
+    "synonyms": [
+      "café estilo cubano"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 34.0,
+      "protein": 0.11,
+      "carbs": 7.84,
+      "fat": 0.19
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710381,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710382",
+    "sourceName": "Coffee, macchiato",
+    "name": "Café macchiato (cortado)",
+    "synonyms": [
+      "café cortado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 60,
+    "defaultGrams": 60,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 23.0,
+      "protein": 1.18,
+      "carbs": 2.71,
+      "fat": 0.83
+    },
+    "portions": [
+      {
+        "label": "1 taza de espresso",
+        "grams": 60
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710382,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710383",
+    "sourceName": "Coffee, macchiato, sweetened",
+    "name": "Café macchiato endulzado",
+    "synonyms": [
+      "café cortado endulzado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 62,
+    "defaultGrams": 62,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.13,
+      "carbs": 6.89,
+      "fat": 0.8
+    },
+    "portions": [
+      {
+        "label": "1 taza de espresso",
+        "grams": 62
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710383,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710384",
+    "sourceName": "Coffee, cafe con leche",
+    "name": "Café con leche",
+    "synonyms": [
+      "café preparado con leche"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.67,
+      "carbs": 5.63,
+      "fat": 1.13
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710384,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710385",
+    "sourceName": "Coffee, cafe con leche, decaffeinated",
+    "name": "Café con leche descafeinado",
+    "synonyms": [
+      "café descafeinado con leche"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.69,
+      "carbs": 5.7,
+      "fat": 1.15
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710385,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710386",
+    "sourceName": "Coffee, Latte",
+    "name": "Café latte",
+    "synonyms": [
+      "latte"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 43.0,
+      "protein": 2.81,
+      "carbs": 4.35,
+      "fat": 1.61
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710386,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710387",
+    "sourceName": "Coffee, Latte, nonfat",
+    "name": "Café latte con leche descremada",
+    "synonyms": [
+      "latte con leche descremada"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 30.0,
+      "protein": 2.87,
+      "carbs": 4.37,
+      "fat": 0.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710387,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710388",
+    "sourceName": "Coffee, Latte, with non-dairy milk",
+    "name": "Café latte con bebida vegetal",
+    "synonyms": [
+      "latte con bebida vegetal"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 28.0,
+      "protein": 0.97,
+      "carbs": 2.81,
+      "fat": 1.36
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710388,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710389",
+    "sourceName": "Coffee, Latte, flavored",
+    "name": "Café latte saborizado",
+    "synonyms": [
+      "latte saborizado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 55.0,
+      "protein": 2.72,
+      "carbs": 7.49,
+      "fat": 1.57
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710389,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710390",
+    "sourceName": "Coffee, Latte, nonfat, flavored",
+    "name": "Café latte descremado saborizado",
+    "synonyms": [
+      "latte descremado saborizado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 42.0,
+      "protein": 2.78,
+      "carbs": 7.51,
+      "fat": 0.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710390,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710392",
+    "sourceName": "Coffee, Latte, decaffeinated",
+    "name": "Café latte descafeinado",
+    "synonyms": [
+      "latte descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 43.0,
+      "protein": 2.82,
+      "carbs": 4.37,
+      "fat": 1.62
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710392,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710393",
+    "sourceName": "Coffee, Latte, decaffeinated, nonfat",
+    "name": "Café latte descafeinado descremado",
+    "synonyms": [
+      "latte descafeinado descremado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 30.0,
+      "protein": 2.88,
+      "carbs": 4.39,
+      "fat": 0.1
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710393,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710410",
+    "sourceName": "Coffee, Cafe Mocha",
+    "name": "Café moca",
+    "synonyms": [
+      "café con chocolate tipo moca"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 64.0,
+      "protein": 2.56,
+      "carbs": 10.2,
+      "fat": 1.47
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710410,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710411",
+    "sourceName": "Coffee, Cafe Mocha, nonfat",
+    "name": "Café moca con leche descremada",
+    "synonyms": [
+      "café con chocolate tipo moca con leche descremada"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 52.0,
+      "protein": 2.6,
+      "carbs": 10.2,
+      "fat": 0.09
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710411,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710412",
+    "sourceName": "Coffee, Cafe Mocha, with non-dairy milk",
+    "name": "Café moca con bebida vegetal",
+    "synonyms": [
+      "café con chocolate tipo moca con bebida vegetal"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 50.0,
+      "protein": 0.88,
+      "carbs": 8.76,
+      "fat": 1.24
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710412,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710413",
+    "sourceName": "Coffee, Cafe Mocha, decaffeinated",
+    "name": "Café moca descafeinado",
+    "synonyms": [
+      "café con chocolate tipo moca descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 64.0,
+      "protein": 2.56,
+      "carbs": 10.2,
+      "fat": 1.47
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710413,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710428",
+    "sourceName": "Iced Coffee, brewed",
+    "name": "Café de grano frío",
+    "synonyms": [
+      "café filtrado frío"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.09,
+      "carbs": 0.0,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710428,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710429",
+    "sourceName": "Iced Coffee, brewed, decaffeinated",
+    "name": "Café de grano frío descafeinado",
+    "synonyms": [
+      "café filtrado frío descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.08,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710429,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710430",
+    "sourceName": "Iced Coffee, pre-lightened and pre-sweetened",
+    "name": "Café frío con blanqueador y azúcar",
+    "synonyms": [
+      "café frío con crema para café y azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 31.0,
+      "protein": 0.25,
+      "carbs": 4.94,
+      "fat": 1.12
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710430,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710431",
+    "sourceName": "Coffee, Iced Latte",
+    "name": "Café latte frío",
+    "synonyms": [
+      "latte frío"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 1.75,
+      "carbs": 2.81,
+      "fat": 1.01
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710431,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710432",
+    "sourceName": "Coffee, Iced Latte, nonfat",
+    "name": "Café latte frío descremado",
+    "synonyms": [
+      "latte frío descremado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 19.0,
+      "protein": 1.78,
+      "carbs": 2.82,
+      "fat": 0.07
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710432,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710433",
+    "sourceName": "Coffee, Iced Latte, with non-dairy milk",
+    "name": "Café latte frío con bebida vegetal",
+    "synonyms": [
+      "latte frío con bebida vegetal"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 24.0,
+      "protein": 1.36,
+      "carbs": 2.83,
+      "fat": 0.79
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710433,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710434",
+    "sourceName": "Coffee, Iced Latte, flavored",
+    "name": "Café latte frío saborizado",
+    "synonyms": [
+      "latte frío saborizado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.69,
+      "carbs": 6.09,
+      "fat": 0.98
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710434,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710443",
+    "sourceName": "Coffee, Iced Cafe Mocha",
+    "name": "Café moca frío",
+    "synonyms": [
+      "café con chocolate tipo moca frío"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 50.0,
+      "protein": 1.58,
+      "carbs": 8.95,
+      "fat": 0.91
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710443,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710444",
+    "sourceName": "Coffee, Iced Cafe Mocha, nonfat",
+    "name": "Café moca frío descremado",
+    "synonyms": [
+      "café con chocolate tipo moca frío descremado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 43.0,
+      "protein": 1.61,
+      "carbs": 8.96,
+      "fat": 0.07
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 372
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 496
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 620
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710444,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710449",
+    "sourceName": "Coffee, instant, reconstituted",
+    "name": "Café instantáneo preparado",
+    "synonyms": [
+      "café soluble preparado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 3.0,
+      "protein": 0.1,
+      "carbs": 0.63,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710449,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710452",
+    "sourceName": "Coffee, brewed, decaffeinated",
+    "name": "Café de grano descafeinado",
+    "synonyms": [
+      "café filtrado descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.1,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710452,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710453",
+    "sourceName": "Coffee, instant, decaffeinated, reconstituted",
+    "name": "Café instantáneo descafeinado preparado",
+    "synonyms": [
+      "café soluble descafeinado preparado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 3.0,
+      "protein": 0.1,
+      "carbs": 0.64,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710453,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710454",
+    "sourceName": "Coffee, instant, pre-lightened and pre-sweetened with sugar, reconstituted",
+    "name": "Café instantáneo preparado con blanqueador y azúcar",
+    "synonyms": [
+      "café soluble preparado con blanqueador y azúcar",
+      "café instantáneo preparado con crema para café y azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 0.15,
+      "carbs": 5.11,
+      "fat": 0.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710454,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710456",
+    "sourceName": "Coffee, instant, pre-sweetened with sugar, reconstituted",
+    "name": "Café instantáneo preparado con azúcar",
+    "synonyms": [
+      "café soluble preparado con azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 16.0,
+      "protein": 0.1,
+      "carbs": 3.96,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710456,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710458",
+    "sourceName": "Coffee, instant, pre-lightened and pre-sweetened with low calorie sweetener, reconstituted",
+    "name": "Café instantáneo preparado con blanqueador y endulzante",
+    "synonyms": [
+      "café soluble preparado con blanqueador y endulzante",
+      "café instantáneo preparado con crema para café y endulzante"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 16.0,
+      "protein": 0.15,
+      "carbs": 2.37,
+      "fat": 0.7
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710458,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710464",
+    "sourceName": "Coffee, pre-lightened",
+    "name": "Café con blanqueador",
+    "synonyms": [
+      "café con crema para café"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 14.0,
+      "protein": 0.15,
+      "carbs": 1.88,
+      "fat": 0.71
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710464,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710466",
+    "sourceName": "Coffee, pre-sweetened with sugar",
+    "name": "Café con azúcar",
+    "synonyms": [
+      "café preparado con azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 16.0,
+      "protein": 0.1,
+      "carbs": 3.96,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710466,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710468",
+    "sourceName": "Coffee, pre-sweetened with low calorie sweetener",
+    "name": "Café con endulzante",
+    "synonyms": [
+      "café preparado con endulzante"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 5.0,
+      "protein": 0.1,
+      "carbs": 1.13,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710468,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710472",
+    "sourceName": "Coffee, Cappuccino",
+    "name": "Capuchino",
+    "synonyms": [
+      "café capuchino"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 1.71,
+      "carbs": 2.75,
+      "fat": 0.99
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710472,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710473",
+    "sourceName": "Coffee, Cappuccino, nonfat",
+    "name": "Capuchino con leche descremada",
+    "synonyms": [
+      "café capuchino con leche descremada"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 19.0,
+      "protein": 1.75,
+      "carbs": 2.76,
+      "fat": 0.07
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710473,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710474",
+    "sourceName": "Coffee, Cappuccino, with non-dairy milk",
+    "name": "Capuchino con bebida vegetal",
+    "synonyms": [
+      "café capuchino con bebida vegetal"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 17.0,
+      "protein": 0.6,
+      "carbs": 1.82,
+      "fat": 0.84
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710474,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710475",
+    "sourceName": "Coffee, Cappuccino, decaffeinated",
+    "name": "Capuchino descafeinado",
+    "synonyms": [
+      "café capuchino descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 27.0,
+      "protein": 1.72,
+      "carbs": 2.76,
+      "fat": 0.99
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710475,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710478",
+    "sourceName": "Coffee, bottled/canned",
+    "name": "Café envasado listo para beber",
+    "synonyms": [
+      "café embotellado o en lata"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 341,
+    "defaultGrams": 341,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 71.0,
+      "protein": 1.98,
+      "carbs": 12.6,
+      "fat": 1.38
+    },
+    "portions": [
+      {
+        "label": "1 botella o lata",
+        "grams": 341
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710478,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710488",
+    "sourceName": "Tea, hot, leaf, black",
+    "name": "Té negro preparado",
+    "synonyms": [
+      "infusión de té negro"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.3,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710488,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710489",
+    "sourceName": "Tea, hot, leaf, black, decaffeinated",
+    "name": "Té negro descafeinado",
+    "synonyms": [
+      "infusión de té negro descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.3,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710489,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710490",
+    "sourceName": "Tea, hot, leaf, green",
+    "name": "Té verde preparado",
+    "synonyms": [
+      "infusión de té verde"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.22,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710490,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710491",
+    "sourceName": "Tea, hot, leaf, green, decaffeinated",
+    "name": "Té verde descafeinado",
+    "synonyms": [
+      "infusión de té verde descafeinado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710491,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710492",
+    "sourceName": "Tea, hot, leaf, oolong",
+    "name": "Té oolong preparado",
+    "synonyms": [
+      "infusión de té oolong"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.15,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710492,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710502",
+    "sourceName": "Tea, hot, herbal",
+    "name": "Infusión de hierbas",
+    "synonyms": [
+      "agüita de hierbas"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.2,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710502,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710503",
+    "sourceName": "Tea, hot, hibiscus",
+    "name": "Infusión de hibisco",
+    "synonyms": [
+      "té de hibisco",
+      "agua de jamaica"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710503,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710505",
+    "sourceName": "Tea, hot, chamomile",
+    "name": "Infusión de manzanilla",
+    "synonyms": [
+      "agüita de manzanilla"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.2,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710505,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710506",
+    "sourceName": "Tea, hot, with milk",
+    "name": "Té con leche",
+    "synonyms": [
+      "té preparado con leche"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "animal",
+      "lacteo",
+      "lactosa"
+    ],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 1.58,
+      "carbs": 8.95,
+      "fat": 1.05
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710506,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710507",
+    "sourceName": "Tea, ginger",
+    "name": "Té de jengibre",
+    "synonyms": [
+      "infusión de jengibre"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.02,
+      "carbs": 0.18,
+      "fat": 0.01
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad chica",
+        "grams": 360
+      },
+      {
+        "label": "1 unidad mediana",
+        "grams": 480
+      },
+      {
+        "label": "1 unidad grande",
+        "grams": 600
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710507,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710508",
+    "sourceName": "Tea, bubble",
+    "name": "Té con perlas de tapioca",
+    "synonyms": [
+      "té de burbujas",
+      "boba"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 55.0,
+      "protein": 0.39,
+      "carbs": 10.4,
+      "fat": 1.39
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 unidad",
+        "grams": 435
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710508,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710509",
+    "sourceName": "Tea, kombucha",
+    "name": "Kombucha",
+    "synonyms": [
+      "té fermentado"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 16.0,
+      "protein": 0.1,
+      "carbs": 3.98,
+      "fat": 0.01
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata o botella",
+        "grams": 372
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710509,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710515",
+    "sourceName": "Tea, iced, brewed, black, pre-sweetened with sugar",
+    "name": "Té negro helado con azúcar",
+    "synonyms": [
+      "té negro frío con azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 32.0,
+      "protein": 0.0,
+      "carbs": 7.94,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 512
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 744
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710515,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710516",
+    "sourceName": "Tea, iced, brewed, black, pre-sweetened with low calorie sweetener",
+    "name": "Té negro helado con endulzante",
+    "synonyms": [
+      "té negro frío con endulzante"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 2.0,
+      "protein": 0.0,
+      "carbs": 0.68,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 495
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 720
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710516,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710517",
+    "sourceName": "Tea, iced, brewed, black, unsweetened",
+    "name": "Té negro helado sin azúcar",
+    "synonyms": [
+      "té negro frío sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.3,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 495
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 720
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710517,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710521",
+    "sourceName": "Tea, iced, brewed, green, pre-sweetened with sugar",
+    "name": "Té verde helado con azúcar",
+    "synonyms": [
+      "té verde frío con azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 32.0,
+      "protein": 0.2,
+      "carbs": 7.66,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 512
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 744
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710521,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710523",
+    "sourceName": "Tea, iced, brewed, green, unsweetened",
+    "name": "Té verde helado sin azúcar",
+    "synonyms": [
+      "té verde frío sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.22,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 495
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 720
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710523,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710541",
+    "sourceName": "Soft drink, cola",
+    "name": "Bebida cola",
+    "synonyms": [
+      "gaseosa cola"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 42.0,
+      "protein": 0.0,
+      "carbs": 10.4,
+      "fat": 0.25
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 botella",
+        "grams": 524
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710541,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710542",
+    "sourceName": "Soft drink, cola, diet",
+    "name": "Bebida cola sin azúcar",
+    "synonyms": [
+      "gaseosa cola sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 2.0,
+      "protein": 0.11,
+      "carbs": 0.29,
+      "fat": 0.03
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 lata",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 botella",
+        "grams": 507
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710542,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710543",
+    "sourceName": "Soft drink, cola, decaffeinated",
+    "name": "Bebida cola sin cafeína",
+    "synonyms": [
+      "gaseosa cola sin cafeína"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 41.0,
+      "protein": 0.0,
+      "carbs": 10.6,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 botella",
+        "grams": 524
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710543,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710544",
+    "sourceName": "Soft drink, cola, decaffeinated, diet",
+    "name": "Bebida cola sin azúcar ni cafeína",
+    "synonyms": [
+      "gaseosa cola sin azúcar ni cafeína"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.12,
+      "carbs": 0.12,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 lata",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 botella",
+        "grams": 507
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710544,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710551",
+    "sourceName": "Soft drink, fruit flavored, caffeine free",
+    "name": "Bebida gaseosa de frutas sin cafeína",
+    "synonyms": [
+      "gaseosa de frutas sin cafeína"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 0.05,
+      "carbs": 10.1,
+      "fat": 0.02
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 botella",
+        "grams": 524
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710551,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710552",
+    "sourceName": "Soft drink, fruit flavored, diet, caffeine free",
+    "name": "Bebida gaseosa de frutas sin azúcar ni cafeína",
+    "synonyms": [
+      "gaseosa de frutas sin azúcar ni cafeína"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.1,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 lata",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 botella",
+        "grams": 507
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710552,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710555",
+    "sourceName": "Soft drink, ginger ale",
+    "name": "Bebida ginger ale",
+    "synonyms": [
+      "gaseosa de jengibre"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 34.0,
+      "protein": 0.0,
+      "carbs": 8.76,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 botella",
+        "grams": 524
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710555,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710556",
+    "sourceName": "Soft drink, ginger ale, diet",
+    "name": "Bebida ginger ale sin azúcar",
+    "synonyms": [
+      "gaseosa de jengibre sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.1,
+      "carbs": 0.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 lata",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 botella",
+        "grams": 507
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710556,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710561",
+    "sourceName": "Soft drink, cola, fruit or vanilla flavored",
+    "name": "Bebida cola sabor fruta o vainilla",
+    "synonyms": [
+      "gaseosa cola sabor fruta o vainilla"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 42.0,
+      "protein": 0.0,
+      "carbs": 10.4,
+      "fat": 0.25
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 lata",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 botella",
+        "grams": 524
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710561,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710563",
+    "sourceName": "Soft drink, cola, fruit or vanilla flavored, diet",
+    "name": "Bebida cola sabor fruta o vainilla sin azúcar",
+    "synonyms": [
+      "gaseosa cola sabor fruta o vainilla sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 2.0,
+      "protein": 0.11,
+      "carbs": 0.29,
+      "fat": 0.03
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      },
+      {
+        "label": "1 lata",
+        "grams": 360
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 360
+      },
+      {
+        "label": "1 botella",
+        "grams": 507
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710563,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710567",
+    "sourceName": "Fruit juice drink",
+    "name": "Bebida de jugo de frutas",
+    "synonyms": [
+      "bebida de zumo de frutas"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 10.0,
+      "protein": 0.0,
+      "carbs": 2.5,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      },
+      {
+        "label": "1 vaso chico",
+        "grams": 372
+      },
+      {
+        "label": "1 vaso mediano",
+        "grams": 512
+      },
+      {
+        "label": "1 vaso grande",
+        "grams": 744
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710567,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710570",
+    "sourceName": "Lemonade, fruit juice drink",
+    "name": "Limonada con jugo de limón",
+    "synonyms": [
+      "limonada con zumo de limón"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 46.0,
+      "protein": 0.0,
+      "carbs": 12.1,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710570,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710586",
+    "sourceName": "Fruit juice drink, light",
+    "name": "Bebida de jugo de frutas reducida en calorías",
+    "synonyms": [
+      "bebida de zumo de frutas reducida en calorías"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 39.0,
+      "protein": 0.0,
+      "carbs": 10.0,
+      "fat": 0.07
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710586,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710587",
+    "sourceName": "Fruit juice drink, diet",
+    "name": "Bebida de jugo de frutas sin azúcar",
+    "synonyms": [
+      "bebida de zumo de frutas sin azúcar"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 240,
+    "defaultGrams": 240,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 1.0,
+      "protein": 0.0,
+      "carbs": 0.47,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 240
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710587,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "fndds-2710592",
+    "sourceName": "Lemonade, fruit juice drink, light",
+    "name": "Limonada reducida en calorías",
+    "synonyms": [
+      "limonada baja en calorías"
+    ],
+    "role": "carb",
+    "category": "beverage",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "servingGrams": 248,
+    "defaultGrams": 248,
+    "pairingIds": [],
+    "per100g": {
+      "kcal": 21.0,
+      "protein": 0.0,
+      "carbs": 5.0,
+      "fat": 0.0
+    },
+    "portions": [
+      {
+        "label": "1 taza",
+        "grams": 248
+      }
+    ],
+    "verified": true,
+    "planningEligible": false,
+    "provenance": {
+      "source": "USDA FoodData Central",
+      "fdcId": 2710592,
+      "dataset": "FNDDS",
+      "version": "2021-2023",
+      "license": "CC0-1.0",
+      "importedAt": "2026-12-08"
     }
   }
 ];

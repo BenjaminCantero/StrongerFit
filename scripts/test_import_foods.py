@@ -3,6 +3,7 @@ import copy
 import csv
 import hashlib
 import importlib.util
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -169,6 +170,129 @@ class ImportTests(unittest.TestCase):
             module.import_catalog(self.directory, self.mapping, [own], self.manifest)
         own['portions'] = []
         self.assertEqual(module.import_catalog(self.directory, self.mapping, [own], self.manifest)[0][-1]['portions'], [])
+
+
+class FnddsImportTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.path = Path(self.temp.name) / 'surveyDownload.json'
+        self.manifest = json.loads((module.DATA / 'fndds-release.json').read_text())
+        self.mapping = [{'id': 'fndds-fixture', 'fdcId': 1, 'sourceName': 'Coffee, cafe con leche',
+                         'name': 'Café con leche', 'synonyms': ['café preparado con leche'], 'category': 'beverage',
+                         'role': 'carb', 'meals': ['breakfast'], 'tags': ['lacteo', 'lactosa', 'animal'],
+                         'servingGrams': 248, 'defaultGrams': 248, 'pairingIds': [],
+                         'portionMapping': [{'sourceId': 10, 'sourceDescription': '1 cup', 'label': '1 taza'}]}]
+        self.food = {'fdcId': 1, 'dataType': 'Survey (FNDDS)', 'description': 'Coffee, cafe con leche',
+                     'startDate': '1/1/2021', 'endDate': '12/31/2023',
+                     'foodNutrients': [{'nutrient': {'id': int(s['id']), 'name': s['name'], 'unitName': s['unit'].lower()}, 'amount': v}
+                                       for s, v in zip(self.manifest['nutrients'].values(), [40, 1.67, 5.63, 1.13])],
+                     'foodPortions': [{'id': 10, 'portionDescription': '1 cup', 'gramWeight': 248, 'measureUnit': {'id': 9999}}]}
+        self.write_source()
+
+    def write_source(self):
+        self.path.write_text(json.dumps({'SurveyFoods': [self.food]}))
+        self.manifest['sha256'] = {self.path.name: hashlib.sha256(self.path.read_bytes()).hexdigest()}
+
+    def run_import(self, existing=None):
+        return module.import_fndds(self.path, self.mapping, self.manifest, existing or [])
+
+    def test_identity_nutrients_portions_and_determinism(self):
+        catalog, excluded = self.run_import()
+        self.assertEqual(excluded, [])
+        self.assertEqual(catalog[0]['per100g'], {'kcal': 40, 'protein': 1.67, 'carbs': 5.63, 'fat': 1.13})
+        self.assertEqual(catalog[0]['portions'], [{'label': '1 taza', 'grams': 248}])
+        self.assertEqual(catalog[0]['provenance']['dataset'], 'FNDDS')
+        self.assertFalse(catalog[0]['planningEligible'])
+        self.food['foodNutrients'].reverse()
+        self.write_source()
+        self.assertEqual(module.render(catalog), module.render(self.run_import()[0]))
+
+    def test_rejects_source_tampering(self):
+        self.path.write_text(self.path.read_text() + '\n')
+        with self.assertRaisesRegex(ValueError, 'SHA-256'):
+            self.run_import()
+
+    def test_rejects_malformed_or_duplicate_synonyms(self):
+        for aliases in [[], [''], ['  '], [None], ['pan con de queso'], ['sopa de de pollo'],
+                        ['burrito de frijols'], ['pan con queso queso'], ['sopa sopa de pollo'],
+                        ['café con leche'], ['Coffee, cafe con leche'],
+                        ['café preparado con leche', ' CAFÉ preparado con leche '],
+                        ['café preparado con leche', 'cafe preparado con leche']]:
+            with self.subTest(aliases=aliases):
+                self.mapping[0]['synonyms'] = aliases
+                with self.assertRaisesRegex(ValueError, 'synonym'):
+                    self.run_import()
+
+    def test_spanish_synonym_generator_preserves_phrases_and_agreement(self):
+        from fndds_synonyms import synonyms_for
+        examples = {
+            'Sándwich de queso': 'pan con queso',
+            'Sándwich de jamón en pan blanco': 'pan con jamón en pan blanco',
+            'Sándwich de albóndigas': 'pan con albóndigas',
+            'Burrito de cerdo, porotos, arroz y queso': 'burrito de cerdo, frijoles, arroz y queso',
+            'Panqueques simples': 'tortitas simples',
+            'Fideos integrales con queso': 'pasta integral con queso',
+            'Helado de vainilla': 'helado sabor vainilla',
+            'Sopa de wantán': 'sopa wantan',
+            'Hamburguesa en pan': 'burger en pan',
+            'Sándwich de helado de vainilla': 'galletas rellenas de helado de vainilla',
+        }
+        for name, alias in examples.items():
+            with self.subTest(name=name):
+                self.assertIn(alias, synonyms_for(name))
+        with self.assertRaisesRegex(ValueError, 'synonyms required'):
+            synonyms_for('Plato sin alternativa revisada')
+
+    def test_all_curated_synonyms_are_valid_and_reproducible(self):
+        from fndds_synonyms import synonyms_for, validate_synonyms
+        for row in json.loads((module.DATA / 'fndds-mapping.json').read_text()):
+            with self.subTest(food=row['id']):
+                validate_synonyms(row['name'], row['sourceName'], row['synonyms'])
+                self.assertEqual(row['synonyms'], synonyms_for(row['name']))
+
+    def test_rejects_changed_identity_dataset_or_version(self):
+        for key, value in [('description', 'Other food'), ('dataType', 'SR Legacy'), ('endDate', '12/31/2020')]:
+            previous = self.food[key]
+            self.food[key] = value
+            self.write_source()
+            with self.assertRaises(ValueError):
+                self.run_import()
+            self.food[key] = previous
+
+    def test_rejects_duplicates_across_sources(self):
+        for row in [{'id': 'fndds-fixture', 'name': 'Otro', 'provenance': {}},
+                    {'id': 'other', 'name': 'Otro', 'provenance': {'fdcId': 1}},
+                    {'id': 'other', 'name': 'Café con leche', 'provenance': {}}]:
+            with self.assertRaisesRegex(ValueError, 'duplicate'):
+                self.run_import([row])
+
+    def test_units_and_missing_values_are_not_guessed(self):
+        self.food['foodNutrients'][0]['nutrient']['unitName'] = 'kJ'
+        self.write_source()
+        with self.assertRaisesRegex(ValueError, 'unit'):
+            self.run_import()
+        self.food['foodNutrients'].pop(0)
+        self.write_source()
+        catalog, excluded = self.run_import()
+        self.assertEqual(catalog, [])
+        self.assertEqual(excluded[0]['missing'], ['kcal'])
+
+    def test_portion_identity_grams_and_conversion(self):
+        for key, value in [('portionDescription', '1 bottle'), ('gramWeight', 0), ('gramWeight', float('nan'))]:
+            previous = self.food['foodPortions'][0][key]
+            self.food['foodPortions'][0][key] = value
+            self.write_source()
+            with self.assertRaisesRegex(ValueError, 'portion'):
+                self.run_import()
+            self.food['foodPortions'][0][key] = previous
+        self.food['foodPortions'][0].update(portionDescription='1 fl oz (no ice)', gramWeight=31)
+        self.mapping[0]['portionMapping'][0].update(sourceDescription='1 fl oz (no ice)', multiplier=8)
+        self.write_source()
+        self.assertEqual(self.run_import()[0][0]['portions'], [{'label': '1 taza', 'grams': 248}])
+        self.mapping[0]['portionMapping'][0]['multiplier'] = 10
+        with self.assertRaisesRegex(ValueError, 'conversion'):
+            self.run_import()
 
 
 if __name__ == '__main__':

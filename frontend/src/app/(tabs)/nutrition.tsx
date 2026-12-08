@@ -58,6 +58,7 @@ export default function NutritionRoute() {
     isPreview={showSamples} addSheetOpen={addSheetOpen} onAddSheetChange={setAddSheetOpen}
     onShowWelcome={() => { manual.current = true; setWelcomeOpen(true); }} onAdd={add} onEdit={edit}
     writeNotice={<DiaryWriteError />}
+    onSources={() => router.push('/food-sources')}
     onDelete={(meal) => write.mutate({ kind: 'delete-meal', date: diary.selectedDate, meal })}
     onMoveDate={(direction) => diary.dispatch({ type: 'select-date', date: shiftDate(diary.selectedDate, direction) })}
     onToday={() => diary.dispatch({ type: 'select-date', date: todayDateKey() })}

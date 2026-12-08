@@ -90,12 +90,14 @@ Capturas: [diario — paso 4](../design/step-04-nutrition-diary.png),
 ## Minuta semanal (RF-12, RF-13)
 
 `packages/nutrition-engine/src/foods.ts` expone el catálogo generado
-`foods.generated.ts`, versión `usda-sr-2018-04-cl-2`: 347 alimentos, 333 importados de
-USDA FoodData Central SR Legacy 2018-04 y 14 propios no verificados (meta SRS v1.3:
-300 a 500 ítems, con al menos 300 verificados). También alimenta el buscador. No hace
+`foods.generated.ts`, versión `usda-sr-fndds-2021-2023-cl-5`: **867 alimentos**, 482 de
+USDA FoodData Central SR Legacy 2018-04, **371 de Survey (FNDDS) 2021–2023** y 14 propios
+no verificados. La base anterior de 496 alimentos se conserva. La ampliación FNDDS es
+para el registro del diario; no amplía los candidatos de las minutas. También alimenta el buscador. No hace
 llamadas USDA en tiempo real. Cada alimento conserva fuente, conjunto, versión,
 licencia, su propia fecha de importación y, para USDA, `fdcId`. La fecha es por ítem:
-2026-11-09 para los 237 originales y 2026-11-26 para los 96 de la ampliación CO-01;
+2026-11-09 para los 237 originales, 2026-11-26 para los 96 de la ampliación CO-01,
+2026-12-04 para los 149 SR Legacy siguientes y 2026-12-08 para FNDDS;
 en `food-mapping.json` el campo opcional `importedAt` (YYYY-MM-DD) la fija y, si falta,
 se usa la del manifiesto `usda-release.json`. La ampliación excluye ultraprocesados y
 productos azucarados que el generador de minutas podría elegir (embutidos como vienesas,
@@ -105,13 +107,19 @@ la descripción USDA y no rebautizan un producto como uno chileno que no es equi
 `verified` significa importado de la fuente identificada; no certifica alérgenos ni
 valida un producto comercial. `FoodSummary` presenta la fuente junto a los nutrientes.
 
-La curaduría versionada vive en `packages/nutrition-engine/data/food-mapping.json`:
+La curaduría versionada vive en `packages/nutrition-engine/data/food-mapping.json` y
+`fndds-mapping.json`:
 ID interno, fdcId, descripción original cotejada, nombre chileno con preparación,
 rol, comidas, etiquetas, porciones y acompañamientos. Los nutrientes no están en
-el mapeo: proceden exclusivamente del CSV oficial. Los 53 IDs anteriores se conservan;
+el mapeo: proceden exclusivamente del CSV/JSON oficial. `sourceName` conserva la descripción
+original USDA. FNDDS agrega `synonyms`, categoría de búsqueda y `portionMapping` con ID y
+descripción de cada medida oficial; no copia nutrientes ni pesos al mapeo. Los 53 IDs anteriores se conservan;
 los snapshots ya registrados en el diario no se recalculan al cambiar el catálogo.
 Los datos propios mantienen exactamente sus nutrientes y porciones anteriores en
-`unverified-foods.json`. El generador y los intercambios exigen `verified === true`;
+`unverified-foods.json`. El generador y los intercambios exigen `verified === true` y
+`planningEligible !== false`; todos los nuevos FNDDS llevan `planningEligible: false`,
+incluso si se intentan marcar como preferidos. Así las bebidas, postres y platos mixtos
+no reemplazan automáticamente ingredientes de las minutas. Las preferencias solo ofrecen candidatos elegibles;
 el registro manual permite buscar y elegir los no verificados.
 
 ### Regeneración controlada (RF-18, RNF-16, BR-07)
@@ -122,13 +130,21 @@ Requiere Python 3 (biblioteca estándar, sin dependencias), curl y unzip. Desde 
 curl --fail --location --output /tmp/FoodData_Central_sr_legacy_food_csv_2018-04.zip \
   https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip
 unzip /tmp/FoodData_Central_sr_legacy_food_csv_2018-04.zip -d /tmp/strongerfit-usda
-python3 scripts/import-foods.py /tmp/strongerfit-usda/FoodData_Central_sr_legacy_food_csv_2018-04
-python3 scripts/import-foods.py /tmp/strongerfit-usda/FoodData_Central_sr_legacy_food_csv_2018-04 --check
+curl --fail --location --output /tmp/FoodData_Central_survey_food_json_2024-10-31.zip \
+  https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip
+unzip /tmp/FoodData_Central_survey_food_json_2024-10-31.zip -d /tmp/strongerfit-fndds
+python3 scripts/import-foods.py /tmp/strongerfit-usda/FoodData_Central_sr_legacy_food_csv_2018-04 \
+  --fndds /tmp/strongerfit-fndds/surveyDownload.json
+python3 scripts/import-foods.py /tmp/strongerfit-usda/FoodData_Central_sr_legacy_food_csv_2018-04 \
+  --fndds /tmp/strongerfit-fndds/surveyDownload.json --check
 npm run check
+node scripts/benchmark-food-search.mjs
+# Descarga ambos ZIP, verifica también los hashes de archivo y comprueba el catálogo:
+python3 scripts/check-food-catalog.py
 ```
 
 Descargas: [USDA FoodData Central](https://fdc.nal.usda.gov/download-datasets/).
-`usda-release.json` fija URL, SHA-256 del ZIP y de las tres tablas utilizadas, fecha
+`usda-release.json` fija URL, SHA-256 del ZIP y de las cuatro tablas utilizadas, fecha
 explícita e IDs/unidades confirmados en `nutrient.csv`: energía 1008/KCAL,
 proteína 1003/G, carbohidratos por diferencia 1005/G y grasa 1004/G. 1062 es energía
 en kJ y no se importa. No se calculan nutrientes faltantes. Un valor ausente, negativo
@@ -136,7 +152,10 @@ o no finito excluye el alimento y se registra en `import-report.json`; cero sí 
 válido. Un ID desconocido, descripción cambiada, duplicado o hash distinto aborta.
 Los archivos se generan en orden estable y UTF-8; ni el reloj ni el orden de los CSV
 alteran el resultado. Se versionan catálogo, mapeo, manifiesto e informe, nunca el ZIP
-ni las tablas crudas (ignoradas por Git).
+ni las tablas crudas (ignoradas por Git). `fndds-release.json` fija la publicación
+2024-10-31, el período 2021–2023, URL y hashes del ZIP y de `surveyDownload.json`.
+El importador verifica los archivos extraídos; el hash del ZIP queda para auditar la descarga.
+No requiere claves API ni acceso de red durante la regeneración o `--check`.
 
 Para actualizar datos hay que revisar la nueva descarga oficial, sus unidades y
 variantes, actualizar el manifiesto explícitamente y subir `FOOD_CATALOG_VERSION`.
@@ -146,10 +165,39 @@ La suite incluye pruebas del importador con CSV sintéticos (no son datos del ca
 procedencia, rangos, energía 4/4/9 con tolerancia de mayor entre 20 kcal y 20% por
 fibra/factores Atwater, IDs y exclusión de no verificados de generación/intercambio.
 
+### Curaduría FNDDS y búsqueda
+
+La selección tiene 109 bebidas, 201 platos/sándwiches/sopas y 61 postres/snacks.
+Se revisaron los nombres contra las descripciones originales: «wheat bread» se
+traduce «pan de trigo» sin prometer que sea integral; las empanadas llevan «receta
+USDA» y el hot dog es la base sin los agregados de un completo chileno. «Completo»
+sirve como término de búsqueda. No se duplican los jugos de naranja natural y
+manzana ya presentes en SR Legacy ni los ingredientes simples existentes.
+Se conservan variantes que cambian la preparación o composición (descafeinado,
+descremado, bebida vegetal, masa delgada/gruesa), sin importar marcas ni variantes
+específicas de cadenas. La revisión de traducción es técnica; la revisión de un
+nutricionista chileno sigue siendo un paso previo al lanzamiento público.
+
+Cada porción FNDDS conserva ID y descripción de la medida oficial en el mapeo;
+el importador toma sus gramos del JSON. Se admiten hasta cuatro etiquetas únicas.
+En 48 bebidas cuya fuente solo publica onzas líquidas, `multiplier: 8` convierte
+la medida explícita `1 fl oz (no ice)` a una taza estadounidense; jamás se supone
+que 1 ml pese 1 g ni se usa una porción con hielo para esta conversión.
+
+Los sinónimos por alimento complementan los grupos chilenos de `food-search.ts`;
+se incluyen términos originales para preparaciones conocidas por su nombre en inglés.
+Un nombre exacto o prefijo se ordena antes que un alias. La normalización del catálogo
+se conserva en un WeakMap, las búsquedas usan `useDeferredValue` y se muestran como
+máximo 30 resultados. Bebidas, platos y postres tienen categorías propias.
+
+`/food-sources` muestra cita USDA, versiones y CC0, atribución y enlaces ODbL/DbCL/
+CC BY-SA de Open Food Facts, y la naturaleza estimada de las recetas StrongerFit.
+Es accesible desde Alimentación y Perfil → Información de la app.
+
 Se inspeccionó además Foundation Foods **2026-10-29** en su
 [JSON oficial](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip):
 no agregó equivalentes fieles a los originales pendientes. No se importó ningún
-alimento Foundation; el script de esta versión acepta únicamente SR Legacy.
+alimento Foundation; el script de esta versión importa SR Legacy y FNDDS.
 El ZIP CSV Foundation de esa fecha carecía de `food.csv` y `food_nutrient.csv`, por
 lo que la búsqueda de equivalentes se hizo en el JSON, sin sustituir la fuente.
 

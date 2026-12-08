@@ -61,7 +61,7 @@ export const PREFERENCE_RESULTS = 8;
 export function preferenceOptions(query: string, exclusions: string[], dietFocus: string, foods = foodCatalog): PreferenceOption[] {
   if (!query.trim()) return [];
   const restrictions = resolveRestrictions(exclusions, dietFocus, foods);
-  return searchFoods(foods.filter((food) => food.verified), query).slice(0, PREFERENCE_RESULTS)
+  return searchFoods(foods.filter((food) => food.verified && food.planningEligible !== false), query).slice(0, PREFERENCE_RESULTS)
     .map((food) => ({ food, excluded: !isAllowed(food, restrictions) }));
 }
 

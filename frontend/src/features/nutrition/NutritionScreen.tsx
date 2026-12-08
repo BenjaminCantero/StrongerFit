@@ -31,9 +31,10 @@ type Props = {
   addSheetOpen?: boolean; onAddSheetChange?: (open: boolean) => void;
   // Reabre la bienvenida guiada desde el enlace "¿Cómo funciona?" del encabezado.
   onShowWelcome?: () => void;
+  onSources?: () => void;
 };
 
-export function NutritionScreen({ date, entries, targets, burnedKcal, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange, onShowWelcome }: Props) {
+export function NutritionScreen({ date, entries, targets, burnedKcal, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange, onShowWelcome, onSources }: Props) {
   const [deleting, setDeleting] = useState<MealId | null>(null);
   const [notice, setNotice] = useState('');
   const [sheetOpenInternal, setSheetOpenInternal] = useState(false);
@@ -85,6 +86,7 @@ export function NutritionScreen({ date, entries, targets, burnedKcal, isPreview,
       {entries.length === 0 && <AppText tone="muted">{date === todayDateKey() ? 'Aún no registras nada hoy. Toca «Agregar comida» para empezar.' : 'No hay registros este día.'}</AppText>}
       {meals.map((meal) => <DiaryMealCard key={`${date}-${meal}`} meal={meal} entries={entries.filter((entry) => entry.meal === meal)}
         onAdd={() => onAdd(meal)} onEdit={onEdit} onDelete={() => setDeleting(meal)} />)}
+      {onSources && <AppButton variant="ghost" label="Fuentes y licencias" icon="document-text-outline" onPress={onSources} />}
 
       <AddFoodSheet visible={sheetOpen} meal={sheetMeal} onMealChange={setSheetMeal} onClose={() => setSheetOpen(false)}
         onSearch={(meal) => { setSheetOpen(false); onAdd(meal); }}

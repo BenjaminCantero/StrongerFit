@@ -35,6 +35,11 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ['tocino', 'bacon'],
   ['yogur', 'yogurt'],
   ['cilantro', 'culantro'],
+  ['completo', 'hot dog', 'hotdog'],
+  ['cortado', 'macchiato'],
+  ['capuchino', 'cappuccino'],
+  ['cabrita', 'palomita'],
+  ['fideo', 'pasta'],
 ];
 
 const vowels = 'aeiou';
@@ -118,12 +123,31 @@ export function scoreFood(name: string, query: string[], variants: string[][] = 
   return Math.max(directScore(words, query), ...variants.map((variant) => synonymScore(words, variant)));
 }
 
-export function searchFoods<T extends { name: string }>(foods: readonly T[], query: string, limit = DEFAULT_SEARCH_LIMIT): T[] {
+type SearchableFood = { name: string; synonyms?: readonly string[] };
+// The catalog is immutable during an app session. Cache normalization, not results or user queries.
+const normalized = new WeakMap<SearchableFood, { name: string; synonyms: readonly string[] | undefined; words: string[]; aliases: string[][] }>();
+function indexed(food: SearchableFood) {
+  let value = normalized.get(food);
+  if (!value || value.name !== food.name || value.synonyms !== food.synonyms) {
+    value = { name: food.name, synonyms: food.synonyms, words: normalizeWords(food.name), aliases: (food.synonyms ?? []).map(normalizeWords) };
+    normalized.set(food, value);
+  }
+  return value;
+}
+
+export function searchFoods<T extends SearchableFood>(foods: readonly T[], query: string, limit = DEFAULT_SEARCH_LIMIT): T[] {
   const words = normalizeWords(query);
   if (!words.length || limit <= 0) return [];
   const variants = synonymVariants(words);
   return foods
-    .map((food) => ({ food, score: scoreFood(food.name, words, variants) }))
+    .map((food) => {
+      const entry = indexed(food);
+      // A displayed name exact/prefix match outranks every alias. Aliases still accept word order differences.
+      const nameScore = directScore(entry.words, words);
+      const synonym = Math.max(0, ...variants.map((variant) => synonymScore(entry.words, variant)));
+      const alias = Math.max(0, ...entry.aliases.map((a) => directScore(a, words)));
+      return { food, score: Math.max(nameScore, Math.min(70, synonym), Math.min(65, alias)) };
+    })
     .filter((item) => item.score > 0)
     .sort((a, b) => b.score - a.score || a.food.name.length - b.food.name.length || a.food.name.localeCompare(b.food.name, 'es'))
     .slice(0, limit)

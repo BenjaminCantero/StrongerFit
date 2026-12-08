@@ -110,7 +110,7 @@ export function resolveRestrictions(exclusions: string[], dietFocus: string, foo
 }
 
 export const isAllowed = (food: CatalogFood, restrictions: Restrictions) =>
-  food.verified === true && !food.tags.some((tag) => restrictions.tags.includes(tag)) && !restrictions.names.some((name) => normalize(food.name).includes(name));
+  food.verified === true && food.planningEligible !== false && !food.tags.some((tag) => restrictions.tags.includes(tag)) && !restrictions.names.some((name) => normalize(food.name).includes(name));
 
 const round1 = (value: number) => Math.round(value * 10) / 10;
 const round5 = (grams: number) => Math.max(portionLimits.step, Math.round(grams / portionLimits.step) * portionLimits.step);
@@ -139,7 +139,7 @@ export function normalizePreferences(input: Partial<MealPreferences> = {}, foods
   const ids = (list: string[] | undefined, keep: (food: CatalogFood) => boolean) =>
     [...new Set(list ?? [])].filter((id) => { const food = known.get(id); return !!food && keep(food); }).sort();
   const disliked = ids(input.disliked, () => true);
-  const preferred = ids(input.preferred, (food) => food.verified && !disliked.includes(food.id));
+  const preferred = ids(input.preferred, (food) => food.verified && food.planningEligible !== false && !disliked.includes(food.id));
   const mealsPerDay = MEALS_PER_DAY.includes(input.mealsPerDay as MealsPerDay) ? input.mealsPerDay as MealsPerDay : DEFAULT_MEALS_PER_DAY;
   return { mealsPerDay, preferred, disliked };
 }

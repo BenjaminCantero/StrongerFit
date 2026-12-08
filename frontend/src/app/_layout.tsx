@@ -134,6 +134,9 @@ function AppStack({ configured, userId }: { configured: boolean; userId: string 
       </Stack.Protected>
       <Stack.Protected guard={access === 'ready' || access === 'signed-out'}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="food-sources" options={{ headerShown: true, title: 'Fuentes y licencias',
+          header: ({ options }) => <AppHeader title={options.title ?? 'Fuentes y licencias'}
+            backLabel="Volver" onBack={() => router.canGoBack() ? router.back() : router.navigate('/nutrition')} /> }} />
         <Stack.Screen name="food-entry" options={{ headerShown: true, title: 'Registro de alimento',
           header: ({ options }) => <AppHeader title={options.title ?? 'Registro de alimento'}
             backLabel="Volver a Alimentación" onBack={() => router.dismissTo('/nutrition')} /> }} />

@@ -13,6 +13,7 @@ import { MealSelector } from './MealSelector';
 
 const icons: Record<FoodCategory, ComponentProps<typeof Ionicons>['name']> = {
   protein: 'restaurant-outline', dairy: 'water-outline', carb: 'fast-food-outline', veg: 'leaf-outline', fruit: 'nutrition-outline', fat: 'ellipse-outline', other: 'basket-outline',
+  beverage: 'cafe-outline', mixed: 'restaurant-outline', dessert: 'ice-cream-outline',
 };
 
 function HighlightedName({ name, query }: { name: string; query: string }) {
