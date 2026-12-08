@@ -58,6 +58,18 @@ function newDraft(food: Food, meal: MealId = 'lunch'): FoodDraft {
 
 export type InitialFoodDraft = { meal?: MealId; entry?: FoodEntry };
 
+export function resultCountLabel(count: number): string {
+  return `${count} ${count === 1 ? 'resultado' : 'resultados'}`;
+}
+
+export function mealForTime(date: Date): MealId {
+  const minutes = date.getHours() * 60 + date.getMinutes();
+  if (minutes < 11 * 60) return 'breakfast';
+  if (minutes < 16 * 60) return 'lunch';
+  if (minutes < 19 * 60 + 30) return 'snack';
+  return 'dinner';
+}
+
 export function isMealId(value: unknown): value is MealId {
   return typeof value === 'string' && ['breakfast', 'lunch', 'snack', 'dinner'].includes(value);
 }

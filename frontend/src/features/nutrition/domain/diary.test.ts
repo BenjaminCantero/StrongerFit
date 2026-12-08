@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { createPreviewDiary } from '../data/diary.preview';
-import { foodsPreview } from '../data/foods.preview';
+import { foodsCatalog } from '../data/foods.catalog';
 import { createDiaryStore } from '../state/diary-store';
 import { createEmptyDiary, diaryReducer, diaryTotals, entriesForDate, isDateKey, shiftDate, todayDateKey } from './diary';
 import { createFoodEntry, draftTotals, foodEntryReducer } from './food-entry';
@@ -32,7 +32,7 @@ describe('diario de alimentación', () => {
 
   it('editar reemplaza un registro conservando ID y fecha, y permite moverlo a otra comida', () => {
     const initial = preview();
-    let form = createFoodEntry(foodsPreview, { entry: initial.entries[1] });
+    let form = createFoodEntry(foodsCatalog, { entry: initial.entries[1] });
     expect(form.draft).toMatchObject({ foodId: 'chicken', meal: 'lunch', grams: 150, sideIds: ['quinoa', 'avocado'] });
     expect(draftTotals(form).kcal).toBeCloseTo(450.5);
     form = foodEntryReducer(form, { type: 'set-quantity', value: '200' });

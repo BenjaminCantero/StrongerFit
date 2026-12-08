@@ -1,12 +1,12 @@
 import { diaryReducer, todayDateKey, type DiaryState } from '../domain/diary';
 import { nutrientsForGrams, sumNutrients, type FoodEntry, type MealId } from '../domain/food-entry';
-import { foodsPreview } from './foods.preview';
+import { foodsCatalog } from './foods.catalog';
 
 export function createPreviewDiary(date = todayDateKey()): DiaryState {
   let state: DiaryState = { selectedDate: date, entries: [], targets: { kcal: 2100, protein: 130, carbs: 220, fat: 60 }, nextId: 1 };
   function add(meal: MealId, quantities: [string, number][]) {
     const items = quantities.map(([id, grams]) => {
-      const food = foodsPreview.find((item) => item.id === id)!;
+      const food = foodsCatalog.find((item) => item.id === id)!;
       return { foodId: id, name: food.name, grams, unit: 'g' as const, nutrients: nutrientsForGrams(food, grams) };
     });
     const entry: FoodEntry = { id: 0, meal, items, nutrients: sumNutrients(items.map((item) => item.nutrients)) };

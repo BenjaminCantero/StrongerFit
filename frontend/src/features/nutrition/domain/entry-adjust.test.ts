@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { foodsPreview } from '../data/foods.preview';
+import { foodsCatalog } from '../data/foods.catalog';
 import { createEmptyDiary, diaryReducer } from './diary';
 import { clampItemGrams, isExternalEntry, rescaleEntry, sourceLabel } from './entry-adjust';
 import type { FoodEntry } from './food-entry';
@@ -11,9 +11,9 @@ const scanned: FoodEntry = {
 
 describe('ajuste de registros externos', () => {
   it('distingue registros fuera del catálogo y su origen', () => {
-    expect(isExternalEntry(scanned, foodsPreview)).toBe(true);
-    const catalogEntry = { ...scanned, items: [{ ...scanned.items[0]!, foodId: foodsPreview[0]!.id }] };
-    expect(isExternalEntry(catalogEntry, foodsPreview)).toBe(false);
+    expect(isExternalEntry(scanned, foodsCatalog)).toBe(true);
+    const catalogEntry = { ...scanned, items: [{ ...scanned.items[0]!, foodId: foodsCatalog[0]!.id }] };
+    expect(isExternalEntry(catalogEntry, foodsCatalog)).toBe(false);
     expect(sourceLabel('off:1')).toBe('Código de barras');
     expect(sourceLabel('photo:rice')).toBe('Foto del plato');
   });
