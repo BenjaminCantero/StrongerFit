@@ -14,6 +14,7 @@ DATA = ROOT / 'packages/nutrition-engine/data'
 
 
 def main():
+    subprocess.run([sys.executable, str(ROOT / 'scripts/fndds_synonyms.py'), '--check'], check=True)
     with tempfile.TemporaryDirectory(prefix='strongerfit-usda-') as temp:
         folder = Path(temp)
         directories = []

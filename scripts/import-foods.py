@@ -8,6 +8,8 @@ import math
 import re
 from pathlib import Path
 
+from fndds_synonyms import validate_synonyms
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'packages/nutrition-engine/data'
 OUTPUT = ROOT / 'packages/nutrition-engine/src/foods.generated.ts'
@@ -184,8 +186,12 @@ def import_fndds(path, mapping, manifest, existing):
             raise ValueError(f'{fid}: missing food, wrong dataset or changed description')
         if (original['startDate'], original['endDate']) != ('1/1/2021', '12/31/2023'):
             raise ValueError(f'{fid}: wrong FNDDS survey version')
-        if not row['name'].strip() or not row['synonyms'] or any(not isinstance(s, str) or not s.strip() for s in row['synonyms']):
+        if not row['name'].strip():
             raise ValueError(f'{fid}: Spanish name and search synonyms required')
+        try:
+            validate_synonyms(row['name'], row['sourceName'], row['synonyms'])
+        except ValueError as error:
+            raise ValueError(f'{fid}: {error}') from error
         if row['role'] not in ROLES or row['category'] not in {'beverage', 'mixed', 'dessert', 'veg'} or not row['meals'] or not set(row['meals']) <= MEALS or not set(row['tags']) <= TAGS:
             raise ValueError(f'{fid}: invalid curation')
         if row['pairingIds']:

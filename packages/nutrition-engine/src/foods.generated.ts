@@ -18287,7 +18287,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Milk shake, home recipe, chocolate",
     "name": "Batido de leche con chocolate casero",
     "synonyms": [
-      "Milk shake, home recipe, chocolate"
+      "licuado de leche con chocolate casero"
     ],
     "role": "carb",
     "category": "beverage",
@@ -18333,7 +18333,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Milk shake, home recipe, flavors other than chocolate",
     "name": "Batido de leche casero de otros sabores",
     "synonyms": [
-      "Milk shake, home recipe, flavors other than chocolate"
+      "licuado de leche casero de otros sabores"
     ],
     "role": "carb",
     "category": "beverage",
@@ -18379,7 +18379,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fruit smoothie, with whole fruit and dairy",
     "name": "Batido de fruta entera con lácteos",
     "synonyms": [
-      "Fruit smoothie, with whole fruit and dairy"
+      "licuado de fruta entera con lácteos"
     ],
     "role": "carb",
     "category": "beverage",
@@ -18433,7 +18433,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fruit smoothie, with whole fruit and dairy, added protein",
     "name": "Batido de fruta entera con lácteos y proteína añadida",
     "synonyms": [
-      "Fruit smoothie, with whole fruit and dairy, added protein"
+      "licuado de fruta entera con lácteos y proteína añadida"
     ],
     "role": "carb",
     "category": "beverage",
@@ -18487,7 +18487,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream, vanilla",
     "name": "Helado de vainilla",
     "synonyms": [
-      "Ice cream, vanilla"
+      "helado sabor vainilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18537,7 +18537,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream, chocolate",
     "name": "Helado de chocolate",
     "synonyms": [
-      "Ice cream, chocolate"
+      "helado sabor chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18587,7 +18587,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream, soft serve, vanilla",
     "name": "Helado de vainilla de máquina",
     "synonyms": [
-      "Ice cream, soft serve, vanilla"
+      "helado sabor vainilla de máquina"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18633,7 +18633,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream, soft serve, chocolate",
     "name": "Helado de chocolate de máquina",
     "synonyms": [
-      "Ice cream, soft serve, chocolate"
+      "helado sabor chocolate de máquina"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18679,7 +18679,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream bar, vanilla, chocolate coated",
     "name": "Paleta de helado de vainilla cubierta de chocolate",
     "synonyms": [
-      "Ice cream bar, vanilla, chocolate coated"
+      "helado de vainilla en palito con cobertura de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18725,7 +18725,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream sandwich, vanilla",
     "name": "Sándwich de helado de vainilla",
     "synonyms": [
-      "pan con de helado de vainilla"
+      "galletas rellenas de helado de vainilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18771,7 +18771,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream sandwich, chocolate",
     "name": "Sándwich de helado de chocolate",
     "synonyms": [
-      "pan con de helado de chocolate"
+      "galletas rellenas de helado de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18817,7 +18817,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream cone, scooped, vanilla",
     "name": "Cono de helado de vainilla",
     "synonyms": [
-      "Ice cream cone, scooped, vanilla"
+      "cucurucho de helado de vainilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18863,7 +18863,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream cone, scooped, chocolate",
     "name": "Cono de helado de chocolate",
     "synonyms": [
-      "Ice cream cone, scooped, chocolate"
+      "cucurucho de helado de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18909,7 +18909,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream sundae, hot fudge topping",
     "name": "Copa de helado con salsa de chocolate caliente",
     "synonyms": [
-      "Ice cream sundae, hot fudge topping"
+      "helado en copa con salsa caliente de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -18955,7 +18955,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream sundae, caramel topping",
     "name": "Copa de helado con caramelo",
     "synonyms": [
-      "Ice cream sundae, caramel topping"
+      "helado en copa con salsa de caramelo"
     ],
     "role": "carb",
     "category": "dessert",
@@ -19001,7 +19001,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pudding, chocolate, NFS",
     "name": "Postre de leche de chocolate",
     "synonyms": [
-      "Pudding, chocolate, NFS"
+      "pudín de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -19047,7 +19047,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pudding, bread",
     "name": "Budín de pan",
     "synonyms": [
-      "Pudding, bread"
+      "pudín de pan"
     ],
     "role": "carb",
     "category": "dessert",
@@ -19093,7 +19093,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Flan",
     "name": "Flan",
     "synonyms": [
-      "Flan"
+      "flan de leche"
     ],
     "role": "carb",
     "category": "dessert",
@@ -19140,7 +19140,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pudding, rice",
     "name": "Arroz con leche de postre",
     "synonyms": [
-      "Pudding, rice"
+      "postre de arroz con leche"
     ],
     "role": "carb",
     "category": "dessert",
@@ -19186,7 +19186,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheese sandwich, NFS",
     "name": "Sándwich de queso",
     "synonyms": [
-      "pan con de queso"
+      "pan con queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19233,7 +19233,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheese sandwich, cheddar cheese, on white bread",
     "name": "Sándwich de queso cheddar en pan blanco",
     "synonyms": [
-      "pan con de queso cheddar en pan blanco"
+      "pan con queso cheddar en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19280,7 +19280,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheese sandwich, cheddar cheese, on wheat bread",
     "name": "Sándwich de queso cheddar en pan de trigo",
     "synonyms": [
-      "pan con de queso cheddar en pan de trigo"
+      "pan con queso cheddar en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19327,7 +19327,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Grilled cheese sandwich, NFS",
     "name": "Sándwich de queso a la plancha",
     "synonyms": [
-      "pan con de queso a la plancha"
+      "pan con queso a la plancha"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19374,7 +19374,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Grilled cheese sandwich, cheddar cheese, on white bread",
     "name": "Sándwich de queso cheddar a la plancha en pan blanco",
     "synonyms": [
-      "pan con de queso cheddar a la plancha en pan blanco"
+      "pan con queso cheddar a la plancha en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19421,7 +19421,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Grilled cheese sandwich, cheddar cheese, on wheat bread",
     "name": "Sándwich de queso cheddar a la plancha en pan de trigo",
     "synonyms": [
-      "pan con de queso cheddar a la plancha en pan de trigo"
+      "pan con queso cheddar a la plancha en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19468,7 +19468,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Paella with seafood",
     "name": "Paella con productos del mar",
     "synonyms": [
-      "Paella with seafood"
+      "paella de mariscos"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19514,7 +19514,7 @@ export const foodCatalog: CatalogFood[] = [
     "name": "Sándwich de vacuno a la barbacoa en pan blanco",
     "synonyms": [
       "sándwich de res a la barbacoa en pan blanco",
-      "pan con de vacuno a la barbacoa en pan blanco"
+      "pan con vacuno a la barbacoa en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19568,7 +19568,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheeseburger, NFS",
     "name": "Hamburguesa con queso en pan",
     "synonyms": [
-      "Cheeseburger, NFS"
+      "burger con queso en pan"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19616,7 +19616,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheeseburger, on white bun, 1 small patty",
     "name": "Hamburguesa chica con queso en pan blanco",
     "synonyms": [
-      "Cheeseburger, on white bun, 1 small patty"
+      "burger chica con queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19664,7 +19664,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheeseburger, on white bun, 1 medium patty",
     "name": "Hamburguesa mediana con queso en pan blanco",
     "synonyms": [
-      "Cheeseburger, on white bun, 1 medium patty"
+      "burger mediana con queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19712,7 +19712,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheeseburger, on white bun, 1 large patty",
     "name": "Hamburguesa grande con queso en pan blanco",
     "synonyms": [
-      "Cheeseburger, on white bun, 1 large patty"
+      "burger grande con queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19760,7 +19760,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Double cheeseburger, on white bun, 2 small patties",
     "name": "Hamburguesa doble chica con queso en pan blanco",
     "synonyms": [
-      "Double cheeseburger, on white bun, 2 small patties"
+      "burger doble chica con queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19808,7 +19808,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hamburger, NFS",
     "name": "Hamburguesa en pan",
     "synonyms": [
-      "Hamburger, NFS"
+      "burger en pan"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19854,7 +19854,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hamburger, on white bun, 1 small patty",
     "name": "Hamburguesa chica en pan blanco",
     "synonyms": [
-      "Hamburger, on white bun, 1 small patty"
+      "burger chica en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19900,7 +19900,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hamburger, on white bun, 1 medium patty",
     "name": "Hamburguesa mediana en pan blanco",
     "synonyms": [
-      "Hamburger, on white bun, 1 medium patty"
+      "burger mediana en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19946,7 +19946,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hamburger, on white bun, 1 large patty",
     "name": "Hamburguesa grande en pan blanco",
     "synonyms": [
-      "Hamburger, on white bun, 1 large patty"
+      "burger grande en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -19992,7 +19992,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Double hamburger, on white bun, 2 medium patties",
     "name": "Hamburguesa doble mediana en pan blanco",
     "synonyms": [
-      "Double hamburger, on white bun, 2 medium patties"
+      "burger doble mediana en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20038,7 +20038,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Meatball sandwich or sub",
     "name": "Sándwich de albóndigas",
     "synonyms": [
-      "pan con de albóndigas"
+      "pan con albóndigas"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20093,7 +20093,7 @@ export const foodCatalog: CatalogFood[] = [
     "name": "Sándwich de vacuno asado en pan blanco",
     "synonyms": [
       "sándwich de res asado en pan blanco",
-      "pan con de vacuno asado en pan blanco"
+      "pan con vacuno asado en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20148,7 +20148,7 @@ export const foodCatalog: CatalogFood[] = [
     "name": "Sándwich de vacuno asado y queso en pan blanco",
     "synonyms": [
       "sándwich de res asado y queso en pan blanco",
-      "pan con de vacuno asado y queso en pan blanco"
+      "pan con vacuno asado y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20204,7 +20204,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Steak sandwich or sub on white",
     "name": "Sándwich de bistec en pan blanco",
     "synonyms": [
-      "pan con de bistec en pan blanco"
+      "pan con bistec en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20258,7 +20258,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheese steak sandwich or sub on white",
     "name": "Sándwich de bistec y queso en pan blanco",
     "synonyms": [
-      "pan con de bistec y queso en pan blanco"
+      "pan con bistec y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20314,7 +20314,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Gyro sandwich",
     "name": "Sándwich gyro",
     "synonyms": [
-      "pan con gyro"
+      "pan pita con carne estilo gyro"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20360,7 +20360,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ham sandwich on white",
     "name": "Sándwich de jamón en pan blanco",
     "synonyms": [
-      "pan con de jamón en pan blanco"
+      "pan con jamón en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20414,7 +20414,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ham sandwich on white, with cheese",
     "name": "Sándwich de jamón y queso en pan blanco",
     "synonyms": [
-      "pan con de jamón y queso en pan blanco"
+      "pan con jamón y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20470,7 +20470,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ham sandwich on wheat",
     "name": "Sándwich de jamón en pan de trigo",
     "synonyms": [
-      "pan con de jamón en pan de trigo"
+      "pan con jamón en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20524,7 +20524,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ham sandwich on wheat, with cheese",
     "name": "Sándwich de jamón y queso en pan de trigo",
     "synonyms": [
-      "pan con de jamón y queso en pan de trigo"
+      "pan con jamón y queso en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20580,7 +20580,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ham sandwich wrap",
     "name": "Wrap de jamón",
     "synonyms": [
-      "Ham sandwich wrap"
+      "tortilla enrollada de jamón"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20626,7 +20626,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cuban sandwich",
     "name": "Sándwich cubano",
     "synonyms": [
-      "pan con cubano"
+      "sándwich estilo cubano"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20672,7 +20672,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Barbecue pork sandwich, on white bun",
     "name": "Sándwich de cerdo a la barbacoa en pan blanco",
     "synonyms": [
-      "pan con de cerdo a la barbacoa en pan blanco"
+      "pan con cerdo a la barbacoa en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20726,7 +20726,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Bacon, lettuce, tomato sandwich on white",
     "name": "Sándwich de tocino, lechuga y tomate en pan blanco",
     "synonyms": [
-      "pan con de tocino, lechuga y tomate en pan blanco"
+      "pan con tocino, lechuga y tomate en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20772,7 +20772,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey sandwich on white",
     "name": "Sándwich de pavo en pan blanco",
     "synonyms": [
-      "pan con de pavo en pan blanco"
+      "pan con pavo en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20826,7 +20826,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey sandwich on white, with cheese",
     "name": "Sándwich de pavo y queso en pan blanco",
     "synonyms": [
-      "pan con de pavo y queso en pan blanco"
+      "pan con pavo y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20882,7 +20882,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey sandwich on wheat",
     "name": "Sándwich de pavo en pan de trigo",
     "synonyms": [
-      "pan con de pavo en pan de trigo"
+      "pan con pavo en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20936,7 +20936,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey sandwich on wheat, with cheese",
     "name": "Sándwich de pavo y queso en pan de trigo",
     "synonyms": [
-      "pan con de pavo y queso en pan de trigo"
+      "pan con pavo y queso en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -20992,7 +20992,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey sandwich wrap",
     "name": "Wrap de pavo",
     "synonyms": [
-      "Turkey sandwich wrap"
+      "tortilla enrollada de pavo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21038,7 +21038,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken salad sandwich on white",
     "name": "Sándwich de ensalada de pollo en pan blanco",
     "synonyms": [
-      "pan con de ensalada de pollo en pan blanco"
+      "pan con ensalada de pollo en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21093,7 +21093,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken salad sandwich on wheat",
     "name": "Sándwich de ensalada de pollo en pan de trigo",
     "synonyms": [
-      "pan con de ensalada de pollo en pan de trigo"
+      "pan con ensalada de pollo en pan de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21148,7 +21148,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken salad sandwich wrap",
     "name": "Wrap de ensalada de pollo",
     "synonyms": [
-      "Chicken salad sandwich wrap"
+      "tortilla enrollada de ensalada de pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21195,7 +21195,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Club sandwich on white",
     "name": "Sándwich club en pan blanco",
     "synonyms": [
-      "pan con club en pan blanco"
+      "club sándwich en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21241,7 +21241,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Club sandwich on white, with cheese",
     "name": "Sándwich club con queso en pan blanco",
     "synonyms": [
-      "pan con club con queso en pan blanco"
+      "club sándwich con queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21289,7 +21289,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken fillet sandwich, fried, on white bun",
     "name": "Sándwich de pollo frito en pan blanco",
     "synonyms": [
-      "pan con de pollo frito en pan blanco"
+      "pan con pollo frito en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21343,7 +21343,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken fillet sandwich, fried, on white bun; with cheese",
     "name": "Sándwich de pollo frito y queso en pan blanco",
     "synonyms": [
-      "pan con de pollo frito y queso en pan blanco"
+      "pan con pollo frito y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21399,7 +21399,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken fillet sandwich, grilled, on white bun",
     "name": "Sándwich de pollo a la plancha en pan blanco",
     "synonyms": [
-      "pan con de pollo a la plancha en pan blanco"
+      "pan con pollo a la plancha en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21453,7 +21453,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Chicken fillet sandwich, grilled, on white bun, with cheese",
     "name": "Sándwich de pollo a la plancha y queso en pan blanco",
     "synonyms": [
-      "pan con de pollo a la plancha y queso en pan blanco"
+      "pan con pollo a la plancha y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21509,7 +21509,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fish sandwich, fried, on white bun",
     "name": "Sándwich de pescado frito en pan blanco",
     "synonyms": [
-      "pan con de pescado frito en pan blanco"
+      "pan con pescado frito en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21563,7 +21563,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fish sandwich, grilled",
     "name": "Sándwich de pescado a la plancha",
     "synonyms": [
-      "pan con de pescado a la plancha"
+      "pan con pescado a la plancha"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21617,7 +21617,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Sardine sandwich",
     "name": "Sándwich de sardina",
     "synonyms": [
-      "pan con de sardina"
+      "pan con sardina"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21671,7 +21671,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tuna salad sandwich on white",
     "name": "Sándwich de ensalada de atún en pan blanco",
     "synonyms": [
-      "pan con de ensalada de atún en pan blanco"
+      "pan con ensalada de atún en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21726,7 +21726,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tuna salad sandwich on white, with cheese",
     "name": "Sándwich de ensalada de atún y queso en pan blanco",
     "synonyms": [
-      "pan con de ensalada de atún y queso en pan blanco"
+      "pan con ensalada de atún y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21783,7 +21783,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Bologna sandwich on white",
     "name": "Sándwich de mortadela en pan blanco",
     "synonyms": [
-      "pan con de mortadela en pan blanco"
+      "pan con mortadela en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21837,7 +21837,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Bologna sandwich on white, with cheese",
     "name": "Sándwich de mortadela y queso en pan blanco",
     "synonyms": [
-      "pan con de mortadela y queso en pan blanco"
+      "pan con mortadela y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21893,7 +21893,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Salami sandwich on white",
     "name": "Sándwich de salame en pan blanco",
     "synonyms": [
-      "pan con de salame en pan blanco"
+      "pan con salame en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -21947,7 +21947,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Salami sandwich on white, with cheese",
     "name": "Sándwich de salame y queso en pan blanco",
     "synonyms": [
-      "pan con de salame y queso en pan blanco"
+      "pan con salame y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22003,9 +22003,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hot dog sandwich, NFS, on white bun",
     "name": "Hot dog en pan blanco (base sin agregados)",
     "synonyms": [
-      "completo base sin agregados",
-      "pan con vienesa",
-      "hotdog"
+      "hotdog en pan blanco (base sin agregados)",
+      "completo base sin agregados en pan blanco (base sin agregados)"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22051,9 +22050,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hot dog sandwich, NFS, on wheat bun",
     "name": "Hot dog en pan de trigo (base sin agregados)",
     "synonyms": [
-      "completo base sin agregados",
-      "pan con vienesa",
-      "hotdog"
+      "hotdog en pan de trigo (base sin agregados)",
+      "completo base sin agregados en pan de trigo (base sin agregados)"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22099,9 +22097,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hot dog sandwich, turkey, on white bun",
     "name": "Hot dog de pavo en pan blanco",
     "synonyms": [
-      "completo base sin agregados",
-      "pan con vienesa",
-      "hotdog"
+      "hotdog de pavo en pan blanco",
+      "completo base sin agregados de pavo en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22147,9 +22144,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Hot dog sandwich, vegetarian, on bun",
     "name": "Hot dog vegetariano en pan",
     "synonyms": [
-      "completo base sin agregados",
-      "pan con vienesa",
-      "hotdog"
+      "hotdog vegetariano en pan",
+      "completo base sin agregados vegetariano en pan"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22193,7 +22189,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey and ham sandwich on white",
     "name": "Sándwich de pavo y jamón en pan blanco",
     "synonyms": [
-      "pan con de pavo y jamón en pan blanco"
+      "pan con pavo y jamón en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22239,7 +22235,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Turkey and ham sandwich on white, with cheese",
     "name": "Sándwich de pavo, jamón y queso en pan blanco",
     "synonyms": [
-      "pan con de pavo, jamón y queso en pan blanco"
+      "pan con pavo, jamón y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22287,7 +22283,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, meatball",
     "name": "Sopa de albóndigas",
     "synonyms": [
-      "Soup, meatball"
+      "caldo con albóndigas"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22374,7 +22370,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, pork or ham",
     "name": "Sopa de cerdo o jamón",
     "synonyms": [
-      "Soup, pork or ham"
+      "caldo de cerdo o jamón"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22423,7 +22419,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, broth",
     "name": "Caldo de carne o ave",
     "synonyms": [
-      "Soup, broth"
+      "consomé de carne o ave"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22472,7 +22468,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, chicken",
     "name": "Sopa de pollo",
     "synonyms": [
-      "Soup, chicken"
+      "caldo de pollo"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22517,7 +22513,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, cream of chicken",
     "name": "Crema de pollo",
     "synonyms": [
-      "Soup, cream of chicken"
+      "sopa cremosa de pollo"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22568,7 +22564,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, fish or shrimp",
     "name": "Sopa de pescado o camarón",
     "synonyms": [
-      "Soup, fish or shrimp"
+      "caldo de pescado o camarones"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22614,7 +22610,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Egg salad sandwich on white",
     "name": "Sándwich de ensalada de huevo en pan blanco",
     "synonyms": [
-      "pan con de ensalada de huevo en pan blanco"
+      "pan con ensalada de huevo en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22668,7 +22664,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, egg drop",
     "name": "Sopa de huevo",
     "synonyms": [
-      "Soup, egg drop"
+      "caldo con huevo"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22713,7 +22709,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Egg sandwich on white bread",
     "name": "Sándwich de huevo en pan blanco",
     "synonyms": [
-      "pan con de huevo en pan blanco"
+      "pan con huevo en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22767,7 +22763,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Egg sandwich on white bread, with cheese",
     "name": "Sándwich de huevo y queso en pan blanco",
     "synonyms": [
-      "pan con de huevo y queso en pan blanco"
+      "pan con huevo y queso en pan blanco"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22823,7 +22819,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Egg sandwich on croissant",
     "name": "Sándwich de huevo en croissant",
     "synonyms": [
-      "pan con de huevo en croissant"
+      "pan con huevo en croissant"
     ],
     "role": "carb",
     "category": "mixed",
@@ -22873,7 +22869,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, bean",
     "name": "Sopa de porotos",
     "synonyms": [
-      "sopa de frijols"
+      "sopa de frijoles"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22915,7 +22911,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, miso or tofu",
     "name": "Sopa de miso o tofu",
     "synonyms": [
-      "Soup, miso or tofu"
+      "caldo de miso o tofu"
     ],
     "role": "veg",
     "category": "mixed",
@@ -22959,7 +22955,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, bean, with meat",
     "name": "Sopa de porotos con carne",
     "synonyms": [
-      "sopa de frijols con carne"
+      "sopa de frijoles con carne"
     ],
     "role": "veg",
     "category": "mixed",
@@ -23004,7 +23000,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, split pea",
     "name": "Sopa de arvejas partidas",
     "synonyms": [
-      "Soup, split pea"
+      "sopa de guisantes partidos"
     ],
     "role": "veg",
     "category": "mixed",
@@ -23050,7 +23046,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, lentil",
     "name": "Sopa de lentejas",
     "synonyms": [
-      "Soup, lentil"
+      "caldo de lentejas"
     ],
     "role": "veg",
     "category": "mixed",
@@ -23092,7 +23088,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, lentil, with meat",
     "name": "Sopa de lentejas con carne",
     "synonyms": [
-      "Soup, lentil, with meat"
+      "caldo de lentejas con carne"
     ],
     "role": "veg",
     "category": "mixed",
@@ -23141,7 +23137,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Falafel sandwich",
     "name": "Sándwich de falafel",
     "synonyms": [
-      "pan con de falafel"
+      "pan con falafel"
     ],
     "role": "carb",
     "category": "mixed",
@@ -23186,7 +23182,7 @@ export const foodCatalog: CatalogFood[] = [
     "name": "Sándwich de mantequilla de maní",
     "synonyms": [
       "sándwich de mantequilla de cacahuete",
-      "pan con de mantequilla de maní"
+      "pan con mantequilla de maní"
     ],
     "role": "carb",
     "category": "mixed",
@@ -23232,7 +23228,7 @@ export const foodCatalog: CatalogFood[] = [
     "name": "Sándwich de mantequilla de maní y mermelada",
     "synonyms": [
       "sándwich de mantequilla de cacahuete y mermelada",
-      "pan con de mantequilla de maní y mermelada"
+      "pan con mantequilla de maní y mermelada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -23389,7 +23385,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cake or cupcake, Black Forest",
     "name": "Torta selva negra",
     "synonyms": [
-      "Cake or cupcake, Black Forest"
+      "pastel selva negra"
     ],
     "role": "carb",
     "category": "dessert",
@@ -23601,7 +23597,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ice cream cake",
     "name": "Torta de helado",
     "synonyms": [
-      "Ice cream cake"
+      "pastel de helado"
     ],
     "role": "carb",
     "category": "dessert",
@@ -23648,7 +23644,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cake, jelly roll",
     "name": "Brazo de reina con mermelada",
     "synonyms": [
-      "Cake, jelly roll"
+      "brazo de gitano con mermelada"
     ],
     "role": "carb",
     "category": "dessert",
@@ -23869,7 +23865,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cake, tres leche",
     "name": "Torta tres leches",
     "synonyms": [
-      "Cake, tres leche"
+      "pastel tres leches"
     ],
     "role": "carb",
     "category": "dessert",
@@ -23921,7 +23917,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, brownie, without icing",
     "name": "Brownie sin cobertura",
     "synonyms": [
-      "Cookie, brownie, without icing"
+      "bizcocho brownie sin cobertura"
     ],
     "role": "carb",
     "category": "dessert",
@@ -23973,7 +23969,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, chocolate chip",
     "name": "Galleta con chips de chocolate",
     "synonyms": [
-      "Cookie, chocolate chip"
+      "galleta con chispas de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24029,7 +24025,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, chocolate sandwich",
     "name": "Galleta de chocolate rellena",
     "synonyms": [
-      "Cookie, chocolate sandwich"
+      "galleta rellena sabor chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24081,7 +24077,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, coconut",
     "name": "Galleta de coco",
     "synonyms": [
-      "Cookie, coconut"
+      "galleta con coco"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24137,7 +24133,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, oatmeal",
     "name": "Galleta de avena",
     "synonyms": [
-      "Cookie, oatmeal"
+      "galleta con avena"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24192,7 +24188,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, oatmeal, with raisins",
     "name": "Galleta de avena con pasas",
     "synonyms": [
-      "Cookie, oatmeal, with raisins"
+      "galleta de avena con uvas pasas"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24247,7 +24243,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, oatmeal, with chocolate chips",
     "name": "Galleta de avena con chips de chocolate",
     "synonyms": [
-      "Cookie, oatmeal, with chocolate chips"
+      "galleta de avena con chispas de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24357,7 +24353,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, shortbread",
     "name": "Galleta de mantequilla tipo shortbread",
     "synonyms": [
-      "Cookie, shortbread"
+      "galleta escocesa de mantequilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24413,7 +24409,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Marie biscuit",
     "name": "Galleta María",
     "synonyms": [
-      "Marie biscuit"
+      "galleta tipo maría"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24457,7 +24453,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, sugar wafer",
     "name": "Galleta wafer",
     "synonyms": [
-      "Cookie, sugar wafer"
+      "galleta de barquillo"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24513,7 +24509,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, vanilla sandwich",
     "name": "Galleta de vainilla rellena",
     "synonyms": [
-      "Cookie, vanilla sandwich"
+      "galleta rellena sabor vainilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24565,7 +24561,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cookie, gluten free",
     "name": "Galleta sin gluten",
     "synonyms": [
-      "Cookie, gluten free"
+      "galleta libre de gluten"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24620,7 +24616,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pie, apple",
     "name": "Tarta de manzana",
     "synonyms": [
-      "Pie, apple"
+      "tartaleta de manzana"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24676,7 +24672,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pie, blueberry",
     "name": "Tarta de arándanos",
     "synonyms": [
-      "Pie, blueberry"
+      "tartaleta de arándanos"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24732,7 +24728,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pie, peach",
     "name": "Tarta de durazno",
     "synonyms": [
-      "tarta de melocotón"
+      "tarta de melocotón",
+      "tartaleta de durazno"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24788,7 +24785,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pie, strawberry",
     "name": "Tarta de frutilla",
     "synonyms": [
-      "tarta de fresa"
+      "tarta de fresa",
+      "tartaleta de frutilla"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24840,7 +24838,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pie, lemon meringue",
     "name": "Pie de limón con merengue",
     "synonyms": [
-      "Pie, lemon meringue"
+      "tarta de limón con merengue"
     ],
     "role": "carb",
     "category": "dessert",
@@ -24892,7 +24890,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Empanada, fruit",
     "name": "Empanada dulce de fruta (receta USDA)",
     "synonyms": [
-      "Empanada, fruit"
+      "empanada rellena de fruta (receta usda)"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25190,7 +25188,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pancakes, plain",
     "name": "Panqueques simples",
     "synonyms": [
-      "panbizcochos simples"
+      "tortitas simples"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25246,7 +25244,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pancakes, fruit",
     "name": "Panqueques de fruta",
     "synonyms": [
-      "panbizcochos de fruta"
+      "tortitas de fruta"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25302,7 +25300,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pancakes, chocolate",
     "name": "Panqueques de chocolate",
     "synonyms": [
-      "panbizcochos de chocolate"
+      "tortitas de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25358,7 +25356,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pancakes, whole grain",
     "name": "Panqueques integrales",
     "synonyms": [
-      "panbizcochos integrales"
+      "tortitas integrales"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25414,7 +25412,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Waffle, plain",
     "name": "Waffle simple",
     "synonyms": [
-      "Waffle, plain"
+      "gofre simple"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25474,7 +25472,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Waffle, fruit",
     "name": "Waffle de fruta",
     "synonyms": [
-      "Waffle, fruit"
+      "gofre de fruta"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25534,7 +25532,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Waffle, chocolate",
     "name": "Waffle de chocolate",
     "synonyms": [
-      "Waffle, chocolate"
+      "gofre de chocolate"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25594,7 +25592,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "French toast, plain",
     "name": "Tostadas francesas",
     "synonyms": [
-      "French toast, plain"
+      "torrijas"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25642,7 +25640,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Crepe, plain",
     "name": "Crepe simple",
     "synonyms": [
-      "Crepe, plain"
+      "crepa simple"
     ],
     "role": "carb",
     "category": "dessert",
@@ -25690,7 +25688,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Oatmeal, regular or quick, made with milk, no added fat",
     "name": "Avena cocida con leche sin grasa añadida",
     "synonyms": [
-      "cereal con leche"
+      "cereal de avena cocida con leche sin grasa añadida"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25736,7 +25734,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Oatmeal, regular or quick, made with milk, fat added",
     "name": "Avena cocida con leche y grasa añadida",
     "synonyms": [
-      "cereal con leche"
+      "cereal de avena cocida con leche y grasa añadida"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25782,7 +25780,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Oatmeal, regular or quick, made with non-dairy milk, no added fat",
     "name": "Avena cocida con bebida vegetal sin grasa añadida",
     "synonyms": [
-      "cereal de avena"
+      "cereal de avena cocida con bebida vegetal sin grasa añadida"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25824,7 +25822,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Oatmeal, instant, plain, made with milk, no added fat",
     "name": "Avena instantánea preparada con leche sin grasa añadida",
     "synonyms": [
-      "cereal con leche"
+      "cereal de avena instantánea preparada con leche sin grasa añadida"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25870,7 +25868,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Oatmeal, instant, fruit flavored, no added fat",
     "name": "Avena instantánea sabor fruta sin grasa añadida",
     "synonyms": [
-      "cereal de avena"
+      "cereal de avena instantánea sabor fruta sin grasa añadida"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25912,7 +25910,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice, cooked, with milk",
     "name": "Arroz cocido con leche",
     "synonyms": [
-      "Rice, cooked, with milk"
+      "arroz preparado con leche"
     ],
     "role": "carb",
     "category": "mixed",
@@ -25958,7 +25956,6 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, beef, cheese",
     "name": "Taco de vacuno y queso en tortilla de maíz",
     "synonyms": [
-      "taco de vacuno y queso en tortilla de choclo",
       "taco de res y queso en tortilla de maíz"
     ],
     "role": "carb",
@@ -26019,8 +26016,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, beef, with beans, cheese",
     "name": "Taco de vacuno, porotos y queso en tortilla de maíz",
     "synonyms": [
-      "taco de vacuno, frijols y queso en tortilla de maíz",
-      "taco de vacuno, porotos y queso en tortilla de choclo",
+      "taco de vacuno, frijoles y queso en tortilla de maíz",
       "taco de res, porotos y queso en tortilla de maíz"
     ],
     "role": "carb",
@@ -26081,7 +26077,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, pork, cheese",
     "name": "Taco de cerdo y queso en tortilla de maíz",
     "synonyms": [
-      "taco de cerdo y queso en tortilla de choclo"
+      "taco con cerdo y queso en tortilla de maíz"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26141,7 +26137,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, chicken, cheese",
     "name": "Taco de pollo y queso en tortilla de maíz",
     "synonyms": [
-      "taco de pollo y queso en tortilla de choclo"
+      "taco con pollo y queso en tortilla de maíz"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26201,8 +26197,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, chicken, with beans, cheese",
     "name": "Taco de pollo, porotos y queso en tortilla de maíz",
     "synonyms": [
-      "taco de pollo, frijols y queso en tortilla de maíz",
-      "taco de pollo, porotos y queso en tortilla de choclo"
+      "taco de pollo, frijoles y queso en tortilla de maíz"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26262,8 +26257,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, corn tortilla, with beans, cheese",
     "name": "Taco de porotos y queso en tortilla de maíz",
     "synonyms": [
-      "taco de frijols y queso en tortilla de maíz",
-      "taco de porotos y queso en tortilla de choclo"
+      "taco de frijoles y queso en tortilla de maíz"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26382,7 +26376,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, flour tortilla, chicken, cheese",
     "name": "Taco de pollo y queso en tortilla de trigo",
     "synonyms": [
-      "Taco, flour tortilla, chicken, cheese"
+      "taco con pollo y queso en tortilla de trigo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26442,7 +26436,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, fish",
     "name": "Taco de pescado",
     "synonyms": [
-      "Taco, fish"
+      "taco con pescado"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26500,7 +26494,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, with beans, no cheese",
     "name": "Taco de porotos sin queso",
     "synonyms": [
-      "taco de frijols sin queso"
+      "taco de frijoles sin queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26556,7 +26550,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Taco, cheese only",
     "name": "Taco de queso",
     "synonyms": [
-      "Taco, cheese only"
+      "taco relleno de queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26675,7 +26669,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, beef, with beans and rice, cheese",
     "name": "Burrito de vacuno, porotos, arroz y queso",
     "synonyms": [
-      "burrito de vacuno, frijols, arroz y queso",
+      "burrito de vacuno, frijoles, arroz y queso",
       "burrito de res, porotos, arroz y queso"
     ],
     "role": "carb",
@@ -26736,7 +26730,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, pork, with beans and rice, cheese",
     "name": "Burrito de cerdo, porotos, arroz y queso",
     "synonyms": [
-      "burrito de cerdo, frijols, arroz y queso"
+      "burrito de cerdo, frijoles, arroz y queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26796,7 +26790,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, chicken, cheese",
     "name": "Burrito de pollo y queso",
     "synonyms": [
-      "Burrito, chicken, cheese"
+      "burrito con pollo y queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26856,7 +26850,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, chicken, with beans and rice, cheese",
     "name": "Burrito de pollo, porotos, arroz y queso",
     "synonyms": [
-      "burrito de pollo, frijols, arroz y queso"
+      "burrito de pollo, frijoles, arroz y queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26916,7 +26910,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, with beans, no cheese",
     "name": "Burrito de porotos sin queso",
     "synonyms": [
-      "burrito de frijols sin queso"
+      "burrito de frijoles sin queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -26972,7 +26966,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Burrito, with beans and rice, cheese",
     "name": "Burrito de porotos, arroz y queso",
     "synonyms": [
-      "burrito de frijols, arroz y queso"
+      "burrito de frijoles, arroz y queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27081,7 +27075,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Enchilada, chicken",
     "name": "Enchilada de pollo",
     "synonyms": [
-      "Enchilada, chicken"
+      "enchilada rellena de pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27131,7 +27125,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Nachos, cheese only",
     "name": "Nachos con queso",
     "synonyms": [
-      "Nachos, cheese only"
+      "totopos con queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27182,7 +27176,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Nachos, beef or pork, with beans",
     "name": "Nachos con vacuno o cerdo y porotos",
     "synonyms": [
-      "nachos con vacuno o cerdo y frijols",
+      "nachos con vacuno o cerdo y frijoles",
       "nachos con res o cerdo y porotos"
     ],
     "role": "carb",
@@ -27233,7 +27227,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Nachos, chicken, with beans",
     "name": "Nachos con pollo y porotos",
     "synonyms": [
-      "nachos con pollo y frijols"
+      "nachos con pollo y frijoles"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27283,7 +27277,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Quesadilla, cheese only",
     "name": "Quesadilla de queso",
     "synonyms": [
-      "Quesadilla, cheese only"
+      "tortilla rellena de queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27376,7 +27370,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Quesadilla, chicken",
     "name": "Quesadilla de pollo",
     "synonyms": [
-      "Quesadilla, chicken"
+      "quesadilla con pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27422,7 +27416,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Quesadilla, with vegetables",
     "name": "Quesadilla de verduras",
     "synonyms": [
-      "Quesadilla, with vegetables"
+      "quesadilla con vegetales"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27466,7 +27460,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fajita, chicken",
     "name": "Fajita de pollo",
     "synonyms": [
-      "Fajita, chicken"
+      "fajita con pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27566,7 +27560,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fajita, shrimp",
     "name": "Fajita de camarón",
     "synonyms": [
-      "Fajita, shrimp"
+      "fajita con camarones"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27616,7 +27610,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fajita, vegetable",
     "name": "Fajita de verduras",
     "synonyms": [
-      "Fajita, vegetable"
+      "fajita con vegetales"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27664,7 +27658,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, from restaurant or fast food, thin crust",
     "name": "Pizza de queso de restaurante, masa delgada",
     "synonyms": [
-      "Pizza, cheese, from restaurant or fast food, thin crust"
+      "pizza con queso de restaurante, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27723,7 +27717,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, from restaurant or fast food, medium crust",
     "name": "Pizza de queso de restaurante, masa mediana",
     "synonyms": [
-      "Pizza, cheese, from restaurant or fast food, medium crust"
+      "pizza con queso de restaurante, masa mediana"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27782,7 +27776,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, from restaurant or fast food, thick crust",
     "name": "Pizza de queso de restaurante, masa gruesa",
     "synonyms": [
-      "Pizza, cheese, from restaurant or fast food, thick crust"
+      "pizza con queso de restaurante, masa gruesa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27841,7 +27835,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, stuffed crust",
     "name": "Pizza de queso con borde relleno",
     "synonyms": [
-      "Pizza, cheese, stuffed crust"
+      "pizza con queso con borde relleno"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27896,7 +27890,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, with vegetables, from restaurant or fast food, thin crust",
     "name": "Pizza de queso y verduras de restaurante, masa delgada",
     "synonyms": [
-      "Pizza, cheese, with vegetables, from restaurant or fast food, thin crust"
+      "pizza con queso y verduras de restaurante, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -27955,7 +27949,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, with vegetables, from restaurant or fast food, thick crust",
     "name": "Pizza de queso y verduras de restaurante, masa gruesa",
     "synonyms": [
-      "Pizza, cheese, with vegetables, from restaurant or fast food, thick crust"
+      "pizza con queso y verduras de restaurante, masa gruesa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28014,7 +28008,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, with fruit, thin crust",
     "name": "Pizza de queso y fruta, masa delgada",
     "synonyms": [
-      "Pizza, cheese, with fruit, thin crust"
+      "pizza con queso y fruta, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28073,7 +28067,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza with pepperoni, from restaurant or fast food, thin crust",
     "name": "Pizza de pepperoni de restaurante, masa delgada",
     "synonyms": [
-      "Pizza with pepperoni, from restaurant or fast food, thin crust"
+      "pizza con pepperoni de restaurante, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28129,7 +28123,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza with pepperoni, from restaurant or fast food, thick crust",
     "name": "Pizza de pepperoni de restaurante, masa gruesa",
     "synonyms": [
-      "Pizza with pepperoni, from restaurant or fast food, thick crust"
+      "pizza con pepperoni de restaurante, masa gruesa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28185,7 +28179,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza with meat other than pepperoni, from restaurant or fast food, thin crust",
     "name": "Pizza de carne de restaurante, masa delgada",
     "synonyms": [
-      "Pizza with meat other than pepperoni, from restaurant or fast food, thin crust"
+      "pizza con carne de restaurante, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28243,7 +28237,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza with meat and vegetables, from restaurant or fast food, thin crust",
     "name": "Pizza de carne y verduras de restaurante, masa delgada",
     "synonyms": [
-      "Pizza with meat and vegetables, from restaurant or fast food, thin crust"
+      "pizza con carne y verduras de restaurante, masa delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28301,7 +28295,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, no cheese, thin crust",
     "name": "Pizza sin queso, masa delgada",
     "synonyms": [
-      "Pizza, no cheese, thin crust"
+      "pizza de masa delgada sin queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28357,7 +28351,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Calzone, with cheese, meatless",
     "name": "Calzone de queso sin carne",
     "synonyms": [
-      "Calzone, with cheese, meatless"
+      "pizza cerrada de queso sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28404,7 +28398,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Calzone, with meat and cheese",
     "name": "Calzone de carne y queso",
     "synonyms": [
-      "Calzone, with meat and cheese"
+      "pizza cerrada de carne y queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28452,7 +28446,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, whole wheat thin crust",
     "name": "Pizza de queso, masa integral delgada",
     "synonyms": [
-      "Pizza, cheese, whole wheat thin crust"
+      "pizza con queso, masa integral delgada"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28511,7 +28505,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pizza, cheese, gluten-free thin crust",
     "name": "Pizza de queso, masa delgada sin gluten",
     "synonyms": [
-      "Pizza, cheese, gluten-free thin crust"
+      "pizza con queso, masa delgada sin gluten"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28569,7 +28563,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Empanada, no meat",
     "name": "Empanada sin carne (receta USDA)",
     "synonyms": [
-      "Empanada, no meat"
+      "empanada vegetariana (receta usda)"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28717,7 +28711,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Empanada, chicken",
     "name": "Empanada de pollo (receta USDA)",
     "synonyms": [
-      "Empanada, chicken"
+      "empanada rellena de pollo (receta usda)"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28767,7 +28761,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Empanada, chicken, with vegetables",
     "name": "Empanada de pollo y verduras (receta USDA)",
     "synonyms": [
-      "Empanada, chicken, with vegetables"
+      "empanada de pollo y vegetales (receta usda)"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28817,7 +28811,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Gnocchi, cheese",
     "name": "Ñoquis de queso",
     "synonyms": [
-      "Gnocchi, cheese"
+      "gnocchi de queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28865,7 +28859,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Gnocchi, potato",
     "name": "Ñoquis de papa",
     "synonyms": [
-      "Gnocchi, potato"
+      "gnocchi de papa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28915,7 +28909,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Spinach quiche, meatless",
     "name": "Quiche de espinaca sin carne",
     "synonyms": [
-      "Spinach quiche, meatless"
+      "tarta salada de espinaca sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -28967,7 +28961,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Cheese quiche, meatless",
     "name": "Quiche de queso sin carne",
     "synonyms": [
-      "Cheese quiche, meatless"
+      "tarta salada de queso sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29019,7 +29013,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lasagna with meat, home recipe",
     "name": "Lasaña de carne casera",
     "synonyms": [
-      "Lasagna with meat, home recipe"
+      "lasagna de carne casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29068,7 +29062,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lasagna with meat and spinach",
     "name": "Lasaña de carne y espinaca",
     "synonyms": [
-      "Lasagna with meat and spinach"
+      "lasagna de carne y espinaca"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29117,7 +29111,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lasagna with chicken or turkey",
     "name": "Lasaña de pollo o pavo",
     "synonyms": [
-      "Lasagna with chicken or turkey"
+      "lasagna de pollo o pavo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29166,7 +29160,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lasagna, meatless",
     "name": "Lasaña sin carne",
     "synonyms": [
-      "Lasagna, meatless"
+      "lasagna sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29214,7 +29208,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lasagna, meatless, with vegetables",
     "name": "Lasaña de verduras sin carne",
     "synonyms": [
-      "Lasagna, meatless, with vegetables"
+      "lasagna de verduras sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29262,7 +29256,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, meat-filled, no sauce",
     "name": "Ravioles de carne sin salsa",
     "synonyms": [
-      "Ravioli, meat-filled, no sauce"
+      "raviolis de carne sin salsa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29313,7 +29307,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, meat-filled, with tomato sauce or meat sauce",
     "name": "Ravioles de carne con salsa de tomate o carne",
     "synonyms": [
-      "Ravioli, meat-filled, with tomato sauce or meat sauce"
+      "raviolis de carne con salsa de tomate o carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29364,7 +29358,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, cheese-filled, no sauce",
     "name": "Ravioles de queso sin salsa",
     "synonyms": [
-      "Ravioli, cheese-filled, no sauce"
+      "raviolis de queso sin salsa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29416,7 +29410,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, cheese-filled, with tomato sauce",
     "name": "Ravioles de queso con salsa de tomate",
     "synonyms": [
-      "Ravioli, cheese-filled, with tomato sauce"
+      "raviolis de queso con salsa de tomate"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29468,7 +29462,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, cheese-filled, with cream sauce",
     "name": "Ravioles de queso con salsa de crema",
     "synonyms": [
-      "Ravioli, cheese-filled, with cream sauce"
+      "raviolis de queso con salsa de crema"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29520,7 +29514,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Ravioli, cheese and spinach filled, with tomato sauce",
     "name": "Ravioles de queso y espinaca con salsa de tomate",
     "synonyms": [
-      "Ravioli, cheese and spinach filled, with tomato sauce"
+      "raviolis de queso y espinaca con salsa de tomate"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29572,7 +29566,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tortellini, meat-filled, no sauce",
     "name": "Tortellini de carne sin salsa",
     "synonyms": [
-      "Tortellini, meat-filled, no sauce"
+      "tortelinis de carne sin salsa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29619,7 +29613,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tortellini, cheese-filled, no sauce",
     "name": "Tortellini de queso sin salsa",
     "synonyms": [
-      "Tortellini, cheese-filled, no sauce"
+      "tortelinis de queso sin salsa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29761,7 +29755,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pad Thai with chicken",
     "name": "Pad thai con pollo",
     "synonyms": [
-      "Pad Thai with chicken"
+      "fideos tailandeses con pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -29998,8 +29992,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Macaroni or noodles with cheese and frankfurters or hot dogs",
     "name": "Fideos con queso y vienesas",
     "synonyms": [
-      "pasta con queso y vienesas",
-      "fideos con queso y salchichas"
+      "fideos con queso y salchichas",
+      "pasta con queso y vienesas"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30095,7 +30089,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Macaroni or noodles with cheese, whole grain",
     "name": "Fideos integrales con queso",
     "synonyms": [
-      "pasta integrales con queso"
+      "pasta integral con queso"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30142,7 +30136,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with vegetables, no sauce or dressing",
     "name": "Pasta con verduras sin salsa",
     "synonyms": [
-      "Pasta with vegetables, no sauce or dressing"
+      "fideos con verduras sin salsa"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30186,7 +30180,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with tomato-based sauce, home recipe",
     "name": "Pasta con salsa de tomate casera",
     "synonyms": [
-      "Pasta with tomato-based sauce, home recipe"
+      "fideos con salsa de tomate casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30230,7 +30224,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with tomato-based sauce, and added vegetables, home recipe",
     "name": "Pasta con salsa de tomate y verduras casera",
     "synonyms": [
-      "Pasta with tomato-based sauce, and added vegetables, home recipe"
+      "fideos con salsa de tomate y verduras casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30274,7 +30268,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with tomato-based sauce and meat, home recipe",
     "name": "Pasta con salsa de tomate y carne casera",
     "synonyms": [
-      "Pasta with tomato-based sauce and meat, home recipe"
+      "fideos con salsa de tomate y carne casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30320,7 +30314,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with tomato-based sauce and poultry, home recipe",
     "name": "Pasta con salsa de tomate y ave casera",
     "synonyms": [
-      "Pasta with tomato-based sauce and poultry, home recipe"
+      "fideos con salsa de tomate y ave casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30364,7 +30358,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with tomato-based sauce and seafood, home recipe",
     "name": "Pasta con salsa de tomate y productos del mar casera",
     "synonyms": [
-      "Pasta with tomato-based sauce and seafood, home recipe"
+      "fideos con salsa de tomate y productos del mar casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30410,7 +30404,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with cream sauce, home recipe",
     "name": "Pasta con salsa de crema casera",
     "synonyms": [
-      "Pasta with cream sauce, home recipe"
+      "fideos con salsa de crema casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30457,7 +30451,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with cream sauce and added vegetables, from home recipe",
     "name": "Pasta con salsa de crema y verduras casera",
     "synonyms": [
-      "Pasta with cream sauce and added vegetables, from home recipe"
+      "fideos con salsa de crema y verduras casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30504,7 +30498,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with cream sauce and meat, home recipe",
     "name": "Pasta con salsa de crema y carne casera",
     "synonyms": [
-      "Pasta with cream sauce and meat, home recipe"
+      "fideos con salsa de crema y carne casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30552,7 +30546,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with cream sauce and poultry, home recipe",
     "name": "Pasta con salsa de crema y ave casera",
     "synonyms": [
-      "Pasta with cream sauce and poultry, home recipe"
+      "fideos con salsa de crema y ave casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30599,7 +30593,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pasta with cream sauce and seafood, home recipe",
     "name": "Pasta con salsa de crema y productos del mar casera",
     "synonyms": [
-      "Pasta with cream sauce and seafood, home recipe"
+      "fideos con salsa de crema y productos del mar casera"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30647,7 +30641,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice, fried, meatless",
     "name": "Arroz frito sin carne",
     "synonyms": [
-      "Rice, fried, meatless"
+      "arroz salteado sin carne"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30689,7 +30683,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice, fried, with chicken",
     "name": "Arroz frito con pollo",
     "synonyms": [
-      "Rice, fried, with chicken"
+      "arroz salteado con pollo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30734,7 +30728,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice, fried, with pork",
     "name": "Arroz frito con cerdo",
     "synonyms": [
-      "Rice, fried, with pork"
+      "arroz salteado con cerdo"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30824,7 +30818,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice, fried, with shrimp",
     "name": "Arroz frito con camarón",
     "synonyms": [
-      "Rice, fried, with shrimp"
+      "arroz salteado con camarones"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30869,7 +30863,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice with stewed beans, Puerto Rican style",
     "name": "Arroz con porotos guisados, estilo puertorriqueño",
     "synonyms": [
-      "arroz con frijols guisados, estilo puertorriqueño"
+      "arroz con frijoles guisados, estilo puertorriqueño"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30911,7 +30905,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Rice with raisins",
     "name": "Arroz con pasas",
     "synonyms": [
-      "Rice with raisins"
+      "arroz con uvas pasas"
     ],
     "role": "carb",
     "category": "mixed",
@@ -30953,7 +30947,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, rice",
     "name": "Sopa de arroz",
     "synonyms": [
-      "Soup, rice"
+      "caldo con arroz"
     ],
     "role": "veg",
     "category": "mixed",
@@ -31040,7 +31034,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, ramen noodles, water added",
     "name": "Sopa de ramen preparada con agua",
     "synonyms": [
-      "Soup, ramen noodles, water added"
+      "caldo ramen preparado con agua"
     ],
     "role": "veg",
     "category": "mixed",
@@ -31086,7 +31080,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, wonton",
     "name": "Sopa de wantán",
     "synonyms": [
-      "Soup, wonton"
+      "sopa wantan"
     ],
     "role": "veg",
     "category": "mixed",
@@ -31763,7 +31757,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fruit smoothie, with whole fruit, no dairy",
     "name": "Batido de fruta entera sin lácteos",
     "synonyms": [
-      "Fruit smoothie, with whole fruit, no dairy"
+      "licuado de fruta entera sin lácteos"
     ],
     "role": "carb",
     "category": "beverage",
@@ -31817,7 +31811,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Fruit smoothie, with whole fruit, non-dairy",
     "name": "Batido de fruta entera con bebida vegetal",
     "synonyms": [
-      "Fruit smoothie, with whole fruit, non-dairy"
+      "licuado de fruta entera con bebida vegetal"
     ],
     "role": "carb",
     "category": "beverage",
@@ -31871,7 +31865,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Apricot nectar",
     "name": "Néctar de damasco",
     "synonyms": [
-      "Apricot nectar"
+      "jugo tipo néctar de damasco"
     ],
     "role": "carb",
     "category": "beverage",
@@ -31913,7 +31907,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Banana nectar",
     "name": "Néctar de plátano",
     "synonyms": [
-      "Banana nectar"
+      "jugo tipo néctar de plátano"
     ],
     "role": "carb",
     "category": "beverage",
@@ -31955,7 +31949,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Guava nectar",
     "name": "Néctar de guayaba",
     "synonyms": [
-      "Guava nectar"
+      "jugo tipo néctar de guayaba"
     ],
     "role": "carb",
     "category": "beverage",
@@ -31997,7 +31991,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Mango nectar",
     "name": "Néctar de mango",
     "synonyms": [
-      "Mango nectar"
+      "jugo tipo néctar de mango"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32039,7 +32033,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Peach nectar",
     "name": "Néctar de durazno",
     "synonyms": [
-      "néctar de melocotón"
+      "néctar de melocotón",
+      "jugo tipo néctar de durazno"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32081,7 +32076,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Papaya nectar",
     "name": "Néctar de papaya",
     "synonyms": [
-      "Papaya nectar"
+      "jugo tipo néctar de papaya"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32123,7 +32118,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Passion fruit nectar",
     "name": "Néctar de maracuyá",
     "synonyms": [
-      "Passion fruit nectar"
+      "jugo tipo néctar de maracuyá"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32165,7 +32160,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Pear nectar",
     "name": "Néctar de pera",
     "synonyms": [
-      "Pear nectar"
+      "jugo tipo néctar de pera"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32207,7 +32202,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soursop, nectar",
     "name": "Néctar de guanábana",
     "synonyms": [
-      "Soursop, nectar"
+      "jugo tipo néctar de guanábana"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32249,7 +32244,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, potato",
     "name": "Sopa de papa",
     "synonyms": [
-      "Soup, potato"
+      "sopa de patata"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32295,7 +32290,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, broccoli cheese",
     "name": "Sopa de brócoli con queso",
     "synonyms": [
-      "Soup, broccoli cheese"
+      "sopa de brócoli y queso"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32430,7 +32425,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, pumpkin",
     "name": "Sopa de zapallo",
     "synonyms": [
-      "Soup, pumpkin"
+      "sopa de calabaza"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32518,7 +32513,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, tomato",
     "name": "Sopa de tomate",
     "synonyms": [
-      "Soup, tomato"
+      "caldo de tomate"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32560,7 +32555,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, cream of tomato",
     "name": "Crema de tomate",
     "synonyms": [
-      "Soup, cream of tomato"
+      "sopa cremosa de tomate"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32610,7 +32605,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, gazpacho",
     "name": "Gazpacho",
     "synonyms": [
-      "Soup, gazpacho"
+      "sopa fría de tomate"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32652,7 +32647,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, cream of mushroom",
     "name": "Crema de champiñones",
     "synonyms": [
-      "Soup, cream of mushroom"
+      "sopa cremosa de champiñones"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32702,7 +32697,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, French onion",
     "name": "Sopa de cebolla francesa",
     "synonyms": [
-      "Soup, French onion"
+      "sopa de cebolla estilo francés"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32748,7 +32743,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, cream of vegetable",
     "name": "Crema de verduras",
     "synonyms": [
-      "Soup, cream of vegetable"
+      "sopa cremosa de verduras"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32798,7 +32793,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, vegetable",
     "name": "Sopa de verduras",
     "synonyms": [
-      "Soup, vegetable"
+      "sopa de vegetales"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32840,7 +32835,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, minestrone",
     "name": "Sopa minestrone",
     "synonyms": [
-      "Soup, minestrone"
+      "sopa italiana minestrone"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32886,7 +32881,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soup, vegetable, with meat",
     "name": "Sopa de verduras con carne",
     "synonyms": [
-      "Soup, vegetable, with meat"
+      "sopa de vegetales con carne"
     ],
     "role": "veg",
     "category": "mixed",
@@ -32935,7 +32930,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, brewed",
     "name": "Café de grano preparado",
     "synonyms": [
-      "Coffee, brewed"
+      "café filtrado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -32989,7 +32984,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Turkish",
     "name": "Café turco",
     "synonyms": [
-      "Coffee, Turkish"
+      "café a la turca"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33031,7 +33026,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, espresso",
     "name": "Café espresso",
     "synonyms": [
-      "Coffee, espresso"
+      "café expreso"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33073,7 +33068,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, espresso, decaffeinated",
     "name": "Café espresso descafeinado",
     "synonyms": [
-      "Coffee, espresso, decaffeinated"
+      "café expreso descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33115,7 +33110,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, brewed, flavored",
     "name": "Café de grano saborizado",
     "synonyms": [
-      "Coffee, brewed, flavored"
+      "café de grano con sabor"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33169,7 +33164,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cuban",
     "name": "Café cubano",
     "synonyms": [
-      "Coffee, Cuban"
+      "café estilo cubano"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33211,7 +33206,6 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, macchiato",
     "name": "Café macchiato (cortado)",
     "synonyms": [
-      "cortado",
       "café cortado"
     ],
     "role": "carb",
@@ -33258,8 +33252,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, macchiato, sweetened",
     "name": "Café macchiato endulzado",
     "synonyms": [
-      "cortado",
-      "café cortado"
+      "café cortado endulzado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33305,7 +33298,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, cafe con leche",
     "name": "Café con leche",
     "synonyms": [
-      "Coffee, cafe con leche"
+      "café preparado con leche"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33351,7 +33344,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, cafe con leche, decaffeinated",
     "name": "Café con leche descafeinado",
     "synonyms": [
-      "Coffee, cafe con leche, decaffeinated"
+      "café descafeinado con leche"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33397,7 +33390,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte",
     "name": "Café latte",
     "synonyms": [
-      "Coffee, Latte"
+      "latte"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33455,7 +33448,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, nonfat",
     "name": "Café latte con leche descremada",
     "synonyms": [
-      "Coffee, Latte, nonfat"
+      "latte con leche descremada"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33513,7 +33506,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, with non-dairy milk",
     "name": "Café latte con bebida vegetal",
     "synonyms": [
-      "Coffee, Latte, with non-dairy milk"
+      "latte con bebida vegetal"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33567,7 +33560,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, flavored",
     "name": "Café latte saborizado",
     "synonyms": [
-      "Coffee, Latte, flavored"
+      "latte saborizado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33625,7 +33618,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, nonfat, flavored",
     "name": "Café latte descremado saborizado",
     "synonyms": [
-      "Coffee, Latte, nonfat, flavored"
+      "latte descremado saborizado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33683,7 +33676,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, decaffeinated",
     "name": "Café latte descafeinado",
     "synonyms": [
-      "Coffee, Latte, decaffeinated"
+      "latte descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33741,7 +33734,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Latte, decaffeinated, nonfat",
     "name": "Café latte descafeinado descremado",
     "synonyms": [
-      "Coffee, Latte, decaffeinated, nonfat"
+      "latte descafeinado descremado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33799,7 +33792,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cafe Mocha",
     "name": "Café moca",
     "synonyms": [
-      "Coffee, Cafe Mocha"
+      "café con chocolate tipo moca"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33857,7 +33850,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cafe Mocha, nonfat",
     "name": "Café moca con leche descremada",
     "synonyms": [
-      "Coffee, Cafe Mocha, nonfat"
+      "café con chocolate tipo moca con leche descremada"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33915,7 +33908,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cafe Mocha, with non-dairy milk",
     "name": "Café moca con bebida vegetal",
     "synonyms": [
-      "Coffee, Cafe Mocha, with non-dairy milk"
+      "café con chocolate tipo moca con bebida vegetal"
     ],
     "role": "carb",
     "category": "beverage",
@@ -33969,7 +33962,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cafe Mocha, decaffeinated",
     "name": "Café moca descafeinado",
     "synonyms": [
-      "Coffee, Cafe Mocha, decaffeinated"
+      "café con chocolate tipo moca descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34027,7 +34020,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Iced Coffee, brewed",
     "name": "Café de grano frío",
     "synonyms": [
-      "Iced Coffee, brewed"
+      "café filtrado frío"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34081,7 +34074,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Iced Coffee, brewed, decaffeinated",
     "name": "Café de grano frío descafeinado",
     "synonyms": [
-      "Iced Coffee, brewed, decaffeinated"
+      "café filtrado frío descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34135,7 +34128,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Iced Coffee, pre-lightened and pre-sweetened",
     "name": "Café frío con blanqueador y azúcar",
     "synonyms": [
-      "Iced Coffee, pre-lightened and pre-sweetened"
+      "café frío con crema para café y azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34189,7 +34182,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Latte",
     "name": "Café latte frío",
     "synonyms": [
-      "Coffee, Iced Latte"
+      "latte frío"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34247,7 +34240,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Latte, nonfat",
     "name": "Café latte frío descremado",
     "synonyms": [
-      "Coffee, Iced Latte, nonfat"
+      "latte frío descremado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34305,7 +34298,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Latte, with non-dairy milk",
     "name": "Café latte frío con bebida vegetal",
     "synonyms": [
-      "Coffee, Iced Latte, with non-dairy milk"
+      "latte frío con bebida vegetal"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34359,7 +34352,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Latte, flavored",
     "name": "Café latte frío saborizado",
     "synonyms": [
-      "Coffee, Iced Latte, flavored"
+      "latte frío saborizado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34417,7 +34410,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Cafe Mocha",
     "name": "Café moca frío",
     "synonyms": [
-      "Coffee, Iced Cafe Mocha"
+      "café con chocolate tipo moca frío"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34475,7 +34468,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Iced Cafe Mocha, nonfat",
     "name": "Café moca frío descremado",
     "synonyms": [
-      "Coffee, Iced Cafe Mocha, nonfat"
+      "café con chocolate tipo moca frío descremado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34533,7 +34526,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, instant, reconstituted",
     "name": "Café instantáneo preparado",
     "synonyms": [
-      "Coffee, instant, reconstituted"
+      "café soluble preparado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34575,7 +34568,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, brewed, decaffeinated",
     "name": "Café de grano descafeinado",
     "synonyms": [
-      "Coffee, brewed, decaffeinated"
+      "café filtrado descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34629,7 +34622,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, instant, decaffeinated, reconstituted",
     "name": "Café instantáneo descafeinado preparado",
     "synonyms": [
-      "Coffee, instant, decaffeinated, reconstituted"
+      "café soluble descafeinado preparado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34671,7 +34664,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, instant, pre-lightened and pre-sweetened with sugar, reconstituted",
     "name": "Café instantáneo preparado con blanqueador y azúcar",
     "synonyms": [
-      "Coffee, instant, pre-lightened and pre-sweetened with sugar, reconstituted"
+      "café soluble preparado con blanqueador y azúcar",
+      "café instantáneo preparado con crema para café y azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34713,7 +34707,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, instant, pre-sweetened with sugar, reconstituted",
     "name": "Café instantáneo preparado con azúcar",
     "synonyms": [
-      "Coffee, instant, pre-sweetened with sugar, reconstituted"
+      "café soluble preparado con azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34755,7 +34749,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, instant, pre-lightened and pre-sweetened with low calorie sweetener, reconstituted",
     "name": "Café instantáneo preparado con blanqueador y endulzante",
     "synonyms": [
-      "Coffee, instant, pre-lightened and pre-sweetened with low calorie sweetener, reconstituted"
+      "café soluble preparado con blanqueador y endulzante",
+      "café instantáneo preparado con crema para café y endulzante"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34797,7 +34792,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, pre-lightened",
     "name": "Café con blanqueador",
     "synonyms": [
-      "Coffee, pre-lightened"
+      "café con crema para café"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34839,7 +34834,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, pre-sweetened with sugar",
     "name": "Café con azúcar",
     "synonyms": [
-      "Coffee, pre-sweetened with sugar"
+      "café preparado con azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34881,7 +34876,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, pre-sweetened with low calorie sweetener",
     "name": "Café con endulzante",
     "synonyms": [
-      "Coffee, pre-sweetened with low calorie sweetener"
+      "café preparado con endulzante"
     ],
     "role": "carb",
     "category": "beverage",
@@ -34923,7 +34918,6 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cappuccino",
     "name": "Capuchino",
     "synonyms": [
-      "cappuccino",
       "café capuchino"
     ],
     "role": "carb",
@@ -34982,8 +34976,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cappuccino, nonfat",
     "name": "Capuchino con leche descremada",
     "synonyms": [
-      "cappuccino",
-      "café capuchino"
+      "café capuchino con leche descremada"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35041,8 +35034,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cappuccino, with non-dairy milk",
     "name": "Capuchino con bebida vegetal",
     "synonyms": [
-      "cappuccino",
-      "café capuchino"
+      "café capuchino con bebida vegetal"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35096,8 +35088,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, Cappuccino, decaffeinated",
     "name": "Capuchino descafeinado",
     "synonyms": [
-      "cappuccino",
-      "café capuchino"
+      "café capuchino descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35155,7 +35146,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Coffee, bottled/canned",
     "name": "Café envasado listo para beber",
     "synonyms": [
-      "Coffee, bottled/canned"
+      "café embotellado o en lata"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35197,7 +35188,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, leaf, black",
     "name": "Té negro preparado",
     "synonyms": [
-      "Tea, hot, leaf, black"
+      "infusión de té negro"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35251,7 +35242,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, leaf, black, decaffeinated",
     "name": "Té negro descafeinado",
     "synonyms": [
-      "Tea, hot, leaf, black, decaffeinated"
+      "infusión de té negro descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35305,7 +35296,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, leaf, green",
     "name": "Té verde preparado",
     "synonyms": [
-      "Tea, hot, leaf, green"
+      "infusión de té verde"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35359,7 +35350,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, leaf, green, decaffeinated",
     "name": "Té verde descafeinado",
     "synonyms": [
-      "Tea, hot, leaf, green, decaffeinated"
+      "infusión de té verde descafeinado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35413,7 +35404,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, leaf, oolong",
     "name": "Té oolong preparado",
     "synonyms": [
-      "Tea, hot, leaf, oolong"
+      "infusión de té oolong"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35467,7 +35458,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, herbal",
     "name": "Infusión de hierbas",
     "synonyms": [
-      "Tea, hot, herbal"
+      "agüita de hierbas"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35521,7 +35512,8 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, hibiscus",
     "name": "Infusión de hibisco",
     "synonyms": [
-      "Tea, hot, hibiscus"
+      "té de hibisco",
+      "agua de jamaica"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35575,7 +35567,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, chamomile",
     "name": "Infusión de manzanilla",
     "synonyms": [
-      "Tea, hot, chamomile"
+      "agüita de manzanilla"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35629,7 +35621,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, hot, with milk",
     "name": "Té con leche",
     "synonyms": [
-      "Tea, hot, with milk"
+      "té preparado con leche"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35687,7 +35679,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, ginger",
     "name": "Té de jengibre",
     "synonyms": [
-      "Tea, ginger"
+      "infusión de jengibre"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35741,7 +35733,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, bubble",
     "name": "Té con perlas de tapioca",
     "synonyms": [
-      "bubble tea",
+      "té de burbujas",
       "boba"
     ],
     "role": "carb",
@@ -35788,7 +35780,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, kombucha",
     "name": "Kombucha",
     "synonyms": [
-      "Tea, kombucha"
+      "té fermentado"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35834,7 +35826,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, iced, brewed, black, pre-sweetened with sugar",
     "name": "Té negro helado con azúcar",
     "synonyms": [
-      "Tea, iced, brewed, black, pre-sweetened with sugar"
+      "té negro frío con azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35888,7 +35880,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, iced, brewed, black, pre-sweetened with low calorie sweetener",
     "name": "Té negro helado con endulzante",
     "synonyms": [
-      "Tea, iced, brewed, black, pre-sweetened with low calorie sweetener"
+      "té negro frío con endulzante"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35942,7 +35934,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, iced, brewed, black, unsweetened",
     "name": "Té negro helado sin azúcar",
     "synonyms": [
-      "Tea, iced, brewed, black, unsweetened"
+      "té negro frío sin azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -35996,7 +35988,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, iced, brewed, green, pre-sweetened with sugar",
     "name": "Té verde helado con azúcar",
     "synonyms": [
-      "Tea, iced, brewed, green, pre-sweetened with sugar"
+      "té verde frío con azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36050,7 +36042,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Tea, iced, brewed, green, unsweetened",
     "name": "Té verde helado sin azúcar",
     "synonyms": [
-      "Tea, iced, brewed, green, unsweetened"
+      "té verde frío sin azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36104,7 +36096,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola",
     "name": "Bebida cola",
     "synonyms": [
-      "Soft drink, cola"
+      "gaseosa cola"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36158,7 +36150,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola, diet",
     "name": "Bebida cola sin azúcar",
     "synonyms": [
-      "Soft drink, cola, diet"
+      "gaseosa cola sin azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36212,7 +36204,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola, decaffeinated",
     "name": "Bebida cola sin cafeína",
     "synonyms": [
-      "Soft drink, cola, decaffeinated"
+      "gaseosa cola sin cafeína"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36266,7 +36258,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola, decaffeinated, diet",
     "name": "Bebida cola sin azúcar ni cafeína",
     "synonyms": [
-      "Soft drink, cola, decaffeinated, diet"
+      "gaseosa cola sin azúcar ni cafeína"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36320,7 +36312,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, fruit flavored, caffeine free",
     "name": "Bebida gaseosa de frutas sin cafeína",
     "synonyms": [
-      "Soft drink, fruit flavored, caffeine free"
+      "gaseosa de frutas sin cafeína"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36374,7 +36366,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, fruit flavored, diet, caffeine free",
     "name": "Bebida gaseosa de frutas sin azúcar ni cafeína",
     "synonyms": [
-      "Soft drink, fruit flavored, diet, caffeine free"
+      "gaseosa de frutas sin azúcar ni cafeína"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36428,7 +36420,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, ginger ale",
     "name": "Bebida ginger ale",
     "synonyms": [
-      "Soft drink, ginger ale"
+      "gaseosa de jengibre"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36482,7 +36474,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, ginger ale, diet",
     "name": "Bebida ginger ale sin azúcar",
     "synonyms": [
-      "Soft drink, ginger ale, diet"
+      "gaseosa de jengibre sin azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36536,7 +36528,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola, fruit or vanilla flavored",
     "name": "Bebida cola sabor fruta o vainilla",
     "synonyms": [
-      "Soft drink, cola, fruit or vanilla flavored"
+      "gaseosa cola sabor fruta o vainilla"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36590,7 +36582,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Soft drink, cola, fruit or vanilla flavored, diet",
     "name": "Bebida cola sabor fruta o vainilla sin azúcar",
     "synonyms": [
-      "Soft drink, cola, fruit or vanilla flavored, diet"
+      "gaseosa cola sabor fruta o vainilla sin azúcar"
     ],
     "role": "carb",
     "category": "beverage",
@@ -36824,7 +36816,7 @@ export const foodCatalog: CatalogFood[] = [
     "sourceName": "Lemonade, fruit juice drink, light",
     "name": "Limonada reducida en calorías",
     "synonyms": [
-      "Lemonade, fruit juice drink, light"
+      "limonada baja en calorías"
     ],
     "role": "carb",
     "category": "beverage",

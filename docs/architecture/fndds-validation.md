@@ -26,9 +26,10 @@ Base: `feat/website` (`dab9309`). Catálogo: `usda-sr-fndds-2021-2023-cl-5`.
 
 - `npm run check`: lint y typecheck de los workspaces pasan; **511 pruebas pasan,
   14 omitidas** por la configuración existente (integración requiere su entorno).
-- `python3 scripts/test_import_foods.py`: **21 pruebas pasan** con fixtures CSV/JSON
+- `python3 scripts/test_import_foods.py`: **24 pruebas pasan** con fixtures CSV/JSON
   sintéticos, incluyendo hash, descripción, dataset, período, duplicados, unidades,
   nutrientes faltantes, porciones, conversiones y salida estable.
+- Sinónimos: [generación, política y muestra aleatoria antes/después](fndds-synonyms.md).
 - `python3 scripts/check-food-catalog.py`: descarga y verifica ambos ZIP oficiales;
   `--check` confirma **867 alimentos, 0 excluidos**, sin cambiar archivos.
   CI ejecuta esta comprobación junto con sus verificaciones habituales.

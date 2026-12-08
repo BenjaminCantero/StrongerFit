@@ -213,6 +213,44 @@ class FnddsImportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'SHA-256'):
             self.run_import()
 
+    def test_rejects_malformed_or_duplicate_synonyms(self):
+        for aliases in [[], [''], ['  '], [None], ['pan con de queso'], ['sopa de de pollo'],
+                        ['burrito de frijols'], ['pan con queso queso'], ['sopa sopa de pollo'],
+                        ['café con leche'], ['Coffee, cafe con leche'],
+                        ['café preparado con leche', ' CAFÉ preparado con leche '],
+                        ['café preparado con leche', 'cafe preparado con leche']]:
+            with self.subTest(aliases=aliases):
+                self.mapping[0]['synonyms'] = aliases
+                with self.assertRaisesRegex(ValueError, 'synonym'):
+                    self.run_import()
+
+    def test_spanish_synonym_generator_preserves_phrases_and_agreement(self):
+        from fndds_synonyms import synonyms_for
+        examples = {
+            'Sándwich de queso': 'pan con queso',
+            'Sándwich de jamón en pan blanco': 'pan con jamón en pan blanco',
+            'Sándwich de albóndigas': 'pan con albóndigas',
+            'Burrito de cerdo, porotos, arroz y queso': 'burrito de cerdo, frijoles, arroz y queso',
+            'Panqueques simples': 'tortitas simples',
+            'Fideos integrales con queso': 'pasta integral con queso',
+            'Helado de vainilla': 'helado sabor vainilla',
+            'Sopa de wantán': 'sopa wantan',
+            'Hamburguesa en pan': 'burger en pan',
+            'Sándwich de helado de vainilla': 'galletas rellenas de helado de vainilla',
+        }
+        for name, alias in examples.items():
+            with self.subTest(name=name):
+                self.assertIn(alias, synonyms_for(name))
+        with self.assertRaisesRegex(ValueError, 'synonyms required'):
+            synonyms_for('Plato sin alternativa revisada')
+
+    def test_all_curated_synonyms_are_valid_and_reproducible(self):
+        from fndds_synonyms import synonyms_for, validate_synonyms
+        for row in json.loads((module.DATA / 'fndds-mapping.json').read_text()):
+            with self.subTest(food=row['id']):
+                validate_synonyms(row['name'], row['sourceName'], row['synonyms'])
+                self.assertEqual(row['synonyms'], synonyms_for(row['name']))
+
     def test_rejects_changed_identity_dataset_or_version(self):
         for key, value in [('description', 'Other food'), ('dataType', 'SR Legacy'), ('endDate', '12/31/2020')]:
             previous = self.food[key]
