@@ -63,6 +63,15 @@ describe('envío de sesión', () => {
       { exercise_id: 'plank', exercise_position: 1, set_number: 1, weight_kg: null, reps: null, duration_seconds: 40, completed: true, kind: 'work', reserve: null, estimated: false },
     ]);
   });
+
+  it('agrupa la energía cuando un ejercicio aparece en más de una posición', () => {
+    const state = finished({ exercises: [
+      finished().exercises[0]!,
+      { ...finished().exercises[0]!, id: 'repeated' },
+    ] });
+    const payload = sessionPayload(state, { clientId: 'c1', planId: 'p1', dayId: 'd1', finishedAt: new Date('2026-11-26T15:30:00Z') });
+    expect(payload.energy).toEqual([{ exercise_id: 'goblet-squat', met: 5, estimated_seconds: 288 }]);
+  });
 });
 
 const session = (id: string, finishedAt: string, sets: Partial<Tables['performed_sets']['Row']>[]): SessionWithSets => ({

@@ -735,6 +735,14 @@ export const techniqueById: Record<string, string[]> = {
     'Exhala al empujar, haz una pausa arriba y baja en tres segundos.',
     'Evita bloquear las rodillas o rebotar abajo.',
   ],
+  'walk-brisk': ['Mantén el torso erguido y mira al frente.', 'Camina a un ritmo vivo con pasos cómodos.', 'Mueve los brazos de forma natural y respira de manera continua.'],
+  'run-easy': ['Empieza con un ritmo que puedas sostener.', 'Aterriza suave debajo del cuerpo, sin alargar de más la zancada.', 'Mantén la respiración continua y baja el ritmo si aparece dolor.'],
+  'run-moderate': ['Calienta antes de aumentar el ritmo.', 'Mantén hombros relajados y zancadas cortas y ágiles.', 'Reduce el ritmo si pierdes el control de la respiración.'],
+  'stationary-bike': ['Ajusta el sillín para que la rodilla quede levemente flexionada abajo.', 'Pedalea con una cadencia constante y el torso relajado.', 'Aumenta la resistencia gradualmente, sin dolor de rodilla.'],
+  'outdoor-bike': ['Usa casco y revisa el trayecto antes de salir.', 'Mantén una cadencia cómoda y las manos firmes en el manillar.', 'Anticipa frenadas y reduce el esfuerzo en bajadas o tráfico.'],
+  elliptical: ['Apoya el pie completo sobre los pedales.', 'Mantén el torso erguido y activa suavemente el abdomen.', 'Ajusta la resistencia gradualmente y respira de forma continua.'],
+  'rowing-ergometer': ['Empuja primero con las piernas, luego inclina el torso y tira con los brazos.', 'Vuelve en orden inverso y no encorves la espalda.', 'Mantén un ritmo uniforme y reduce la carga si hay dolor lumbar.'],
+  'jump-rope': ['Salta bajo sobre la punta de los pies.', 'Gira la cuerda con las muñecas, no con los hombros.', 'Aterriza suave con las rodillas relajadas.'],
 };
 
 // Devuelve las indicaciones del ejercicio, o una lista vacía si no existen.

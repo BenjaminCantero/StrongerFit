@@ -23,6 +23,7 @@ import { useTrainingSession } from './useTrainingSession';
 import { isUuid, newClientId } from '../../lib/data/ids';
 import { useTimerAlert } from './timerAlerts';
 import { pauseTimer, type TimerRun, type TimerSpec } from './domain/timers';
+import { distributeSessionEnergy, exerciseById } from '@strongerfit/training-engine';
 
 type SessionRecord = NonNullable<ReturnType<typeof sessionRecord>>;
 type Props = {
@@ -38,6 +39,7 @@ type Props = {
   onLoadDecision?: (decision: OverloadDecision) => void;
   timerPresets?: Record<string, TimerSpec>;
   onTimerPreset?: (exerciseId: string, restSeconds: number, spec: TimerSpec) => void;
+  weightKg?: number | null;
 };
 
 export function TrainingScreen({ template, ...actions }: Props) {
@@ -54,7 +56,7 @@ export function TrainingScreen({ template, ...actions }: Props) {
   return <TrainingSession template={template} {...actions} />;
 }
 
-function TrainingSession({ template, sample = false, restored, onPersist, onExit, onViewHistory, onRecord, previous, zones = [], onLoadDecision, timerPresets, onTimerPreset }: Props & { template: SessionTemplate }) {
+function TrainingSession({ template, sample = false, restored, onPersist, onExit, onViewHistory, onRecord, previous, zones = [], onLoadDecision, timerPresets, onTimerPreset, weightKg }: Props & { template: SessionTemplate }) {
   // Historial previo a esta sesión: los récords se comparan contra él, no contra la sesión recién registrada.
   const [before] = useState(() => previous ?? []);
   const { state, exercise, elapsedSeconds, restSeconds, send } = useTrainingSession(template, restored?.state);
@@ -65,6 +67,13 @@ function TrainingSession({ template, sample = false, restored, onPersist, onExit
   const paused = state.status === 'paused';
   const next = state.exercises[state.exerciseIndex + 1];
   const summary = sessionSummary(state);
+  const energy = weightKg ? distributeSessionEnergy(state.exercises.flatMap((exercise) => {
+    const catalog = exercise.exerciseId ? exerciseById(exercise.exerciseId) : undefined;
+    if (!catalog) return [];
+    return [{ exerciseId: catalog.id, met: catalog.met, restSeconds: exercise.restSeconds, tempo: exercise.tempo,
+      sets: exercise.sets.filter((set) => set.completed).map((set) => ({ reps: exercise.measure === 'duration' ? null : set.reps,
+        durationSeconds: exercise.measure === 'duration' ? set.reps : null, kind: set.calibration ? 'calibration' as const : 'work' as const })) }];
+  }), weightKg, elapsedSeconds) : [];
 
   function togglePause() {
     const now = Date.now();
@@ -103,6 +112,7 @@ function TrainingSession({ template, sample = false, restored, onPersist, onExit
       records={newRecords(before, sessionLogs(state)).map((record) => ({
         ...record, name: state.exercises.find((item) => item.exerciseId === record.exerciseId)?.name ?? record.exerciseId }))}
       suggestions={overloadSuggestions(state, zones)}
+      energy={energy.map((item) => ({ ...item, name: state.exercises.find((exercise) => exercise.exerciseId === item.exerciseId)?.name ?? item.exerciseId }))}
       onLoadDecision={onLoadDecision}
       onGoHome={onExit}
       onViewHistory={onViewHistory}

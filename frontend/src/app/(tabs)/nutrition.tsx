@@ -12,6 +12,7 @@ import { hasSeenWelcome, markWelcomeSeen } from '../../features/nutrition/welcom
 import { DiaryWriteError } from '../../features/nutrition/components/DiaryWriteError';
 import { usePreviewMode } from '../../features/dev/previewMode';
 import { useProfile } from '../../features/profile/useProfile';
+import { useTrainingBurnedKcal } from '../../features/training/useTraining';
 
 export default function NutritionRoute() {
   const router = useRouter();
@@ -23,6 +24,7 @@ export default function NutritionRoute() {
   const { profile } = useProfile(empty);
   const todayPlan = profile.mealPlan?.days[weekdayIndex(todayDateKey())];
   const showSamples = previewMode && !empty;
+  const burned = useTrainingBurnedKcal(diary.selectedDate);
   const [welcomeOpen, setWelcomeOpen] = useState(false);
   // Se activa si el usuario abre la bienvenida a mano: la lectura pendiente ya no debe abrirla.
   const manual = useRef(false);
@@ -52,6 +54,7 @@ export default function NutritionRoute() {
   }
   return <>
   <NutritionScreen date={diary.selectedDate} entries={empty ? [] : entriesForDate(diary)} targets={empty ? null : diary.targets}
+    burnedKcal={empty ? 0 : burned.data ?? 0}
     isPreview={showSamples} addSheetOpen={addSheetOpen} onAddSheetChange={setAddSheetOpen}
     onShowWelcome={() => { manual.current = true; setWelcomeOpen(true); }} onAdd={add} onEdit={edit}
     writeNotice={<DiaryWriteError />}

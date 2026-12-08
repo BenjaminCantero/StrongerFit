@@ -226,6 +226,26 @@ export const figures: Record<Pattern, { floor?: number[]; from: Stroke[]; to: St
       line(9, 23, 12, 20, 15, 23),
     ],
   },
+  // Cardio: zancada ligera en marcha continua.
+  cardio: {
+    floor: [6, 42, 42, 42],
+    from: [
+      head(22, 8),
+      line(22, 12, 22, 25),
+      line(22, 25, 29, 34, 34, 41),
+      line(22, 25, 16, 34, 12, 41),
+      line(21, 15, 15, 23),
+      line(23, 15, 30, 20),
+    ],
+    to: [
+      head(26, 8),
+      line(26, 12, 26, 25),
+      line(26, 25, 20, 34, 16, 41),
+      line(26, 25, 32, 34, 38, 41),
+      line(25, 15, 19, 20),
+      line(27, 15, 34, 23),
+    ],
+  },
 };
 
 export function interpolateStrokes(from: Stroke[], to: Stroke[], progress: number): Stroke[] {

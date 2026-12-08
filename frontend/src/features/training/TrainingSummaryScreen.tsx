@@ -27,16 +27,23 @@ type Props = {
   recorded: boolean;
   records: { exerciseId: string; name: string; top: { weightKg: number; reps: number }; before: { weightKg: number; reps: number } }[];
   suggestions?: OverloadSuggestion[];
+  energy?: { exerciseId: string; name: string; kcal: number }[];
   onLoadDecision?: (decision: OverloadDecision) => void;
   onGoHome: () => void;
   onViewHistory: () => void;
 };
+type EnergyItem = NonNullable<Props['energy']>[number];
 
-export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records, suggestions = [], onLoadDecision, onGoHome, onViewHistory }: Props) {
+export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records, suggestions = [], energy = [], onLoadDecision, onGoHome, onViewHistory }: Props) {
   const allSets = state.exercises.flatMap((ex) => ex.sets);
   const completedSets = allSets.filter((s) => s.completed);
   const totalVolumeKg = completedSets.reduce((sum, s) => sum + s.weightKg * s.reps, 0);
   const exercisesDone = state.exercises.filter((ex) => ex.sets.some((s) => s.completed));
+  const energyByExercise = Array.from(energy.reduce((items, item) => {
+    const current = items.get(item.exerciseId);
+    items.set(item.exerciseId, current ? { ...current, kcal: current.kcal + item.kcal } : item);
+    return items;
+  }, new Map<string, EnergyItem>()).values());
 
   return (
     <SafeAreaView style={styles.safeArea} edges={['left', 'right', 'bottom']}>
@@ -87,6 +94,15 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
               </View>
             </View>
           </Card>
+
+          {energyByExercise.length > 0 && <Card tone="low" accessibilityLabel="Calorías quemadas estimadas">
+            <AppText variant="header">Energía quemada estimada</AppText>
+            <AppText variant="metric" tone="brand">{energyByExercise.reduce((sum, item) => sum + item.kcal, 0)} kcal</AppText>
+            <AppText variant="caption" tone="muted">Estimado con tu peso registrado y la intensidad del ejercicio.</AppText>
+            {energyByExercise.map((item) => <View key={item.exerciseId} style={styles.energyRow}>
+              <AppText variant="caption">{item.name}</AppText><AppText variant="caption" tone="muted">{item.kcal} kcal estimadas</AppText>
+            </View>)}
+          </Card>}
 
           {records.length > 0 && (
             <View style={styles.records} accessibilityLiveRegion="polite">
@@ -235,6 +251,7 @@ const styles = StyleSheet.create({
 
   // Section
   section: { gap: spacing.md },
+  energyRow: { flexDirection: 'row', justifyContent: 'space-between', gap: spacing.sm },
   sectionHeader: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.xs },
 
   // Exercise row

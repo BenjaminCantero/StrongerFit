@@ -24,6 +24,7 @@ export type HomeOverview = {
   } | null;
   nutrition: {
     consumedKcal: number;
+    burnedKcal?: number;
     targetKcal: number;
     macros: MacroSummary[];
   } | null;

@@ -16,7 +16,7 @@ const nutrients = [
   { key: 'fat', name: 'Grasas', color: colors.muted },
 ] as const;
 
-export function DiaryBalance({ consumed, targets, onAdjust }: { consumed: Nutrients; targets: Nutrients | null; onAdjust: () => void }) {
+export function DiaryBalance({ consumed, targets, burnedKcal = 0, onAdjust }: { consumed: Nutrients; targets: Nutrients | null; burnedKcal?: number; onAdjust: () => void }) {
   const { width, fontScale } = useWindowDimensions();
   const stacked = width < 360 || fontScale > 1.2;
   const percent = targets && targets.kcal > 0 ? Math.round(consumed.kcal / targets.kcal * 100) : null;
@@ -45,6 +45,8 @@ export function DiaryBalance({ consumed, targets, onAdjust }: { consumed: Nutrie
         <View style={styles.legend}>
           <AppText variant="caption" tone="muted">Consumidas: {formatKcal(consumed.kcal)} kcal</AppText>
           {remaining !== null && <AppText variant="caption" tone="muted">{remaining >= 0 ? 'Restantes' : 'Sobre la meta'}: {formatKcal(Math.abs(remaining))} kcal</AppText>}
+          <AppText variant="caption" tone="muted">Quemado entrenando (estimado): {formatKcal(burnedKcal)} kcal</AppText>
+          <AppText variant="caption" tone="muted">Balance neto: {formatKcal(consumed.kcal - burnedKcal)} kcal</AppText>
         </View>
       </View>
       <View style={[styles.nutrients, stacked && styles.stacked]}>

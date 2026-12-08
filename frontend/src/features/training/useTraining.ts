@@ -4,7 +4,7 @@ import { useContext } from 'react';
 import { userKey } from '../../lib/data/keys';
 import { SessionContext } from '../account/SessionContext';
 import type { OverloadDecision } from './components/OverloadSuggestions';
-import { fetchActivePlan, fetchTimerPresets, fetchTrainingHistory, recordLoadDecision, saveTimerPreset, saveWorkoutPlan,
+import { fetchActivePlan, fetchTimerPresets, fetchTrainingBurnedKcal, fetchTrainingHistory, recordLoadDecision, saveTimerPreset, saveWorkoutPlan,
   updatePlanExercise } from './data/training.repository';
 import type { TimerSpec } from './domain/timers';
 
@@ -18,6 +18,7 @@ function useTrainingQuery<T>(part: string, queryFn: () => Promise<T>) {
 export const useActivePlan = () => useTrainingQuery('plan', fetchActivePlan);
 export const useTrainingHistory = () => useTrainingQuery('history', fetchTrainingHistory);
 export const useTimerPresets = () => useTrainingQuery('timers', fetchTimerPresets);
+export const useTrainingBurnedKcal = (date: string) => useTrainingQuery(`energy-${date}`, () => fetchTrainingBurnedKcal(date));
 
 function useTrainingMutation<T, R>(write: (input: T) => Promise<R>) {
   const { userId } = useContext(SessionContext);
