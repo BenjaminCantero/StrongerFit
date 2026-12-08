@@ -1,4 +1,4 @@
-import type { FoodPortion, FoodProvenance } from '@strongerfit/nutrition-engine';
+import type { FoodPortion, FoodProvenance, FoodRole } from '@strongerfit/nutrition-engine';
 
 export type Nutrients = { kcal: number; protein: number; carbs: number; fat: number };
 export type MealId = 'breakfast' | 'lunch' | 'snack' | 'dinner';
@@ -15,6 +15,7 @@ export type Food = {
   portions?: readonly FoodPortion[];
   provenance?: FoodProvenance;
   verified?: boolean;
+  role?: FoodRole;
 };
 export type FoodDraft = {
   foodId: string;
@@ -72,6 +73,28 @@ export function initialFoodChoices(foods: readonly Food[], entries: readonly { d
   }
   return recent.size ? { label: 'Recientes', foods: [...recent.values()].slice(0, 8) }
     : { label: 'Sugeridos', foods: foods.slice(0, 8) };
+}
+
+
+export const foodCategories = [
+  { id: 'protein', label: 'Proteínas' }, { id: 'dairy', label: 'Lácteos' },
+  { id: 'carb', label: 'Cereales y panes' }, { id: 'veg', label: 'Verduras' },
+  { id: 'fruit', label: 'Frutas' }, { id: 'fat', label: 'Grasas y frutos secos' },
+  { id: 'other', label: 'Otros' },
+] as const;
+export type FoodCategory = typeof foodCategories[number]['id'];
+export const foodCategory = (food: Food): FoodCategory => food.role ?? 'other';
+export const foodsInCategory = (foods: readonly Food[], category: FoodCategory): Food[] => foods.filter((food) => foodCategory(food) === category);
+
+export function frequentFoods(foods: readonly Food[], entries: readonly { items: FoodEntry['items'] }[], limit = 8, excludedIds: readonly string[] = []): Food[] {
+  const counts = new Map<string, number>();
+  const excluded = new Set(excludedIds);
+  for (const entry of entries) for (const item of entry.items) counts.set(item.foodId, (counts.get(item.foodId) ?? 0) + 1);
+  return foods.filter((food) => (counts.get(food.id) ?? 0) >= 2 && !excluded.has(food.id)).sort((a, b) => counts.get(b.id)! - counts.get(a.id)! || a.name.localeCompare(b.name, 'es')).slice(0, limit);
+}
+
+export function quickFoodEntry(food: Food, meal: MealId): FoodEntry | null {
+  return foodEntryReducer(createFoodEntry([food], { meal }), { type: 'confirm' }).lastEntry;
 }
 
 export function resultCountLabel(count: number): string {

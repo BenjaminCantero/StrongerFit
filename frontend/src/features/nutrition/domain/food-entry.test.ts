@@ -173,3 +173,45 @@ describe('alimentos iniciales', () => {
     expect(initialFoodChoices(foodsCatalog, [])).toEqual({ label: 'Sugeridos', foods: foodsCatalog.slice(0, 8) });
   });
 });
+
+describe('exploración y agregado rápido', () => {
+  it('filtra por el grupo del catálogo y deja los alimentos sin grupo en otros', async () => {
+    const { foodsInCategory } = await import('./food-entry');
+    const foods = [{ ...foodsCatalog[0]!, role: 'protein' as const }, { ...foodsCatalog[1]!, role: 'fruit' as const }, { ...foodsCatalog[2]!, role: undefined }];
+    expect(foodsInCategory(foods, 'fruit').map((food) => food.id)).toEqual([foods[1]!.id]);
+    expect(foodsInCategory(foods, 'other').map((food) => food.id)).toEqual([foods[2]!.id]);
+  });
+  it('ordena por frecuencia, incluye acompañamientos y omite alimentos ajenos al catálogo', async () => {
+    const { frequentFoods } = await import('./food-entry');
+    const item = (foodId: string) => ({ foodId, name: '', grams: 1, nutrients: { kcal: 0, protein: 0, carbs: 0, fat: 0 } });
+    expect(frequentFoods(foodsCatalog, [{ items: [item('chicken'), item('bread')] }, { items: [item('bread'), item('missing')] }]).map((food) => food.id)).toEqual(['bread']);
+  });
+  it('no ofrece frecuentes con un solo registro ni cuando todos ya aparecen en recientes', async () => {
+    const { frequentFoods } = await import('./food-entry');
+    const item = { foodId: 'bread', name: '', grams: 100, nutrients: { kcal: 0, protein: 0, carbs: 0, fat: 0 } };
+    const entry = { date: '2026-12-02', items: [item] };
+    expect(frequentFoods(foodsCatalog, [entry])).toEqual([]);
+    const entries = [entry, entry];
+    const recentIds = initialFoodChoices(foodsCatalog, entries).foods.map((food) => food.id);
+    expect(frequentFoods(foodsCatalog, entries, 8, recentIds)).toEqual([]);
+  });
+  it('conserva frecuentes repetidos fuera de los ocho recientes y excluye antes de limitar', async () => {
+    const { frequentFoods } = await import('./food-entry');
+    const foods = Array.from({ length: 11 }, (_, index) => ({ ...foodsCatalog[0]!, id: `food-${index}`, name: `Alimento ${index}` }));
+    const entry = (food: typeof foods[number], date: string) => ({ date, items: [{ foodId: food.id, name: food.name, grams: 100, nutrients: food.per100g }] });
+    const entries = [
+      ...foods.slice(0, 2).flatMap((food) => [entry(food, '2026-12-01'), entry(food, '2026-12-01')]),
+      ...foods.slice(2).map((food) => entry(food, '2026-12-02')),
+      entry(foods[10]!, '2026-12-02'),
+    ];
+    const recentIds = initialFoodChoices(foods, entries).foods.map((food) => food.id);
+    expect(recentIds).toHaveLength(8);
+    expect(frequentFoods(foods, entries, 1, recentIds).map((food) => food.id)).toEqual(['food-0']);
+    expect(frequentFoods(foods, entries, 8, recentIds).map((food) => food.id)).toEqual(['food-0', 'food-1']);
+  });
+  it('crea la entrada de la comida elegida con la porción predeterminada y sus nutrientes', async () => {
+    const { quickFoodEntry } = await import('./food-entry');
+    const food = foodsCatalog[0]!;
+    expect(quickFoodEntry(food, 'dinner')).toMatchObject({ meal: 'dinner', items: [{ foodId: food.id, grams: food.defaultGrams, unit: 'g' }], nutrients: { kcal: food.per100g.kcal * food.defaultGrams / 100 } });
+  });
+});
