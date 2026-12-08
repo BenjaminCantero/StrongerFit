@@ -4,13 +4,15 @@ import { useDeferredValue, useState } from 'react';
 import { Keyboard, StyleSheet, TextInput, View } from 'react-native';
 import { AppText } from '../../../components/ui/AppText';
 import { colors, fontFamily, layout, radius, spacing } from '../../../theme';
-import { resultCountLabel, searchFoods, type Food } from '../domain/food-entry';
+import { initialFoodChoices, resultCountLabel, searchFoods, type Food, type FoodEntry } from '../domain/food-entry';
 
-export function FoodSearch({ foods, onSelect }: { foods: readonly Food[]; onSelect: (id: string) => void }) {
+export function FoodSearch({ foods, entries, onSelect }: { foods: readonly Food[]; entries: readonly { date: string; items: FoodEntry['items'] }[]; onSelect: (id: string) => void }) {
   const [query, setQuery] = useState('');
   // Resultados con valor diferido: teclear no espera al ranking. Tope de 30 (la pantalla ya es un ScrollView).
   const deferredQuery = useDeferredValue(query);
-  const results = searchFoods(foods, deferredQuery, 30);
+  const choices = initialFoodChoices(foods, entries);
+  const searching = query.trim().length > 0;
+  const results = searching ? searchFoods(foods, deferredQuery, 30) : choices.foods;
   return (
     <View style={styles.container}>
       <View style={styles.search}>
@@ -22,8 +24,8 @@ export function FoodSearch({ foods, onSelect }: { foods: readonly Food[]; onSele
           <Ionicons name="close" size={20} color={colors.muted} />
         </AppPressable>
       </View>
-      {query.trim().length > 0 && <View style={styles.results}>
-        <AppText variant="caption" tone="muted">{resultCountLabel(results.length)}</AppText>
+      <View style={styles.results}>
+        <AppText variant="caption" tone="muted">{searching ? resultCountLabel(results.length) : choices.label}</AppText>
         {results.length ? results.map((food) => (
           <AppPressable key={food.id} accessibilityRole="button" accessibilityLabel={`Seleccionar ${food.name}`}
             onPress={() => { onSelect(food.id); Keyboard.dismiss(); }} style={styles.result}>
@@ -31,7 +33,7 @@ export function FoodSearch({ foods, onSelect }: { foods: readonly Food[]; onSele
             <Ionicons name="chevron-forward" size={18} color={colors.brand} />
           </AppPressable>
         )) : <AppText tone="muted">No encontramos alimentos. Prueba con pollo, palta o marraqueta.</AppText>}
-      </View>}
+      </View>
     </View>
   );
 }

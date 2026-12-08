@@ -42,7 +42,7 @@ export default function FoodEntryRoute() {
 
   return <>
     <Stack.Screen options={{ title: existing ? 'Editar registro' : 'Registro de alimento' }} />
-    <FoodRegistrationScreen foods={foods}
+    <FoodRegistrationScreen foods={foods} entries={diary.entries}
       initial={{ meal: isMealId(params.meal) ? params.meal : mealForTime(new Date()), entry: existing }} onExit={exit} onSave={save} />
   </>;
 }

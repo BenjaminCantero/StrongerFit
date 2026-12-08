@@ -5,7 +5,8 @@ import { AppText } from '../../../components/ui/AppText';
 import { Card } from '../../../components/ui/Card';
 import { colors, fontFamily, layout, radius, spacing } from '../../../theme';
 import type { Food, FoodDraft, QuantityMode } from '../domain/food-entry';
-import { formatGrams } from '../presentation';
+import { nutrientsForGrams } from '../domain/food-entry';
+import { formatGrams, formatKcal } from '../presentation';
 
 type Props = {
   food: Food; draft: FoodDraft;
@@ -44,6 +45,10 @@ export function QuantityCard({ food, draft, onMode, onQuantity, onAdjust, onPort
         <AppText variant="label" tone="brand">{draft.mode === 'grams' ? 'g' : 'porciones'}</AppText>
         <AppPressable accessibilityRole="button" accessibilityLabel="Aumentar cantidad" onPress={() => onAdjust(draft.mode === 'grams' ? 10 : food.servingGrams)} style={styles.step}><AppText variant="heading">+</AppText></AppPressable>
       </View>
+      {draft.grams !== null && draft.grams > 0 && <View style={styles.energy}>
+        <AppText variant="metric" tone="brand">{formatKcal(nutrientsForGrams(food, draft.grams).kcal)} kcal</AppText>
+        <AppText variant="caption" tone="muted">para {formatGrams(draft.grams)} g</AppText>
+      </View>}
       <AppText variant="caption" tone="muted" style={styles.center}>
         {draft.grams !== null && draft.grams > 0 ? `Equivale a ${formatGrams(draft.grams)} g` : 'Usa una cantidad mayor que 0, con hasta 6 decimales.'}
       </AppText>
@@ -73,6 +78,7 @@ const styles = StyleSheet.create({
   amount: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'center', gap: spacing.sm },
   input: { width: 100, minHeight: 60, fontFamily: fontFamily.heading, fontSize: 32, color: colors.ink, textAlign: 'right', paddingVertical: spacing.sm },
   longInput: { fontSize: 30 },
+  energy: { alignItems: 'center' },
   portions: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
   chip: { minHeight: layout.touchTarget, justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.sm, backgroundColor: colors.surfaceLow },
   step: { minWidth: layout.touchTarget, minHeight: layout.touchTarget, alignItems: 'center', justifyContent: 'center', borderRadius: radius.sm, backgroundColor: colors.surfaceLow },

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { foodsCatalog } from '../data/foods.catalog';
-import { canConfirm, createFoodEntry, draftTotals, foodEntryReducer, nutrientsForGrams, parseGrams, searchFoods,
+import { canConfirm, createFoodEntry, draftTotals, foodEntryReducer, initialFoodChoices, nutrientsForGrams, parseGrams, searchFoods,
   type FoodEntryState } from './food-entry';
 
 const initial = () => createFoodEntry(foodsCatalog);
@@ -62,6 +62,8 @@ describe('cantidad y nutrientes', () => {
   it('acepta decimales locales y rechaza entradas vacías, negativas o no finitas', () => {
     expect(parseGrams('1,5', 'portions', 120)).toBe(180);
     expect(parseGrams('1.5', 'portions', 120)).toBe(180);
+    const portions = foodEntryReducer(initial(), { type: 'set-mode', mode: 'portions' });
+    expect(foodEntryReducer(portions, { type: 'set-quantity', value: '1,5' }).draft).toMatchObject({ quantity: '1,5', grams: 180 });
     for (const value of ['', '-1', 'NaN', 'Infinity', '2e3', '1,2,3', '1,1234567']) {
       const state = foodEntryReducer(initial(), { type: 'set-quantity', value });
       expect(state.draft.grams).toBeNull();
@@ -150,5 +152,24 @@ describe('registro por hora y presentación', () => {
     expect(draftTotals(state).kcal).toBeCloseTo(foodsCatalog[0]!.per100g.kcal / 2);
     state = foodEntryReducer(state, { type: 'set-quantity', value: '0' });
     expect(canConfirm(state)).toBe(false);
+  });
+});
+
+
+describe('alimentos iniciales', () => {
+  it('muestra alimentos únicos del catálogo, ordenados por fecha y registro más reciente', () => {
+    const item = (foodId: string) => ({ foodId, name: '', grams: 100, nutrients: { kcal: 0, protein: 0, carbs: 0, fat: 0 } });
+    const entries = [
+      { date: '2026-12-01', items: [item('chicken'), item('bread')] },
+      { date: '2026-12-02', items: [item('avocado'), item('missing')] },
+      { date: '2026-12-02', items: [item('bread'), item('chicken')] },
+    ];
+    const choices = initialFoodChoices(foodsCatalog, entries);
+    expect(choices.label).toBe('Recientes');
+    expect(choices.foods.map((food) => food.id)).toEqual(['bread', 'chicken', 'avocado']);
+  });
+
+  it('sugiere hasta ocho alimentos si no hay registros del catálogo', () => {
+    expect(initialFoodChoices(foodsCatalog, [])).toEqual({ label: 'Sugeridos', foods: foodsCatalog.slice(0, 8) });
   });
 });

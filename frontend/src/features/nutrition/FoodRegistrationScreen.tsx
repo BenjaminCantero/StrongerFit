@@ -16,11 +16,12 @@ import { MealSelector } from './components/MealSelector';
 import { NutrientBreakdown } from './components/NutrientBreakdown';
 import { QuantityCard } from './components/QuantityCard';
 import { canConfirm, type Food, type FoodEntry, type InitialFoodDraft } from './domain/food-entry';
+import type { DiaryEntry } from './domain/diary';
 import { useFoodEntry } from './useFoodEntry';
 
-type Props = { foods: readonly Food[]; initial?: InitialFoodDraft; onExit: () => void; onSave: (entry: FoodEntry) => void };
+type Props = { foods: readonly Food[]; entries: readonly DiaryEntry[]; initial?: InitialFoodDraft; onExit: () => void; onSave: (entry: FoodEntry) => void };
 
-export function FoodRegistrationScreen({ foods, initial, onExit, onSave }: Props) {
+export function FoodRegistrationScreen({ foods, entries, initial, onExit, onSave }: Props) {
   if (!foods.length) return (
     <Screen title="Alimentación" safeBottom>
       <Card>
@@ -30,10 +31,10 @@ export function FoodRegistrationScreen({ foods, initial, onExit, onSave }: Props
       </Card>
     </Screen>
   );
-  return <FoodEntryPanel foods={foods} initial={initial} onExit={onExit} onSave={onSave} />;
+  return <FoodEntryPanel foods={foods} entries={entries} initial={initial} onExit={onExit} onSave={onSave} />;
 }
 
-function FoodEntryPanel({ foods, initial, onExit, onSave }: Props) {
+function FoodEntryPanel({ foods, entries, initial, onExit, onSave }: Props) {
   const { state, food, totals, suggestions, send, confirm } = useFoodEntry(foods, initial);
   const { draft } = state;
   const preview = usePreviewMode();
@@ -44,7 +45,7 @@ function FoodEntryPanel({ foods, initial, onExit, onSave }: Props) {
     <View style={styles.screen}>
       <Screen>
         {preview && <PreviewNotice>Vista previa · Catálogo de ejemplo</PreviewNotice>}
-        {!showDetail ? <FoodSearch foods={foods} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
+        {!showDetail ? <FoodSearch foods={foods} entries={entries} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
           <AppPressable accessibilityRole="button" onPress={() => setShowDetail(false)}><AppText variant="label" tone="brand">Buscar otro alimento</AppText></AppPressable>
           <FoodSummary food={food} />
           <QuantityCard food={food} draft={draft} onMode={(mode) => send({ type: 'set-mode', mode })}
