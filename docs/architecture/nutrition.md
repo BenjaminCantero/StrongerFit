@@ -370,13 +370,16 @@ presupuesto entre réplicas sin agregar Redis ni depender de memoria efímera:
   usuarios ni datos de salud. TTL de 90 días para productos completos y un día
   para ausentes o incompletos. La expiración es lógica: la siguiente consulta
   refresca la fila. Los errores externos nunca se guardan como producto ausente.
+  Si falla la escritura de caché, se registra el error y se devuelve el resultado obtenido.
 - `barcode_request_budget` tiene una sola fila; `reserve_barcode_request()` hace
   una reserva atómica cada 5 s (como máximo 13 solicitudes por minuto móvil,
-  por debajo de 15), incluidos los reintentos. Si no queda presupuesto, responde
-  503 con `Retry-After: 5`; los aciertos de caché no consumen reservas.
+  por debajo de 15), incluidos los reintentos. Si está ocupado, consulta
+  `next_request_at` y reintenta la reserva con un máximo de 8 s de espera
+  acumulada por consulta. Si no obtiene una reserva, responde 503 con
+  `Retry-After: 5`; los aciertos de caché no consumen reservas.
 - Ambas tablas tienen RLS sin políticas de usuario, sin permisos de `anon` ni
   `authenticated`. Solo el backend usa `SUPABASE_SERVICE_ROLE_KEY`, ya existente.
-  Ante fallos de la base o del presupuesto, la ruta falla sin consultar OFF.
+  Ante fallos de lectura de la base o del presupuesto, la ruta falla sin consultar OFF.
   Las consultas simultáneas del mismo código se agrupan dentro de cada instancia.
 
 El presupuesto cubre todas las réplicas que usan la misma base. Otros despliegues
@@ -403,7 +406,7 @@ con enlaces a la fuente/licencia y «Revisa la etiqueta». Si aparece una imagen
 se enlaza también su licencia CC BY-SA 3.0. Esta caché operacional está separada
 del catálogo empaquetado; no se importa el dump ni se incorpora un buscador OFF.
 
-Despliegue: aplicar la migración `20261208000002_barcode_cache.sql` antes de
+Despliegue: aplicar la migración `20261208000003_barcode_cache.sql` antes de
 actualizar el backend y el cliente. No se agrega ninguna variable de entorno.
 
 Pruebas: ruta autenticada con upstream simulado (códigos válidos/incorrectos,

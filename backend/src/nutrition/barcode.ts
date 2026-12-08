@@ -62,10 +62,22 @@ async function lookupBarcode(config: ApiConfig, code: string): Promise<BarcodeLo
   }
 
   let response: Response | undefined;
+  let remainingSlotWait = 8_000;
   for (let attempt = 0; attempt < 3; attempt++) {
-    // Fail closed if the shared budget cannot be reserved. Each retry consumes a slot.
-    const slot = await db.rpc('reserve_barcode_request');
-    if (slot.error || slot.data !== true) throw new LookupUnavailable();
+    // Every upstream attempt still needs an atomic reservation across all replicas.
+    // Share at most eight seconds of queue waiting across this lookup's retries.
+    while (true) {
+      const slot = await db.rpc('reserve_barcode_request');
+      if (slot.error) throw new LookupUnavailable();
+      if (slot.data === true) break;
+      if (remainingSlotWait <= 0) throw new LookupUnavailable();
+      const budget = await db.from('barcode_request_budget').select('next_request_at').eq('id', true).maybeSingle();
+      const nextRequestAt = Date.parse(budget.data?.next_request_at);
+      if (budget.error || !Number.isFinite(nextRequestAt)) throw new LookupUnavailable();
+      const waitStarted = Date.now();
+      await sleep(Math.min(remainingSlotWait, 1_000, Math.max(100, nextRequestAt - waitStarted)));
+      remainingSlotWait -= Date.now() - waitStarted;
+    }
     try {
       response = await fetch(`https://world.openfoodfacts.org/api/v3.6/product/${code}?lc=es&fields=${FIELDS}`, {
         headers: { 'User-Agent': 'StrongerFit/0.1.0 (contact via app)' },
@@ -109,7 +121,11 @@ async function lookupBarcode(config: ApiConfig, code: string): Promise<BarcodeLo
   }
   result = BarcodeLookupSchema.parse(result);
   const expiresAt = new Date(Date.now() + DAY * (result.status === 'found' ? 90 : 1)).toISOString();
-  const saved = await db.from('barcode_cache').upsert({ code, payload: result, fetched_at: fetchedAt, expires_at: expiresAt });
-  if (saved.error) throw new LookupUnavailable();
+  try {
+    const saved = await db.from('barcode_cache').upsert({ code, payload: result, fetched_at: fetchedAt, expires_at: expiresAt });
+    if (saved.error) console.error('Barcode cache write failed', saved.error);
+  } catch (error) {
+    console.error('Barcode cache write failed', error);
+  }
   return result;
 }

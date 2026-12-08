@@ -2,12 +2,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { BarcodeLookupSchema } from '@strongerfit/contracts';
 import { createApp } from '../src/app';
 
-const { getUser, maybeSingle, upsert, rpc } = vi.hoisted(() => ({
-  getUser: vi.fn(), maybeSingle: vi.fn(), upsert: vi.fn(), rpc: vi.fn(),
+const { getUser, maybeSingle, budgetSingle, upsert, rpc } = vi.hoisted(() => ({
+  getUser: vi.fn(), maybeSingle: vi.fn(), budgetSingle: vi.fn(), upsert: vi.fn(), rpc: vi.fn(),
 }));
 vi.mock('@supabase/supabase-js', () => {
   const query = { select: () => query, eq: () => query, maybeSingle, upsert };
-  return { createClient: () => ({ auth: { getUser }, from: () => query, rpc }) };
+  const budget = { select: () => budget, eq: () => budget, maybeSingle: budgetSingle };
+  return { createClient: () => ({ auth: { getUser }, from: (table: string) => table === 'barcode_request_budget' ? budget : query, rpc }) };
 });
 const code = '3017620422003';
 const config = { supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: 'public-test', supabaseServiceRoleKey: 'server-test' };
@@ -28,6 +29,7 @@ beforeEach(() => {
   vi.useFakeTimers();
   getUser.mockReset().mockResolvedValue({ data: { user: { id: 'user' } }, error: null });
   maybeSingle.mockReset().mockResolvedValue({ data: null, error: null });
+  budgetSingle.mockReset().mockImplementation(() => Promise.resolve({ data: { next_request_at: new Date(Date.now() + 5_000).toISOString() }, error: null }));
   upsert.mockReset().mockResolvedValue({ error: null });
   rpc.mockReset().mockResolvedValue({ data: true, error: null });
   fetchMock = vi.fn().mockImplementation(() => Promise.resolve(Response.json(upstream)));
@@ -106,6 +108,61 @@ describe('GET /v1/nutrition/barcode/:code', () => {
     expect(responses.map((r) => r.status)).toEqual([200, 200]);
     expect(fetchMock).toHaveBeenCalledOnce();
   });
+  it('queues concurrent users behind the shared five-second reservation', async () => {
+    let nextRequestAt = Date.now();
+    rpc.mockImplementation(() => {
+      const reserved = Date.now() >= nextRequestAt;
+      if (reserved) nextRequestAt = Date.now() + 5_000;
+      return Promise.resolve({ data: reserved, error: null });
+    });
+    budgetSingle.mockImplementation(() => Promise.resolve({ data: { next_request_at: new Date(nextRequestAt).toISOString() }, error: null }));
+    // Separate backend instances cannot coalesce the same scan in memory.
+    const first = request(createApp(config));
+    const second = request(createApp(config));
+    await vi.advanceTimersByTimeAsync(4_999);
+    expect(fetchMock).toHaveBeenCalledOnce();
+    await vi.advanceTimersByTimeAsync(1);
+    expect((await first).status).toBe(200);
+    expect((await second).status).toBe(200);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+  it('gives up after eight seconds of contention without bypassing the global budget', async () => {
+    rpc.mockResolvedValue({ data: false, error: null });
+    let completed = false;
+    const result = request().then((response) => { completed = true; return response; });
+    await vi.advanceTimersByTimeAsync(7_999);
+    expect(completed).toBe(false);
+    await vi.advanceTimersByTimeAsync(1);
+    const response = await result;
+    expect(response.status).toBe(503);
+    expect(response.headers.get('Retry-After')).toBe('5');
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(upsert).not.toHaveBeenCalled();
+  });
+  it('fails closed when the next reservation time cannot be read', async () => {
+    rpc.mockResolvedValue({ data: false, error: null });
+    budgetSingle.mockResolvedValue({ data: null, error: new Error('database unavailable') });
+    expect((await request()).status).toBe(503);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+  it('shares the eight-second queue allowance across upstream retries', async () => {
+    const firstSlotAt = Date.now() + 4_000;
+    let reserved = false;
+    rpc.mockImplementation(() => {
+      const available = !reserved && Date.now() >= firstSlotAt;
+      if (available) reserved = true;
+      return Promise.resolve({ data: available, error: null });
+    });
+    fetchMock.mockResolvedValueOnce(new Response(null, { status: 429 }));
+    let completed = false;
+    const result = request().then((response) => { completed = true; return response; });
+    // Four seconds queued, five seconds upstream backoff, four seconds queued.
+    await vi.advanceTimersByTimeAsync(12_999);
+    expect(completed).toBe(false);
+    await vi.advanceTimersByTimeAsync(1);
+    expect((await result).status).toBe(503);
+    expect(fetchMock).toHaveBeenCalledOnce();
+  });
   it.each([429, 500, 503])('retries upstream %s with backoff and reserves each attempt', async (status) => {
     fetchMock.mockResolvedValueOnce(new Response(null, { status, headers: { 'Retry-After': '6' } }));
     const result = request();
@@ -138,17 +195,25 @@ describe('GET /v1/nutrition/barcode/:code', () => {
     expect(response.headers.get('Retry-After')).toBe('60');
     expect(fetchMock).toHaveBeenCalledOnce(); expect(upsert).not.toHaveBeenCalled();
   });
-  it.each([{ data: false, error: null }, { data: null, error: new Error('database unavailable') }])('fails closed if the global budget is unavailable', async (slot) => {
-    rpc.mockResolvedValue(slot);
+  it('fails closed if the global reservation fails', async () => {
+    rpc.mockResolvedValue({ data: null, error: new Error('database unavailable') });
     const response = await request();
     expect(response.status).toBe(503); expect(response.headers.get('Retry-After')).toBe('5');
     expect(fetchMock).not.toHaveBeenCalled();
   });
-  it('fails closed on cache read or write errors', async () => {
+  it('fails closed on cache read errors', async () => {
     maybeSingle.mockResolvedValueOnce({ data: null, error: new Error('database unavailable') });
     expect((await request()).status).toBe(503); expect(fetchMock).not.toHaveBeenCalled();
-    upsert.mockResolvedValue({ error: new Error('database unavailable') });
-    expect((await request()).status).toBe(503);
+  });
+  it.each(['returned', 'thrown'])('returns the upstream product and logs a %s cache write error', async (failure) => {
+    const error = new Error('database unavailable');
+    const log = vi.spyOn(console, 'error').mockImplementation(() => {});
+    if (failure === 'returned') upsert.mockResolvedValue({ error });
+    else upsert.mockRejectedValue(error);
+    const response = await request();
+    expect(response.status).toBe(200);
+    expect(await response.json()).toMatchObject({ status: 'found', product: { barcode: code } });
+    expect(log).toHaveBeenCalledWith('Barcode cache write failed', error);
   });
   it.each([{ status: 'failure' }, {}, { status: 'success', product: [] }])('does not cache malformed upstream data', async (body) => {
     fetchMock.mockResolvedValue(Response.json(body));
