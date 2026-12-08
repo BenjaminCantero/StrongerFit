@@ -35,9 +35,9 @@ export default function FoodEntryRoute() {
 
   const foods = __DEV__ && params.preview === 'empty' ? [] : foodsCatalog;
   // Código de barras o foto: no están en el catálogo, se ajustan gramos y comida.
-  if (existing && isExternalEntry(existing, foods)) return <>
+  if (existing && (existing.items.length > 1 || isExternalEntry(existing, foods))) return <>
     <Stack.Screen options={{ title: 'Editar registro' }} />
-    <EntryAdjustScreen entry={existing} onExit={exit} onSave={save} />
+    <EntryAdjustScreen entry={existing} onExit={exit} onSave={save} onDelete={() => { write.mutate({ kind: 'delete-entry', entry: existing }); exit(); }} />
   </>;
 
   return <>

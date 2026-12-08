@@ -18,6 +18,9 @@ import { QuantityCard } from './components/QuantityCard';
 import { canConfirm, quickFoodEntry, type Food, type FoodEntry, type InitialFoodDraft } from './domain/food-entry';
 import type { DiaryEntry } from './domain/diary';
 import { useFoodEntry } from './useFoodEntry';
+import { MealBuilder } from './MealBuilder';
+import { savedFoodEntry, type SavedFood } from './domain/saved-food';
+import { useSavedFoods, useSaveSavedFood, useDeleteSavedFood } from './useNutrition';
 
 type Props = { foods: readonly Food[]; entries: readonly DiaryEntry[]; initial?: InitialFoodDraft; onExit: () => void; onSave: (entry: FoodEntry) => void };
 
@@ -40,12 +43,27 @@ function FoodEntryPanel({ foods, entries, initial, onExit, onSave }: Props) {
   const preview = usePreviewMode();
   const [showDetail, setShowDetail] = useState(!!initial?.entry);
   const [showSuggestions, setShowSuggestions] = useState(false);
+  const [builder, setBuilder] = useState<false | SavedFood | 'new'>(false);
+  const [deleting, setDeleting] = useState<SavedFood | null>(null);
+  const [savedError, setSavedError] = useState('');
+  const savedFoods = useSavedFoods();
+  const saveFood = useSaveSavedFood();
+  const deleteFood = useDeleteSavedFood();
 
   return (
     <View style={styles.screen}>
       <Screen>
         {preview && <PreviewNotice>Vista previa · Catálogo de ejemplo</PreviewNotice>}
-        {!showDetail ? <FoodSearch foods={foods} entries={entries} meal={draft.meal} onMeal={(meal) => send({ type: 'select-meal', meal })} onQuickAdd={(food) => { const entry = quickFoodEntry(food, draft.meal); if (entry) onSave(entry); }} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
+        {builder ? <MealBuilder foods={foods} entries={entries} meal={draft.meal} saved={builder === 'new' ? undefined : builder} onCancel={() => setBuilder(false)}
+          onConfirm={async (entry, save, id) => {
+            if (save) await saveFood.mutateAsync({ id, name: entry.name!, items: entry.items.map(({ foodId, grams }) => ({ foodId, grams })) });
+            if (id) setBuilder(false); else onSave(entry);
+          }} /> : <>{!!savedError && <AppText style={{ color: colors.error }}>{savedError}</AppText>}
+        {savedFoods.isError && <AppText style={{ color: colors.error }}>No pudimos cargar tus comidas guardadas.</AppText>}
+        {deleting && <Card><AppText>¿Eliminar {deleting.name} de tus comidas?</AppText><AppButton label="Eliminar comida" variant="danger" onPress={() => { void deleteFood.mutateAsync(deleting.id).then(() => setDeleting(null)).catch(() => setSavedError('No pudimos eliminar la comida.')); }} /><AppButton label="Cancelar" variant="ghost" onPress={() => setDeleting(null)} /></Card>}
+        {!showDetail ? <FoodSearch foods={foods} entries={entries} meal={draft.meal} onMeal={(meal) => send({ type: 'select-meal', meal })} onBuilder={() => setBuilder('new')} savedFoods={savedFoods.data ?? []}
+          onSavedAdd={(saved) => { const entry = savedFoodEntry(saved, foods, draft.meal); if (entry) onSave(entry); else setSavedError('Uno o más alimentos de esta comida ya no están disponibles.'); }}
+          onSavedEdit={setBuilder} onSavedDelete={setDeleting} onQuickAdd={(food) => { const entry = quickFoodEntry(food, draft.meal); if (entry) onSave(entry); }} onSelect={(foodId) => { send({ type: 'select-food', foodId }); setShowDetail(true); }} /> : <>
           <AppPressable accessibilityRole="button" onPress={() => setShowDetail(false)}><AppText variant="label" tone="brand">Buscar otro alimento</AppText></AppPressable>
           <FoodSummary food={food} />
           <QuantityCard food={food} draft={draft} onMode={(mode) => send({ type: 'set-mode', mode })}
@@ -60,9 +78,9 @@ function FoodEntryPanel({ foods, entries, initial, onExit, onSave }: Props) {
             </AppPressable>
             {showSuggestions && <FoodSuggestions foods={suggestions} selectedIds={draft.sideIds} onToggle={(foodId) => send({ type: 'toggle-side', foodId })} />}
           </>}
-        </>}
+        </>}</>}
       </Screen>
-      {showDetail && <SafeAreaView edges={['bottom', 'left', 'right']} style={styles.footer}>
+      {showDetail && !builder && <SafeAreaView edges={['bottom', 'left', 'right']} style={styles.footer}>
         <View style={styles.footerContent}>
           <AppButton label="Confirmar" icon="checkmark-circle-outline"
             disabled={!canConfirm(state)} onPress={() => { const entry = confirm(); if (entry) onSave(entry); }} style={styles.confirm} />

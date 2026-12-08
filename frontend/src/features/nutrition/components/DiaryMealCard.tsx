@@ -2,6 +2,8 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useState, type ComponentProps } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { AppButton } from '../../../components/ui/AppButton';
+import { AppPressable } from '../../../components/ui/AppPressable';
+import { defaultFoodName } from '../domain/saved-food';
 import { AppText } from '../../../components/ui/AppText';
 import { Card } from '../../../components/ui/Card';
 import { colors, radius, spacing } from '../../../theme';
@@ -21,6 +23,7 @@ export function DiaryMealCard({ meal, entries, onAdd, onEdit, onDelete }: {
   meal: MealId; entries: DiaryEntry[]; onAdd: () => void; onEdit: (entry: DiaryEntry) => void; onDelete: () => void;
 }) {
   const [choosing, setChoosing] = useState(false);
+  const [expanded, setExpanded] = useState<number[]>([]);
   const total = diaryTotals(entries);
 
   function edit() {
@@ -43,16 +46,19 @@ export function DiaryMealCard({ meal, entries, onAdd, onEdit, onDelete }: {
       </View>
       {entries.length ? <>
         <View style={styles.items}>
-          {entries.flatMap((entry) => entry.items.map((item, index) => (
-            <View key={`${entry.id}-${index}`} style={styles.item}>
-              <View style={styles.dot} />
-              <View style={styles.itemName}>
-                <AppText>{item.name}</AppText>
-                <AppText variant="caption" tone="muted">{formatGrams(item.grams)} {item.unit ?? 'g'}</AppText>
-              </View>
+          {entries.map((entry) => <View key={entry.id}>
+            {entry.items.length > 1 && <AppPressable accessibilityRole="button" accessibilityState={{ expanded: expanded.includes(entry.id) }}
+              onPress={() => setExpanded((current) => current.includes(entry.id) ? current.filter((id) => id !== entry.id) : [...current, entry.id])} style={styles.item}>
+              <View style={styles.itemName}><AppText variant="strong">{entry.name ?? defaultFoodName(entry.items.map((item) => item.name))}</AppText>
+                <AppText variant="caption" tone="muted">{entry.items.length} alimentos · {expanded.includes(entry.id) ? 'Ocultar' : 'Ver alimentos'}</AppText></View>
+              <AppText variant="label">{formatKcal(entry.nutrients.kcal)} kcal</AppText>
+            </AppPressable>}
+            {(entry.items.length === 1 || expanded.includes(entry.id)) && entry.items.map((item, index) => <View key={`${entry.id}-${index}`} style={styles.item}>
+              <View style={styles.dot} /><View style={styles.itemName}><AppText>{item.name}</AppText>
+                <AppText variant="caption" tone="muted">{formatGrams(item.grams)} {item.unit ?? 'g'}</AppText></View>
               <AppText variant="label">{formatKcal(item.nutrients.kcal)} kcal</AppText>
-            </View>
-          )))}
+            </View>)}
+          </View>)}
         </View>
         <View style={styles.actions}>
           <AppButton label="Editar" icon="create-outline" variant="secondary" onPress={edit} style={styles.action} />
