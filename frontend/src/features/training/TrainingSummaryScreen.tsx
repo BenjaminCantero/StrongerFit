@@ -1,5 +1,5 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Image, ScrollView, StyleSheet, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppButton } from '../../components/ui/AppButton';
 import { AppPressable } from '../../components/ui/AppPressable';
@@ -9,6 +9,9 @@ import { colors, layout, radius, spacing } from '../../theme';
 import type { SessionState } from './domain/session';
 import { formatDuration, formatWeight } from './format';
 import { OverloadSuggestions, type OverloadDecision, type OverloadSuggestion } from './components/OverloadSuggestions';
+import { movementSummary } from './domain/summary';
+import { MovementPictogram } from './components/MovementPictogram';
+import { exerciseById } from '@strongerfit/training-engine';
 
 // Icon per muscle group keyword
 function exerciseIcon(muscleGroup: string): string {
@@ -35,6 +38,8 @@ type Props = {
 type EnergyItem = NonNullable<Props['energy']>[number];
 
 export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records, suggestions = [], energy = [], onLoadDecision, onGoHome, onViewHistory }: Props) {
+  const { width, fontScale } = useWindowDimensions();
+  const compact = width < 390 || fontScale > 1.15;
   const allSets = state.exercises.flatMap((ex) => ex.sets);
   const completedSets = allSets.filter((s) => s.completed);
   const totalVolumeKg = completedSets.reduce((sum, s) => sum + s.weightKg * s.reps, 0);
@@ -71,21 +76,21 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
 
           {/* ── Stats trio ── */}
           <Card>
-            <View style={styles.statsRow}>
+            <View style={[styles.statsRow, compact && styles.statsRowCompact]}>
               <View style={styles.statCell}>
                 <Ionicons name="timer-outline" size={22} color={colors.brand} />
                 <AppText variant="caption" tone="muted" style={styles.statLabel}>Tiempo real</AppText>
                 <AppText variant="metric" style={styles.statValue}>{formatDuration(elapsedSeconds)}</AppText>
                 <AppText variant="caption" tone="muted">min:seg</AppText>
               </View>
-              <View style={styles.statDivider} />
+              {!compact && <View style={styles.statDivider} />}
               <View style={styles.statCell}>
                 <Ionicons name="barbell-outline" size={22} color={colors.brand} />
                 <AppText variant="caption" tone="muted" style={styles.statLabel}>Ejercicios</AppText>
                 <AppText variant="metric" style={styles.statValue}>{exercisesDone.length} de {state.exercises.length}</AppText>
                 <AppText variant="caption" tone="muted">{completedSets.length} series totales</AppText>
               </View>
-              <View style={styles.statDivider} />
+              {!compact && <View style={styles.statDivider} />}
               <View style={styles.statCell}>
                 <Ionicons name="layers-outline" size={22} color={colors.brand} />
                 <AppText variant="caption" tone="muted" style={styles.statLabel}>Carga total</AppText>
@@ -100,7 +105,7 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
             <AppText variant="metric" tone="brand">{energyByExercise.reduce((sum, item) => sum + item.kcal, 0)} kcal</AppText>
             <AppText variant="caption" tone="muted">Estimado con tu peso registrado y la intensidad del ejercicio.</AppText>
             {energyByExercise.map((item) => <View key={item.exerciseId} style={styles.energyRow}>
-              <AppText variant="caption">{item.name}</AppText><AppText variant="caption" tone="muted">{item.kcal} kcal estimadas</AppText>
+              <AppText variant="caption" style={styles.energyName}>{item.name}</AppText><AppText variant="caption" tone="muted">{item.kcal} kcal estimadas</AppText>
             </View>)}
           </Card>}
 
@@ -130,33 +135,36 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
             <View style={styles.section}>
               <View style={styles.sectionHeader}>
                 <AppText variant="header">Resumen de movimientos</AppText>
-                {totalVolumeKg > 0 && (
-                  <AppText variant="caption" tone="muted">
-                    Carga máxima anotada
-                  </AppText>
-                )}
+                <AppText variant="caption" tone="muted">
+                  Mejor serie
+                </AppText>
               </View>
               {exercisesDone.map((ex) => {
-                const done = ex.sets.filter((s) => s.completed);
-                const maxWeight = Math.max(...done.map((s) => s.weightKg));
-                const maxWeightSet = done.find((s) => s.weightKg === maxWeight);
-                const exVol = done.reduce((sum, s) => sum + s.weightKg * s.reps, 0);
+                const summary = movementSummary(ex);
+                const pattern = ex.exerciseId ? exerciseById(ex.exerciseId)?.pattern : undefined;
+                if (!summary) return null;
                 return (
-                  <Card key={ex.id} tone="low" style={styles.exerciseRow}>
+                  <Card key={ex.id} tone="low" style={[styles.exerciseRow, compact && styles.exerciseRowCompact]}>
                     <View style={styles.exIcon}>
-                      <Ionicons name={exerciseIcon(ex.muscleGroup) as any} size={18} color={colors.brand} />
+                      {pattern
+                        ? <MovementPictogram pattern={pattern} size={30} animated={false} />
+                        : <Ionicons name={exerciseIcon(ex.muscleGroup) as any} size={18} color={colors.brand} />}
                     </View>
                     <View style={styles.exInfo}>
                       <AppText variant="strong">{ex.name}</AppText>
-                      <AppText variant="caption" tone="muted">{done.length} series completadas</AppText>
+                      <AppText variant="caption" tone="muted">{summary.completedSets} series completadas</AppText>
                     </View>
-                    <View style={styles.exStats}>
-                      <AppText variant="strong" tone="brand">{formatWeight(exVol)} kg</AppText>
-                      {maxWeightSet && (
-                        <AppText variant="caption" tone="muted">
-                          {maxWeightSet.reps} reps @ {formatWeight(maxWeight)} kg
-                        </AppText>
-                      )}
+                    <View style={[styles.exStats, compact && styles.exStatsCompact]}>
+                      {summary.kind === 'load' && <>
+                        <AppText variant="strong" tone="brand">{formatWeight(summary.maxWeightKg)} kg</AppText>
+                        <AppText variant="caption" tone="muted">{summary.maxWeightReps} reps</AppText>
+                      </>}
+                      {summary.kind === 'reps' && <AppText variant="strong" tone="brand">{summary.bestReps} reps</AppText>}
+                      {summary.kind === 'duration' && <AppText variant="strong" tone="brand">
+                        {summary.totalDurationSeconds < 60
+                          ? `${summary.totalDurationSeconds} s`
+                          : `${formatDuration(summary.totalDurationSeconds)} min`}
+                      </AppText>}
                     </View>
                   </Card>
                 );
@@ -244,6 +252,7 @@ const styles = StyleSheet.create({
 
   // Stats
   statsRow: { flexDirection: 'row', alignItems: 'flex-start' },
+  statsRowCompact: { flexDirection: 'column', gap: spacing.md },
   statCell: { flex: 1, minWidth: 0, alignItems: 'center', gap: 3, paddingHorizontal: spacing.xs },
   statLabel: { textAlign: 'center' },
   statValue: { fontSize: 22, lineHeight: 28, textAlign: 'center' },
@@ -251,17 +260,20 @@ const styles = StyleSheet.create({
 
   // Section
   section: { gap: spacing.md },
-  energyRow: { flexDirection: 'row', justifyContent: 'space-between', gap: spacing.sm },
+  energyRow: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', gap: spacing.sm },
+  energyName: { flex: 1, minWidth: 140 },
   sectionHeader: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.xs },
 
   // Exercise row
   exerciseRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md },
+  exerciseRowCompact: { flexWrap: 'wrap' },
   exIcon: {
     width: 36, height: 36, borderRadius: radius.sm,
     backgroundColor: colors.brandSoft, alignItems: 'center', justifyContent: 'center',
   },
   exInfo: { flex: 1, minWidth: 0, gap: 2 },
   exStats: { alignItems: 'flex-end', gap: 2, flexShrink: 1 },
+  exStatsCompact: { width: '100%', alignItems: 'flex-start', paddingLeft: 52 },
 
   // Recovery
   recoveryCard: {
