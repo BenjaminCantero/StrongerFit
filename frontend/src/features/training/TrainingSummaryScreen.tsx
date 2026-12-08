@@ -136,7 +136,7 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
               <View style={styles.sectionHeader}>
                 <AppText variant="header">Resumen de movimientos</AppText>
                 <AppText variant="caption" tone="muted">
-                  Carga máxima anotada
+                  Mejor serie
                 </AppText>
               </View>
               {exercisesDone.map((ex) => {
@@ -155,8 +155,16 @@ export function TrainingSummaryScreen({ state, elapsedSeconds, recorded, records
                       <AppText variant="caption" tone="muted">{summary.completedSets} series completadas</AppText>
                     </View>
                     <View style={[styles.exStats, compact && styles.exStatsCompact]}>
-                      <AppText variant="strong" tone="brand">{formatWeight(summary.maxWeightKg)} kg</AppText>
-                      <AppText variant="caption" tone="muted">{summary.maxWeightReps} reps</AppText>
+                      {summary.kind === 'load' && <>
+                        <AppText variant="strong" tone="brand">{formatWeight(summary.maxWeightKg)} kg</AppText>
+                        <AppText variant="caption" tone="muted">{summary.maxWeightReps} reps</AppText>
+                      </>}
+                      {summary.kind === 'reps' && <AppText variant="strong" tone="brand">{summary.bestReps} reps</AppText>}
+                      {summary.kind === 'duration' && <AppText variant="strong" tone="brand">
+                        {summary.totalDurationSeconds < 60
+                          ? `${summary.totalDurationSeconds} s`
+                          : `${formatDuration(summary.totalDurationSeconds)} min`}
+                      </AppText>}
                     </View>
                   </Card>
                 );
