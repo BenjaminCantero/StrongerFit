@@ -15,6 +15,8 @@ export type Exercise = {
   pattern: Pattern; kind: Kind; equipment: Equipment[]; difficulty: Difficulty; measure: Measure; contraindications: Contraindications;
   // Sustitutos ordenados (SRS 8.11): mismo patrón y medición; primero mismo músculo, luego mismo tipo y dificultad cercana.
   substitutes: string[];
+  // Compendium of Physical Activities 2011; used only for an energy estimate.
+  met: number;
 };
 
 export const CATALOG_VERSION = 'catalogo-0.2';
@@ -39,6 +41,22 @@ type Row = [id: string, name: string, primary: Muscle, secondary: Muscle[], patt
 // Duración para isométricos; con carga si exige mancuernas, barra o máquina; sin carga externa en otro caso (bandas incluidas).
 const measureOf = (kind: Kind, equipment: Equipment[]): Measure => kind === 'isometric' ? 'duration'
   : equipment.some((item) => item === 'bodyweight' || item === 'bands') ? 'bodyweight-reps' : 'weighted-reps';
+
+const cardioMet: Record<string, number> = {
+  'walk-brisk': 4.3, 'run-easy': 7, 'run-moderate': 9.8, 'stationary-bike': 6.8,
+  'outdoor-bike': 8, elliptical: 5, 'rowing-ergometer': 7, 'jump-rope': 11.8,
+};
+
+// Conservative default mapping from the Compendium categories. Explicit cardio values
+// above win; squat/hinge compounds and power movements get the vigorous value.
+export function metOf(exercise: Pick<Exercise, 'id' | 'kind' | 'pattern' | 'difficulty' | 'equipment'>): number {
+  if (cardioMet[exercise.id]) return cardioMet[exercise.id]!;
+  if (exercise.kind === 'isometric') return 3;
+  if (exercise.id === 'jump-squat' || exercise.id === 'push-press' || exercise.id === 'mountain-climber') return 6;
+  if (exercise.kind === 'compound' && (exercise.pattern === 'squat' || exercise.pattern === 'hinge')) return 5;
+  if (exercise.equipment.includes('bodyweight')) return 3.8;
+  return 3.5;
+}
 
 const rows: Row[] = [
   // Sentadilla
@@ -171,12 +189,21 @@ const rows: Row[] = [
   ['single-leg-calf-raise', 'Elevación de talones a una pierna', 'calves', [], 'calves', 'isolation', ['bodyweight'], 'intermediate', 'none-validated', 'Sobre una pierna y sujeto a un apoyo, eleva el talón con todo el recorrido.'],
   ['barbell-calf-raise', 'Elevación de talones con barra', 'calves', [], 'calves', 'isolation', ['barbell'], 'intermediate', ['back'], 'Con la barra sobre la espalda alta, sube sobre las puntas y baja controlado.'],
   ['leg-press-calf-raise', 'Elevación de talones en prensa', 'calves', [], 'calves', 'isolation', ['machines'], 'beginner', 'none-validated', 'En la prensa, apoya solo la punta de los pies y empuja extendiendo los tobillos.'],
+  // Cardio: se registra por duración en segundos, igual que los isométricos.
+  ['walk-brisk', 'Caminata rápida', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'beginner', 'none-validated', 'Camina a un paso vivo que eleve la respiración, pero que aún permita hablar en frases cortas.'],
+  ['run-easy', 'Trote suave', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'beginner', ['knee'], 'Corre a un ritmo cómodo y sostenible, manteniendo una zancada controlada.'],
+  ['run-moderate', 'Carrera moderada', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Corre a ritmo moderado, con respiración exigente pero estable.'],
+  ['stationary-bike', 'Bicicleta estática', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['machines'], 'beginner', ['knee'], 'Pedalea con una resistencia moderada y una cadencia uniforme.'],
+  ['outdoor-bike', 'Ciclismo al aire libre', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Pedalea en exterior a ritmo continuo, respetando las condiciones del trayecto.'],
+  ['elliptical', 'Elíptica', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['machines'], 'beginner', ['knee'], 'Mantén un movimiento continuo y una resistencia que eleve la respiración.'],
+  ['rowing-ergometer', 'Remo ergómetro', 'back', ['quads', 'core'], 'pull-h', 'compound', ['machines'], 'intermediate', ['back'], 'Empuja con las piernas, acompaña con el tronco y termina tirando del asa hacia el abdomen.'],
+  ['jump-rope', 'Saltar la cuerda', 'calves', ['quads', 'core'], 'calves', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Salta bajo y suave, girando la cuerda con las muñecas y aterrizando sobre la punta de los pies.'],
 ];
 
 const rank: Record<Difficulty, number> = { beginner: 0, intermediate: 1, advanced: 2 };
 const base = rows.map(([id, name, primary, secondary, pattern, kind, equipment, difficulty, contraindications, description]) => ({
   id, name, description, primary, secondary, muscleGroup: muscleLabels[primary], pattern, kind, equipment, difficulty,
-  measure: measureOf(kind, equipment), contraindications,
+  measure: cardioMet[id] ? 'duration' : measureOf(kind, equipment), contraindications,
 }));
 
 export const catalog: Exercise[] = base.map((exercise) => {
@@ -186,7 +213,7 @@ export const catalog: Exercise[] = base.map((exercise) => {
     && (other.kind === 'isometric') === (exercise.kind === 'isometric'))
     .sort((a, b) => { const [x, y] = [distance(a), distance(b)]; return x[0]! - y[0]! || x[1]! - y[1]! || x[2]! - y[2]!; })
     .map((other) => other.id);
-  return { ...exercise, substitutes };
+  return { ...exercise, met: metOf(exercise), substitutes };
 });
 
 export type ExerciseFilters = { muscle?: Muscle | null; equipment?: Equipment | null; difficulty?: Difficulty | null };

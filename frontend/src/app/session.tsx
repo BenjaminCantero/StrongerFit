@@ -55,7 +55,7 @@ export default function SessionRoute() {
   // La sesión de ejemplo con historial solo existe en desarrollo.
   const template = sample ? (devPreview()?.sessionPreview ?? null)
     : planDay ? sessionFromDay(planDay, workouts, todayDateKey(), profile.nextLoads) : null;
-  return <TrainingScreen template={template} sample={sample} onPersist={persist} previous={workouts}
+  return <TrainingScreen template={template} sample={sample} onPersist={persist} previous={workouts} weightKg={profile.weightKg}
     restored={draft ? { sessionId: draft.sessionId, state: draft.state } : undefined}
     onExit={() => router.navigate('/')} onViewHistory={() => router.navigate('/progress')}
     zones={profile.onboarding?.zones ?? []}

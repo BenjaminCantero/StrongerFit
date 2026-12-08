@@ -20,7 +20,7 @@ import { formatDiaryDate, formatKcal, mealLabels } from './presentation';
 
 const meals: MealId[] = ['breakfast', 'lunch', 'snack', 'dinner'];
 type Props = {
-  date: string; entries: DiaryEntry[]; targets: Nutrients | null; isPreview: boolean;
+  date: string; entries: DiaryEntry[]; targets: Nutrients | null; burnedKcal?: number; isPreview: boolean;
   onMoveDate: (direction: number) => void; onToday: () => void;
   onAdd: (meal: MealId) => void; onEdit: (entry: DiaryEntry) => void; onDelete: (meal: MealId) => void;
   onAdjustGoals: () => void; onMealPlan: () => void; onPhoto: () => void; onBarcode: () => void; mealPlanSummary: string | null;
@@ -33,7 +33,7 @@ type Props = {
   onShowWelcome?: () => void;
 };
 
-export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange, onShowWelcome }: Props) {
+export function NutritionScreen({ date, entries, targets, burnedKcal, isPreview, onMoveDate, onToday, onAdd, onEdit, onDelete, onAdjustGoals, onMealPlan, onPhoto, onBarcode, mealPlanSummary, writeNotice, addSheetOpen, onAddSheetChange, onShowWelcome }: Props) {
   const [deleting, setDeleting] = useState<MealId | null>(null);
   const [notice, setNotice] = useState('');
   const [sheetOpenInternal, setSheetOpenInternal] = useState(false);
@@ -80,7 +80,7 @@ export function NutritionScreen({ date, entries, targets, isPreview, onMoveDate,
         </View>
         <Ionicons name="chevron-forward" size={20} color={colors.muted} />
       </AppPressable>
-      <DiaryBalance consumed={consumed} targets={targets} onAdjust={onAdjustGoals} />
+      <DiaryBalance consumed={consumed} targets={targets} burnedKcal={burnedKcal} onAdjust={onAdjustGoals} />
       {!!notice && <AppText accessibilityLiveRegion="polite" variant="label" tone="brand">{notice}</AppText>}
       {entries.length === 0 && <AppText tone="muted">{date === todayDateKey() ? 'Aún no registras nada hoy. Toca «Agregar comida» para empezar.' : 'No hay registros este día.'}</AppText>}
       {meals.map((meal) => <DiaryMealCard key={`${date}-${meal}`} meal={meal} entries={entries.filter((entry) => entry.meal === meal)}

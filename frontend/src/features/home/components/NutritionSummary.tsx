@@ -38,7 +38,7 @@ export function NutritionSummary({ nutrition, onPress }: { nutrition: HomeOvervi
     );
   }
 
-  const { consumedKcal, targetKcal } = nutrition;
+  const { consumedKcal, targetKcal, burnedKcal = 0 } = nutrition;
   const percent = targetKcal > 0 ? Math.round(consumedKcal / targetKcal * 100) : null;
   const remaining = Math.round(targetKcal) - Math.round(consumedKcal);
 
@@ -65,6 +65,7 @@ export function NutritionSummary({ nutrition, onPress }: { nutrition: HomeOvervi
         <View style={styles.legend}>
           <AppText variant="caption" tone="muted">Consumido hoy</AppText>
           <AppText variant="caption" tone="muted">Meta estimada</AppText>
+          <AppText variant="caption" tone="muted">Quemado: {number.format(burnedKcal)} kcal (estimado)</AppText>
         </View>
       </View>
       <View style={[styles.macros, stacked && styles.stacked]}>{nutrition.macros.map((macro) => <Macro key={macro.kind} macro={macro} stacked={stacked} />)}</View>

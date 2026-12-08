@@ -9,10 +9,10 @@ import type { HomeOverview, WeekDay } from '../home.types';
 
 const weekDays = [['Lunes', 'L'], ['Martes', 'M'], ['Miércoles', 'X'], ['Jueves', 'J'], ['Viernes', 'V'], ['Sábado', 'S'], ['Domingo', 'D']] as const;
 
-type Input = { profile: ProfileData; progress: ProgressData; consumed: Nutrients; targets: Nutrients | null; today: string; now: Date };
+type Input = { profile: ProfileData; progress: ProgressData; consumed: Nutrients; targets: Nutrients | null; burnedKcal?: number; today: string; now: Date };
 
 // Resumen de Inicio a partir de datos guardados (RF-14). Sin datos, cada bloque queda en null.
-export function homeOverview({ profile, progress, consumed, targets, today, now }: Input): HomeOverview {
+export function homeOverview({ profile, progress, consumed, targets, burnedKcal, today, now }: Input): HomeOverview {
   const completed = progress.workouts.filter((record) => record.status === 'completed' && record.date <= today)
     .sort((a, b) => b.date.localeCompare(a.date) || b.time.localeCompare(a.time));
   return {
@@ -21,7 +21,7 @@ export function homeOverview({ profile, progress, consumed, targets, today, now 
     activeWeeks: activeWeeks(completed.map((record) => record.date), today),
     workout: nextWorkout(profile, completed, today),
     nutrition: targets ? {
-      consumedKcal: consumed.kcal, targetKcal: targets.kcal,
+      consumedKcal: consumed.kcal, targetKcal: targets.kcal, burnedKcal: burnedKcal ?? 0,
       macros: ([['protein', 'Proteínas'], ['carbs', 'Carbos'], ['fat', 'Grasas']] as const)
         .map(([kind, name]) => ({ kind, name, consumed: consumed[kind], target: targets[kind] })),
     } : null,

@@ -98,7 +98,7 @@ export function NutritionGoalsScreen({ profile, onSave, onEditProfile, error, sa
     </Card>
 
     <AppText variant="caption" tone="muted">
-      Las calorías de tus entrenamientos no se suman a esta meta. Proteína y carbohidratos aportan 4 kcal por gramo; la grasa, 9.
+      Las calorías de tus entrenamientos se muestran aparte como estimación y no cambian esta meta. Proteína y carbohidratos aportan 4 kcal por gramo; la grasa, 9.
       Valores de referencia pendientes de revisión profesional.
     </AppText>
     {!!error && <AppText accessibilityRole="alert" variant="caption">{error}</AppText>}

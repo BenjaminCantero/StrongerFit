@@ -51,6 +51,15 @@ export async function fetchTrainingHistory(): Promise<{ workouts: WorkoutRecord[
   return { workouts: workoutsFromRows(rows), nextLoads: nextLoadsFromRows(unwrap(suggestions) ?? [], rows) };
 }
 
+export async function fetchTrainingBurnedKcal(date: string): Promise<number> {
+  const start = `${date}T00:00:00.000Z`;
+  const end = new Date(`${date}T00:00:00.000Z`);
+  end.setUTCDate(end.getUTCDate() + 1);
+  const rows = unwrap(await db().from('workout_sessions').select('energy_kcal')
+    .gte('finished_at', start).lt('finished_at', end.toISOString())) as { energy_kcal: number }[] | null;
+  return (rows ?? []).reduce((sum, row) => sum + (row.energy_kcal ?? 0), 0);
+}
+
 export async function recordLoadDecision(decision: OverloadDecision, ruleVersion: string): Promise<void> {
   const row = unwrap(await db().from('load_suggestions').insert(loadDecisionRow(decision, ruleVersion, new Date())).select('id').single());
   unwrap(await db().from('recommendation_runs').insert({

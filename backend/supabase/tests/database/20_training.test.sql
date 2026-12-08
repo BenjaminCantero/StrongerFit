@@ -19,6 +19,7 @@ select throws_ok(
   '42501', null, 'Sin consentimiento no se guarda el plan'
 );
 insert into public.consents (kind, policy_version, action) values ('health-data', 'v0.1', 'granted');
+insert into public.body_measurements (measured_on, weight_kg) values ('2026-11-20', 70);
 
 -- Plan generado con sus versiones (RF-19, BR-11).
 select lives_ok(
@@ -45,6 +46,8 @@ select is((select count(*)::int from public.audit_events where table_name = 'wor
 select set_config('t.payload', jsonb_build_object(
   'client_id', current_setting('t.client'), 'plan_id', current_setting('t.plan'), 'day_id', current_setting('t.day'),
   'title', 'Día A', 'started_at', '2026-11-24T10:00:00Z', 'finished_at', '2026-11-24T10:50:00Z',
+  'energy_rule_version', 'energy-met-v1',
+  'energy', jsonb_build_array(jsonb_build_object('exercise_id', 'goblet-squat', 'met', 3.5, 'estimated_seconds', 100)),
   'sets', jsonb_build_array(
     jsonb_build_object('id', gen_random_uuid(), 'exercise_id', 'goblet-squat', 'exercise_position', 0, 'set_number', 1, 'weight_kg', 20, 'reps', 10, 'completed', true, 'kind', 'calibration', 'reserve', 2),
     jsonb_build_object('id', gen_random_uuid(), 'exercise_id', 'goblet-squat', 'exercise_position', 0, 'set_number', 2, 'weight_kg', 22, 'reps', 10, 'completed', true, 'estimated', true),
@@ -54,6 +57,8 @@ select set_config('t.session', public.submit_session(current_setting('t.payload'
 select is(public.submit_session(current_setting('t.payload')::jsonb)::text, current_setting('t.session'), 'El reintento devuelve la misma sesión');
 select is((select count(*)::int from public.workout_sessions), 1, 'Una sola sesión tras reintentar');
 select is((select count(*)::int from public.performed_sets), 3, 'Las series no se duplican');
+select is((select energy_kcal from public.workout_sessions), 155, 'Snapshot de gasto neto usa el peso histórico');
+select is((select kcal from public.session_exercise_energy), 155, 'Guarda el desglose por ejercicio');
 select is((select kind from public.performed_sets where set_number = 2 and exercise_position = 0), 'work', 'El tipo de serie por defecto es work');
 
 -- Sesión histórica: se corrige con auditoría, no se borra (BR-05).

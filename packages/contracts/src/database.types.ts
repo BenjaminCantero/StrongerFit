@@ -217,6 +217,26 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"session_exercise_energy": {
+                  Row: {
+                    "created_at": string,"estimated_seconds": number,"exercise_id": string,"id": string,"kcal": number,"met": number,"rule_version": string,"session_id": string,"user_id": string,"weight_kg": number | null
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"estimated_seconds": number,"exercise_id": string,"id"?: string,"kcal": number,"met": number,"rule_version": string,"session_id": string,"user_id"?: string,"weight_kg"?: number | null
+                  }
+                  Update: {
+                    "created_at"?: string,"estimated_seconds"?: number,"exercise_id"?: string,"id"?: string,"kcal"?: number,"met"?: number,"rule_version"?: string,"session_id"?: string,"user_id"?: string,"weight_kg"?: number | null
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "session_exercise_energy_session_id_user_id_fkey"
+      columns: ["session_id","user_id"]
+isOneToOne: false
+      referencedRelation: "workout_sessions"
+      referencedColumns: ["id","user_id"]
+    }
+                  ]
                 },"timer_presets": {
                   Row: {
                     "exercise_id": string,"hold_seconds": number | null,"id": string,"interval_rest_seconds": number | null,"kind": string,"rest_seconds": number,"rounds": number | null,"updated_at": string,"user_id": string,"work_seconds": number | null
@@ -343,14 +363,14 @@ isOneToOne: false
                   ]
                 },"workout_sessions": {
                   Row: {
-                    "client_id": string,"created_at": string,"day_id": string | null,"finished_at": string,"id": string,"plan_id": string | null,"started_at": string,"title": string,"updated_at": string,"user_id": string
+                    "client_id": string,"created_at": string,"day_id": string | null,"energy_kcal": number,"energy_rule_version": string | null,"energy_weight_kg": number | null,"finished_at": string,"id": string,"plan_id": string | null,"started_at": string,"title": string,"updated_at": string,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "client_id": string,"created_at"?: string,"day_id"?: string | null,"finished_at": string,"id"?: string,"plan_id"?: string | null,"started_at": string,"title": string,"updated_at"?: string,"user_id"?: string
+                    "client_id": string,"created_at"?: string,"day_id"?: string | null,"energy_kcal"?: number,"energy_rule_version"?: string | null,"energy_weight_kg"?: number | null,"finished_at": string,"id"?: string,"plan_id"?: string | null,"started_at": string,"title": string,"updated_at"?: string,"user_id"?: string
                   }
                   Update: {
-                    "client_id"?: string,"created_at"?: string,"day_id"?: string | null,"finished_at"?: string,"id"?: string,"plan_id"?: string | null,"started_at"?: string,"title"?: string,"updated_at"?: string,"user_id"?: string
+                    "client_id"?: string,"created_at"?: string,"day_id"?: string | null,"energy_kcal"?: number,"energy_rule_version"?: string | null,"energy_weight_kg"?: number | null,"finished_at"?: string,"id"?: string,"plan_id"?: string | null,"started_at"?: string,"title"?: string,"updated_at"?: string,"user_id"?: string
                   }
                   Relationships: [
                     {

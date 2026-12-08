@@ -12,6 +12,7 @@ import { usePendingSession } from '../../features/training/usePendingSession';
 import { cycles, latestSleep, sleepMinutes, sleepWeek, timeOf } from '../../features/sleep/domain/sleep';
 import { useSleep } from '../../features/sleep/useSleep';
 import { todayDateKey } from '../../shared/calendar';
+import { useTrainingBurnedKcal } from '../../features/training/useTraining';
 
 export default function HomeRoute() {
   const router = useRouter();
@@ -26,9 +27,10 @@ export default function HomeRoute() {
   const unsent = unsentSession.pending && !empty ? { title: unsentSession.pending.title, completedSets: unsentSession.pending.completedSets,
     submitting: unsentSession.submitting, error: unsentSession.error } : null;
   const today = todayDateKey();
+  const burned = useTrainingBurnedKcal(today);
   const overview = homeOverview({
     profile, progress, today, now: new Date(),
-    consumed: diaryTotals(empty ? [] : entriesForDate(diary, today)), targets: empty ? null : diary.targets,
+    consumed: diaryTotals(empty ? [] : entriesForDate(diary, today)), targets: empty ? null : diary.targets, burnedKcal: empty ? 0 : burned.data ?? 0,
   });
   const pending = draft && !empty ? { title: draft.state.title, ...sessionSummary(draft.state) } : null;
   const day = overview.workout?.day;

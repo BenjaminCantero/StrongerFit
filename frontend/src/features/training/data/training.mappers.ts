@@ -1,5 +1,5 @@
 import type { Database } from '@strongerfit/contracts/database';
-import type { Environment, Equipment, Level, Plan, PlanChange, PlannedExercise, PlanWarning, Zone } from '@strongerfit/training-engine';
+import { ENERGY_RULE_VERSION, estimatedSeconds, exerciseById, type Environment, type Equipment, type Level, type Plan, type PlanChange, type PlannedExercise, type PlanWarning, type Zone } from '@strongerfit/training-engine';
 import { currentTimeLabel, todayDateKey } from '../../../shared/calendar';
 import type { WorkoutRecord } from '../../progress/domain/progress';
 import type { OverloadDecision } from '../components/OverloadSuggestions';
@@ -79,6 +79,19 @@ export function sessionPayload(state: SessionState, meta: { clientId: string; pl
         completed: true, kind: set.calibration ? 'calibration' as const : 'work' as const,
         reserve: set.reserve ?? null, estimated: set.estimated ?? false,
       }));
+    }),
+    energy_rule_version: ENERGY_RULE_VERSION,
+    energy: state.exercises.flatMap((exercise) => {
+      if (!exercise.exerciseId) return [];
+      const catalog = exerciseById(exercise.exerciseId);
+      const sets = exercise.sets.filter((set) => set.completed).map((set) => ({
+        reps: exercise.measure === 'duration' ? null : set.reps,
+        durationSeconds: exercise.measure === 'duration' ? set.reps : null,
+        kind: set.calibration ? 'calibration' as const : 'work' as const,
+      }));
+      return catalog && sets.length ? [{ exercise_id: catalog.id, met: catalog.met,
+        estimated_seconds: Math.round(estimatedSeconds({ exerciseId: catalog.id, met: catalog.met, sets,
+          restSeconds: exercise.restSeconds, tempo: exercise.tempo })) }] : [];
     }),
   };
 }

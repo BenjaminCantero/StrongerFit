@@ -19,7 +19,8 @@ describe('catálogo de ejercicios', () => {
       // Una lista vacía solo se admite con la marca explícita.
       const zones = exercise.contraindications;
       expect(zones === 'none-validated' || (zones.length > 0 && zones.every((zone) => zone in zoneLabels)), exercise.id).toBe(true);
-      expect(exercise.measure === 'duration', exercise.id).toBe(exercise.kind === 'isometric');
+      expect(exercise.measure === 'duration', exercise.id).toBe(exercise.kind === 'isometric' || exercise.id === 'walk-brisk' || exercise.id === 'run-easy' || exercise.id === 'run-moderate' || exercise.id === 'stationary-bike' || exercise.id === 'outdoor-bike' || exercise.id === 'elliptical' || exercise.id === 'rowing-ergometer' || exercise.id === 'jump-rope');
+      expect(exercise.met, exercise.id).toBeGreaterThan(1);
     }
   });
 

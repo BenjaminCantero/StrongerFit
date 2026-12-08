@@ -9,6 +9,7 @@ insert into manifest values
   ('audit_events'),
   ('profiles'), ('user_goals'), ('user_preferences'), ('user_injuries'), ('health_screenings'), ('consents'),
   ('workout_plans'), ('workout_days'), ('workout_exercises'), ('workout_sessions'), ('performed_sets'),
+  ('session_exercise_energy'),
   ('load_suggestions'), ('timer_presets'), ('recommendation_runs'),
   ('nutrition_targets'), ('food_logs'), ('meal_plans'), ('planned_meals'), ('body_measurements'),
   ('weight_goals'), ('data_requests');

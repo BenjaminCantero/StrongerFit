@@ -9,6 +9,7 @@ export * from './technique';
 export * from './loads';
 export * from './templates';
 export * from './programs';
+export * from './energy';
 export const RULE_VERSION = 'entrenamiento-0.2';
 
 export type Level = Difficulty;
