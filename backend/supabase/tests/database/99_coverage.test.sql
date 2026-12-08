@@ -6,7 +6,7 @@ select * from no_plan();
 
 create temp table manifest (name text primary key) on commit drop;
 insert into manifest values
-  ('audit_events'),
+  ('audit_events'), ('barcode_cache'), ('barcode_request_budget'),
   ('profiles'), ('user_goals'), ('user_preferences'), ('user_injuries'), ('health_screenings'), ('consents'),
   ('workout_plans'), ('workout_days'), ('workout_exercises'), ('workout_sessions'), ('performed_sets'),
   ('session_exercise_energy'),

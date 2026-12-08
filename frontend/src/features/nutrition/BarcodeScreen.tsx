@@ -3,6 +3,7 @@ import { CameraView, useCameraPermissions, type BarcodeScanningResult } from 'ex
 import { useQuery } from '@tanstack/react-query';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { ActivityIndicator, Image, StyleSheet, View } from 'react-native';
+import { Link } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Screen } from '../../components/Screen';
 import { ChoiceChips } from '../../components/ui/ChoiceChips';
@@ -36,12 +37,13 @@ export function BarcodeScreen({ lookup, initialMeal, onSave, onManual, onExit }:
   const saved = useRef(false);
 
   // TanStack Query: un producto ya consultado queda en caché durante la sesión (no se
-  // vuelve a pedir al escanearlo de nuevo) y un error de red se reintenta una vez.
+  // vuelve a pedir al escanearlo de nuevo). El backend controla los reintentos.
   const code = state.phase === 'looking-up' ? state.code : null;
   const product = useQuery({
-    queryKey: ['open-food-facts', 'product', code],
+    queryKey: ['nutrition', 'barcode', code],
     queryFn: ({ signal }) => lookup(code!, signal),
     enabled: code !== null,
+    retry: false, // El backend ya reintenta y reserva cada intento en el presupuesto global.
     staleTime: 24 * 60 * 60 * 1000,
   });
   useEffect(() => {
@@ -143,7 +145,10 @@ export function BarcodeScreen({ lookup, initialMeal, onSave, onManual, onExit }:
       </>}
 
       <AppText variant="caption" tone="muted">
-        Datos de Open Food Facts (openfoodfacts.org), base colaborativa bajo licencia ODbL. Revisa que coincidan con la etiqueta del envase.
+        Contiene datos de <Link href="https://world.openfoodfacts.org/">Open Food Facts</Link>, disponibles bajo la{' '}
+        <Link href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</Link>. Revisa la etiqueta del envase.
+        {found && state.product.imageUrl && <> Imagen de Open Food Facts bajo{' '}
+          <Link href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</Link>.</>}
       </AppText>
     </Screen>
 

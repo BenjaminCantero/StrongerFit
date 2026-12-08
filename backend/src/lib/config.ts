@@ -2,7 +2,7 @@ export type ApiConfig = {
   basePath?: string;
   supabaseUrl?: string;
   supabaseAnonKey?: string;
-  // Solo en el servidor. Ya no la usa la ruta de eliminación (CU-08): el borrado lo ejecuta el cron en la base.
+  // Solo en el servidor: caché y presupuesto global de Open Food Facts.
   supabaseServiceRoleKey?: string;
   allowedOrigins?: string[];
 };
