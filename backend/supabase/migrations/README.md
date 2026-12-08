@@ -13,6 +13,10 @@ Esquema versionado de Supabase (RNF-12). El diseño completo está en
 | `20261126000006_save_workout_plan.sql` | SY-03 | RPC `save_workout_plan()` atómica: archiva el plan activo e inserta el nuevo con días, ejercicios y traza |
 | `20261126000007_nutrition_writes.sql` | SY-04 | `food_logs.position` y RPC `save_meal_plan()` atómica |
 | `20261127000001_account_deletion_grace.sql` | CU-08 | eliminación de cuenta con plazo de 4 días: `scheduled_for`, estado `cancelled`, RPC `request_/cancel_account_deletion()` y `process_account_deletions()` con cron |
+| `20261204000001_food_log_unit.sql` | Nutrición | unidad de los alimentos registrados |
+| `20261208000001_session_energy.sql` | Entrenamiento | estimación de energía por ejercicio de sesión |
+| `20261208000002_saved_food_combinations.sql` | Mi comida | combinaciones de alimentos guardadas por usuario |
+| `20261208000003_barcode_cache.sql` | Barcode fase 1 | caché pública de productos OFF y presupuesto global; acceso exclusivo de `service_role` |
 
 ## Convenciones
 

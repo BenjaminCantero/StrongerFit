@@ -19,7 +19,7 @@ const catalog = new Map(foodCatalog.map((food) => [food.id, food]));
 export function foodSource(foodId: string) {
   const food = catalog.get(foodId);
   if (food) return { source: food.provenance.source, source_version: food.provenance.version, license: food.provenance.license };
-  if (foodId.startsWith('off:')) return { source: 'Open Food Facts', source_version: 'api-v2', license: 'ODbL-1.0' };
+  if (foodId.startsWith('off:')) return { source: 'Open Food Facts', source_version: 'api-v3.6', license: 'ODbL-1.0' };
   if (foodId.startsWith('photo:')) return { source: 'Estimación por foto', source_version: 'demo-0.1', license: 'Propia' };
   return { source: 'StrongerFit', source_version: '1', license: 'Propia' };
 }

@@ -13,7 +13,7 @@ describe('procedencia (BR-07)', () => {
   it('distingue catálogo, código de barras, foto y propios', () => {
     expect(foodSource(catalogFood.id)).toEqual({ source: catalogFood.provenance.source, source_version: catalogFood.provenance.version,
       license: catalogFood.provenance.license });
-    expect(foodSource('off:7801234')).toEqual({ source: 'Open Food Facts', source_version: 'api-v2', license: 'ODbL-1.0' });
+    expect(foodSource('off:7801234')).toEqual({ source: 'Open Food Facts', source_version: 'api-v3.6', license: 'ODbL-1.0' });
     expect(foodSource('photo:rice')).toMatchObject({ source: 'Estimación por foto', license: 'Propia' });
     expect(foodSource('desconocido')).toMatchObject({ source: 'StrongerFit', license: 'Propia' });
   });

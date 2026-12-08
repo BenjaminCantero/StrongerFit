@@ -19,6 +19,34 @@ export type Database = {
                   Relationships: [
                     
                   ]
+                },"barcode_cache": {
+                  Row: {
+                    "code": string,"expires_at": string,"fetched_at": string,"payload": NonNullable<Json>
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "code": string,"expires_at": string,"fetched_at": string,"payload": NonNullable<Json>
+                  }
+                  Update: {
+                    "code"?: string,"expires_at"?: string,"fetched_at"?: string,"payload"?: NonNullable<Json>
+                  }
+                  Relationships: [
+                    
+                  ]
+                },"barcode_request_budget": {
+                  Row: {
+                    "id": boolean,"next_request_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "id"?: boolean,"next_request_at"?: string
+                  }
+                  Update: {
+                    "id"?: boolean,"next_request_at"?: string
+                  }
+                  Relationships: [
+                    
+                  ]
                 },"body_measurements": {
                   Row: {
                     "body_fat_pct": number | null,"created_at": string,"hip_cm": number | null,"id": string,"measured_on": string,"updated_at": string,"user_id": string,"waist_cm": number | null,"weight_kg": number | null
@@ -456,6 +484,9 @@ isOneToOne: false
                            },
 "request_account_deletion":
 { Args: Record<PropertyKey, never>; Returns: string
+                           },
+"reserve_barcode_request":
+{ Args: Record<PropertyKey, never>; Returns: boolean
                            },
 "save_meal_plan":
 { Args: { "payload": Json }; Returns: string

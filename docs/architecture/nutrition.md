@@ -338,23 +338,82 @@ devuelva `PhotoAnalysis`. La clave del proveedor vive solo en el backend.
 
 ## Código de barras (Open Food Facts)
 
-`/barcode` lee EAN-13, EAN-8, UPC-A y UPC-E con `expo-camera` (incluido en Expo Go) y
-admite escribir el número a mano. `openfoodfacts.ts` consulta
-`world.openfoodfacts.org/api/v2/product/{código}` con los campos mínimos y 10 s de
-espera; en Android/iOS envía el User-Agent que pide Open Food Facts. La pantalla
-consulta con TanStack Query (clave `open-food-facts/product/{código}`, 24 h en caché,
-un reintento). La app llama directo a la API pública de lectura, sin claves; si se
-necesita caché compartida u offline (RF-07/17), se moverá al backend.
+`/barcode` lee códigos con `expo-camera` y admite escribir el número a mano.
+`openfoodfacts.ts` llama únicamente a `GET /v1/nutrition/barcode/:code` del backend,
+con el JWT de Supabase. La ruta valida la sesión como `/v1/me` y exige códigos
+EAN-8, UPC-A (12), EAN-13 o GTIN-14 de dígitos, con dígito verificador válido.
+La entrada manual y los estados de producto ausente o incompleto se conservan.
 
-`domain/barcode.ts` valida el dígito verificador, interpreta la respuesta (kcal desde
-kJ si falta) y exige nombre y los cuatro valores por 100 g dentro de rangos
-plausibles; si faltan, ofrece el registro manual en lugar de registrar ceros. La
-cantidad inicial es la porción declarada o 100 g. Los datos son ODbL y la pantalla
-muestra la atribución; no se guarda copia de la base.
+El backend consulta `https://world.openfoodfacts.org/api/v3.6/product/{code}`,
+con `fields` para nombre español/original, marca, nutrientes, porción, imagen y
+campos que permiten reconocer líquidos. Se leen los nutrientes normalizados de
+`nutrition.aggregated_set.nutrients` (`value` o `value_computed`) y se exige
+`per: 100g` o `100ml`; porciones y mezclas preparadas se ofrecen como incompletas.
+La base `100ml` determina la unidad líquida. La imagen procede de
+`selected_images.front.es/best[200]` (también se admite
+`front.small.{idioma}`, observado en staging). Estas estructuras reemplazan a los campos
+planos anteriores en API v3.5/v3.3, respectivamente. Usa
+`User-Agent: StrongerFit/0.1.0 (contact via app)` sin datos personales, timeout de
+5 s por intento y hasta dos reintentos ante errores de red, timeout, 429 o 5xx.
+El backoff es de 5 y 10 s y respeta `Retry-After`; si este supera 10 s, devuelve
+503 con el `Retry-After` indicado, sin reintentar antes de tiempo. No sigue redirecciones a otras bases de productos.
 
-Verificado en navegador (Chromium sin interfaz) contra la API real: búsqueda manual
-de 3017620422003, cálculo por cantidad y registro en el diario. Falta probar la
-lectura con la cámara de un teléfono y la cobertura de productos chilenos.
+Según la [documentación oficial de OFF](https://openfoodfacts.github.io/openfoodfacts-server/api/)
+(verificada el 2026-12-08), v3.6 es la versión actual y el límite de lecturas de
+producto es **15/min/IP**, no 100. La referencia [OpenAPI v3](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v3/)
+documenta el endpoint, `fields`, el estado textual de v3 y el 404 de producto ausente.
+
+Se elige **Supabase Postgres**, ya usado por el backend, para compartir caché y
+presupuesto entre réplicas sin agregar Redis ni depender de memoria efímera:
+
+- `barcode_cache` guarda solo el código, payload normalizado y fechas; no contiene
+  usuarios ni datos de salud. TTL de 90 días para productos completos y un día
+  para ausentes o incompletos. La expiración es lógica: la siguiente consulta
+  refresca la fila. Los errores externos nunca se guardan como producto ausente.
+  Si falla la escritura de caché, se registra el error y se devuelve el resultado obtenido.
+- `barcode_request_budget` tiene una sola fila; `reserve_barcode_request()` hace
+  una reserva atómica cada 5 s (como máximo 13 solicitudes por minuto móvil,
+  por debajo de 15), incluidos los reintentos. Si está ocupado, consulta
+  `next_request_at` y reintenta la reserva con un máximo de 8 s de espera
+  acumulada por consulta. Si no obtiene una reserva, responde 503 con
+  `Retry-After: 5`; los aciertos de caché no consumen reservas.
+- Ambas tablas tienen RLS sin políticas de usuario, sin permisos de `anon` ni
+  `authenticated`. Solo el backend usa `SUPABASE_SERVICE_ROLE_KEY`, ya existente.
+  Ante fallos de lectura de la base o del presupuesto, la ruta falla sin consultar OFF.
+  Las consultas simultáneas del mismo código se agrupan dentro de cada instancia.
+
+El presupuesto cubre todas las réplicas que usan la misma base. Otros despliegues
+que compartan IP de salida deben usar también esa base/presupuesto; no se debe
+sumar otro consumidor de OFF en esa IP sin coordinar el límite. El espaciado
+conservador favorece la protección de OFF sobre atender ráfagas de códigos nuevos.
+
+Los nuevos registros `off:…` guardan procedencia `api-v3.6`; esta migración no
+reescribe snapshots existentes del diario.
+
+El contrato compartido devuelve `found`, `not-found` o `incomplete`; el producto
+contiene `barcode`, `name` (primero `product_name_es`), `brand`, `per100g`
+(kcal/proteína/carbohidratos/grasa), `servingGrams`, `servingSize`, `unit`,
+`imageUrl`, `source: 'Open Food Facts'`, `license: 'ODbL-1.0'` y `fetchedAt`.
+`packages/contracts` comparte el parser y la validación de plausibilidad: nombre,
+los cuatro nutrientes finitos y no negativos, kcal ≤ 950 y macros ≤ 100 g;
+convierte kJ a kcal si faltan estas. La porción inicial sigue siendo la declarada
+o 100 g/ml; los campos faltantes no se convierten en ceros.
+
+TanStack Query conserva los resultados 24 h con clave `nutrition/barcode/{code}`;
+los reintentos corresponden al backend. La pantalla de escaneo y la revisión del
+producto muestran «Contiene datos de Open Food Facts, disponibles bajo la ODbL»
+con enlaces a la fuente/licencia y «Revisa la etiqueta». Si aparece una imagen,
+se enlaza también su licencia CC BY-SA 3.0. Esta caché operacional está separada
+del catálogo empaquetado; no se importa el dump ni se incorpora un buscador OFF.
+
+Despliegue: aplicar la migración `20261208000003_barcode_cache.sql` antes de
+actualizar el backend y el cliente. No se agrega ninguna variable de entorno.
+
+Pruebas: ruta autenticada con upstream simulado (códigos válidos/incorrectos,
+producto, ausente/incompleto, TTL, caché, concurrencia local, presupuesto,
+429/5xx/timeout), mapper del frontend y pgTAP de restricciones/permisos y reserva
+compartida. No se consulta la API real en los tests. Falta validar la cámara
+con un teléfono y la cobertura de productos chilenos.
 
 ## Edición de registros externos
 

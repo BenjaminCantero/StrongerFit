@@ -5,6 +5,7 @@ import { cors } from 'hono/cors';
 import { bodyLimit } from 'hono/body-limit';
 import { secureHeaders } from 'hono/secure-headers';
 import type { ApiConfig } from './lib/config.ts';
+import { registerBarcode } from './nutrition/barcode.ts';
 import { problem } from './lib/problem.ts';
 import { type AuthEnv, requireAuth } from './middleware/auth.ts';
 
@@ -112,6 +113,8 @@ export function createApp(config: ApiConfig = {}) {
     if (data !== true) return fail(c, 404, 'Sin solicitud', 'No hay una eliminación pendiente que cancelar.');
     return c.json({ status: 'none' as const }, 200);
   });
+
+  registerBarcode(app, config);
 
   app.openAPIRegistry.registerComponent('securitySchemes', 'bearerAuth', {
     type: 'http', scheme: 'bearer', bearerFormat: 'JWT',
