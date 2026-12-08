@@ -15,8 +15,11 @@ const headers = { Authorization: 'Bearer test' };
 const upstream = {
   status: 'success', product: {
     code, product_name: 'Hazelnut spread', product_name_es: 'Crema de avellanas', brands: 'Ferrero, Other',
-    serving_quantity: 15, serving_size: '15 g', image_front_small_url: 'https://images.openfoodfacts.org/example.jpg',
-    nutriments: { 'energy-kcal_100g': 539, proteins_100g: 6.3, carbohydrates_100g: 57.5, fat_100g: 30.9 },
+    serving_quantity: 15, serving_size: '15 g', selected_images: { front: { es: { '200': 'https://images.openfoodfacts.org/example.jpg' } } },
+    nutrition: { aggregated_set: { per: '100g', preparation: 'as_sold', nutrients: {
+      'energy-kcal': { value: 539, unit: 'kcal' }, proteins: { value: 6.3, unit: 'g' },
+      carbohydrates: { value: 57.5, unit: 'g' }, fat: { value: 30.9, unit: 'g' },
+    } } },
   },
 };
 const request = (app = createApp(config), value = code) => app.request(`/v1/nutrition/barcode/${value}`, { headers });
@@ -51,13 +54,24 @@ describe('GET /v1/nutrition/barcode/:code', () => {
     const lookup = BarcodeLookupSchema.parse(await response.json());
     expect(lookup).toMatchObject({ status: 'found', product: { barcode: valid, name: 'Crema de avellanas', brand: 'Ferrero',
       source: 'Open Food Facts', license: 'ODbL-1.0', servingGrams: 15, servingSize: '15 g',
+      imageUrl: 'https://images.openfoodfacts.org/example.jpg',
       per100g: { kcal: 539, protein: 6.3, carbs: 57.5, fat: 30.9 } } });
-    expect(fetchMock.mock.calls[0][0]).toContain(`/api/v3.6/product/${valid}?fields=`);
+    expect(fetchMock.mock.calls[0][0]).toContain(`/api/v3.6/product/${valid}?lc=es&fields=`);
     expect(fetchMock.mock.calls[0][1]).toMatchObject({ headers: { 'User-Agent': 'StrongerFit/0.1.0 (contact via app)' }, redirect: 'error' });
     expect(fetchMock.mock.calls[0][1].signal).toBeInstanceOf(AbortSignal);
     const saved = upsert.mock.calls[0][0];
     expect(Date.parse(saved.expires_at) - Date.parse(saved.fetched_at)).toBe(90 * 86_400_000);
     expect(rpc).toHaveBeenCalledWith('reserve_barcode_request');
+  });
+  it.each(['serving', 'invalid'])('rejects v3 nutrition referenced per %s', async (per) => {
+    fetchMock.mockResolvedValue(Response.json({ ...upstream, product: { ...upstream.product,
+      nutrition: { aggregated_set: { ...upstream.product.nutrition.aggregated_set, per } } } }));
+    expect(await (await request()).json()).toMatchObject({ status: 'incomplete' });
+  });
+  it('uses the v3 per-100ml basis for liquids', async () => {
+    fetchMock.mockResolvedValue(Response.json({ ...upstream, product: { ...upstream.product,
+      nutrition: { aggregated_set: { ...upstream.product.nutrition.aggregated_set, per: '100ml' } } } }));
+    expect(await (await request()).json()).toMatchObject({ status: 'found', product: { unit: 'ml' } });
   });
   it('negative-caches an absent product for one day', async () => {
     fetchMock.mockResolvedValue(new Response(null, { status: 404 }));
@@ -68,7 +82,8 @@ describe('GET /v1/nutrition/barcode/:code', () => {
   });
   it('preserves plausibility checks and the incomplete fallback', async () => {
     fetchMock.mockResolvedValue(Response.json({ ...upstream, product: { ...upstream.product,
-      nutriments: { ...upstream.product.nutriments, proteins_100g: 101 } } }));
+      nutrition: { aggregated_set: { ...upstream.product.nutrition.aggregated_set, nutrients: {
+        ...upstream.product.nutrition.aggregated_set.nutrients, proteins: { value: 101, unit: 'g' } } } } } }));
     expect(await (await request()).json()).toMatchObject({ status: 'incomplete', name: 'Crema de avellanas' });
     expect(upsert.mock.calls[0][0].payload.status).toBe('incomplete');
   });

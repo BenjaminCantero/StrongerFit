@@ -346,7 +346,13 @@ La entrada manual y los estados de producto ausente o incompleto se conservan.
 
 El backend consulta `https://world.openfoodfacts.org/api/v3.6/product/{code}`,
 con `fields` para nombre español/original, marca, nutrientes, porción, imagen y
-campos que permiten reconocer líquidos. Usa
+campos que permiten reconocer líquidos. Se leen los nutrientes normalizados de
+`nutrition.aggregated_set.nutrients` (`value` o `value_computed`) y se exige
+`per: 100g` o `100ml`; porciones y mezclas preparadas se ofrecen como incompletas.
+La base `100ml` determina la unidad líquida. La imagen procede de
+`selected_images.front.es/best[200]` (también se admite
+`front.small.{idioma}`, observado en staging). Estas estructuras reemplazan a los campos
+planos anteriores en API v3.5/v3.3, respectivamente. Usa
 `User-Agent: StrongerFit/0.1.0 (contact via app)` sin datos personales, timeout de
 5 s por intento y hasta dos reintentos ante errores de red, timeout, 429 o 5xx.
 El backoff es de 5 y 10 s y respeta `Retry-After`; si este supera 10 s, devuelve

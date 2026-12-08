@@ -60,6 +60,8 @@ const number = (value: unknown): number | null => {
   const parsed = typeof value === 'string' ? Number(value.replace(',', '.')) : value;
   return typeof parsed === 'number' && Number.isFinite(parsed) && parsed >= 0 ? parsed : null;
 };
+const record = (value: unknown): Record<string, unknown> =>
+  value !== null && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
 const text = (value: unknown): string | null => typeof value === 'string' && value.trim() ? value.trim() : null;
 
 // Líquido si el envase, la porción o la categoría lo indican; si no, gramos.
@@ -82,22 +84,39 @@ export function parseProductResponse(json: unknown): ProductLookup {
   const body = (json && typeof json === 'object' ? json : {}) as { status?: unknown; code?: unknown; product?: Record<string, unknown> };
   if (!body.product || typeof body.product !== 'object' || Array.isArray(body.product) || ![1, 'success', 'success_with_warnings'].includes(body.status as string | number)) return { status: 'not-found' };
   const product = body.product;
-  const nutriments = (product.nutriments ?? {}) as Record<string, unknown>;
+  // v3.5+ replaces flat nutriments with the normalized aggregated nutrient set.
+  const aggregate = record(record(product.nutrition).aggregated_set);
+  const v3 = product.nutrition !== undefined;
+  const nutrients = record(aggregate.nutrients);
+  const legacy = record(product.nutriments);
+  const value = (id: string): number | null => v3
+    ? number(record(nutrients[id]).value) ?? number(record(nutrients[id]).value_computed)
+    : number(legacy[`${id}_100g`]);
   const name = text(product.product_name_es) ?? text(product.product_name);
-  const kj = number(nutriments['energy-kj_100g']);
-  const kcal = number(nutriments['energy-kcal_100g']) ?? (kj === null ? null : kj / 4.184);
-  const protein = number(nutriments.proteins_100g);
-  const carbs = number(nutriments.carbohydrates_100g);
-  const fat = number(nutriments.fat_100g);
+  const kj = value('energy-kj') ?? value('energy');
+  const kcal = value('energy-kcal') ?? (kj === null ? null : kj / 4.184);
+  const protein = value('proteins');
+  const carbs = value('carbohydrates');
+  const fat = value('fat');
+  // Never mistake a serving or prepared mix for 100 g of the product as sold.
+  if (v3 && (!['100g', '100ml'].includes(String(aggregate.per)) || aggregate.preparation === 'prepared')) {
+    return { status: 'incomplete', name };
+  }
   const plausible = kcal !== null && kcal <= 950 && [protein, carbs, fat].every((value) => value !== null && value <= 100);
   if (!name || !plausible) return { status: 'incomplete', name };
   const serving = number(product.serving_quantity);
+  const front = record(record(product.selected_images).front);
+  // The schema documents language/size; deployed servers also return size/language.
+  const small = record(front.small);
+  const image = text(record(front.es)['200']) ?? text(record(front.best)['200'])
+    ?? text(small.es) ?? text(small.best) ?? Object.values(small).map(text).find(Boolean)
+    ?? Object.values(front).map((language) => text(record(language)['200'])).find(Boolean) ?? text(product.image_front_small_url);
   return { status: 'found', product: {
     code: text(product.code) ?? text(body.code) ?? '', name,
     brand: text(product.brands)?.split(',')[0]?.trim() ?? null,
     per100g: { kcal: kcal!, protein: protein!, carbs: carbs!, fat: fat! },
     servingGrams: serving && serving <= 2000 ? serving : null,
-    imageUrl: text(product.image_front_small_url), unit: detectUnit(product),
+    imageUrl: image ?? null, unit: v3 ? (aggregate.per === '100ml' ? 'ml' : 'g') : detectUnit(product),
   } };
 }
 

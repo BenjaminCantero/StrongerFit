@@ -5,8 +5,8 @@ import type { ApiConfig } from '../lib/config.ts';
 import { problem } from '../lib/problem.ts';
 import { type AuthEnv, requireAuth } from '../middleware/auth.ts';
 
-const FIELDS = ['code', 'product_name_es', 'product_name', 'brands', 'nutriments', 'serving_quantity',
-  'serving_size', 'image_front_small_url', 'product_quantity_unit', 'quantity', 'categories_tags'].join(',');
+const FIELDS = ['code', 'product_name_es', 'product_name', 'brands', 'nutrition', 'serving_quantity',
+  'serving_size', 'selected_images', 'product_quantity_unit', 'quantity', 'categories_tags'].join(',');
 const DAY = 86_400_000;
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -67,7 +67,7 @@ async function lookupBarcode(config: ApiConfig, code: string): Promise<BarcodeLo
     const slot = await db.rpc('reserve_barcode_request');
     if (slot.error || slot.data !== true) throw new LookupUnavailable();
     try {
-      response = await fetch(`https://world.openfoodfacts.org/api/v3.6/product/${code}?fields=${FIELDS}`, {
+      response = await fetch(`https://world.openfoodfacts.org/api/v3.6/product/${code}?lc=es&fields=${FIELDS}`, {
         headers: { 'User-Agent': 'StrongerFit/0.1.0 (contact via app)' },
         signal: AbortSignal.timeout(5_000), redirect: 'error',
       });
