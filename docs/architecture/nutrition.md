@@ -384,6 +384,9 @@ que compartan IP de salida deben usar también esa base/presupuesto; no se debe
 sumar otro consumidor de OFF en esa IP sin coordinar el límite. El espaciado
 conservador favorece la protección de OFF sobre atender ráfagas de códigos nuevos.
 
+Los nuevos registros `off:…` guardan procedencia `api-v3.6`; esta migración no
+reescribe snapshots existentes del diario.
+
 El contrato compartido devuelve `found`, `not-found` o `incomplete`; el producto
 contiene `barcode`, `name` (primero `product_name_es`), `brand`, `per100g`
 (kcal/proteína/carbohidratos/grasa), `servingGrams`, `servingSize`, `unit`,
