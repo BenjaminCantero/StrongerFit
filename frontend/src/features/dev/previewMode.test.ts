@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { setPreviewMode, usePreviewMode } from './previewMode';
 
 vi.mock('zustand', () => ({ useStore: (store: { getState: () => unknown }, selector: (state: never) => unknown) => selector(store.getState() as never) }));
-import { setPreviewMode, usePreviewMode } from './previewMode';
 
 afterEach(() => { setPreviewMode(false); vi.unstubAllGlobals(); });
 describe('modo de vista previa', () => {
