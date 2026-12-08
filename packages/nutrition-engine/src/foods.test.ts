@@ -70,6 +70,8 @@ describe('catálogo USDA', () => {
 
   it('exige procedencia completa y mantiene los valores propios no verificados', () => {
     for (const food of foodCatalog) {
+      expect(food.name.trim(), food.id).toBeTruthy();
+      expect(food.name, food.id).not.toMatch(/\b(with|without|cheese|chicken|beef|coffee|juice|soup|cooked|raw)\b/i);
       const source = food.provenance;
       expect(source.source).toBeTruthy();
       expect(source.dataset).toBeTruthy();
@@ -77,6 +79,7 @@ describe('catálogo USDA', () => {
       expect(source.license).toBeTruthy();
       expect(source.importedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       if (food.verified) {
+        expect(food.sourceName?.trim(), food.id).toBeTruthy();
         expect(source.source).toBe('USDA FoodData Central');
         if (source.source !== 'USDA FoodData Central') throw new Error('missing USDA source');
         expect(source.fdcId).toBeGreaterThan(0);
