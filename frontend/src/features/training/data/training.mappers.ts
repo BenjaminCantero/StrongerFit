@@ -66,9 +66,26 @@ export function planFromRows(plan: PlanRow, days: DayRow[], exercises: ExerciseR
 
 // Series completadas de ejercicios del catálogo. En los de tiempo, reps son segundos.
 export function sessionPayload(state: SessionState, meta: { clientId: string; planId: string | null; dayId: string | null; finishedAt: Date }) {
+  const energyByExercise = new Map<string, { exercise_id: string; met: number; estimated_seconds: number }>();
+  for (const exercise of state.exercises) {
+    if (!exercise.exerciseId) continue;
+    const catalog = exerciseById(exercise.exerciseId);
+    const sets = exercise.sets.filter((set) => set.completed).map((set) => ({
+      reps: exercise.measure === 'duration' ? null : set.reps,
+      durationSeconds: exercise.measure === 'duration' ? set.reps : null,
+      kind: set.calibration ? 'calibration' as const : 'work' as const,
+    }));
+    if (!catalog || !sets.length) continue;
+    const seconds = Math.round(estimatedSeconds({ exerciseId: catalog.id, met: catalog.met, sets,
+      restSeconds: exercise.restSeconds, tempo: exercise.tempo }));
+    const current = energyByExercise.get(catalog.id);
+    energyByExercise.set(catalog.id, { exercise_id: catalog.id, met: catalog.met,
+      estimated_seconds: (current?.estimated_seconds ?? 0) + seconds });
+  }
   return {
     client_id: meta.clientId, plan_id: meta.planId, day_id: meta.dayId, title: state.title,
     started_at: new Date(meta.finishedAt.getTime() - state.elapsedMs).toISOString(), finished_at: meta.finishedAt.toISOString(),
+    finished_on: todayDateKey(meta.finishedAt),
     sets: state.exercises.flatMap((exercise, position) => {
       const exerciseId = exercise.exerciseId;
       if (!exerciseId) return [];
@@ -81,18 +98,7 @@ export function sessionPayload(state: SessionState, meta: { clientId: string; pl
       }));
     }),
     energy_rule_version: ENERGY_RULE_VERSION,
-    energy: state.exercises.flatMap((exercise) => {
-      if (!exercise.exerciseId) return [];
-      const catalog = exerciseById(exercise.exerciseId);
-      const sets = exercise.sets.filter((set) => set.completed).map((set) => ({
-        reps: exercise.measure === 'duration' ? null : set.reps,
-        durationSeconds: exercise.measure === 'duration' ? set.reps : null,
-        kind: set.calibration ? 'calibration' as const : 'work' as const,
-      }));
-      return catalog && sets.length ? [{ exercise_id: catalog.id, met: catalog.met,
-        estimated_seconds: Math.round(estimatedSeconds({ exerciseId: catalog.id, met: catalog.met, sets,
-          restSeconds: exercise.restSeconds, tempo: exercise.tempo })) }] : [];
-    }),
+    energy: [...energyByExercise.values()],
   };
 }
 export type SessionPayload = ReturnType<typeof sessionPayload>;

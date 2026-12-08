@@ -26,7 +26,7 @@ describe('catálogo de ejercicios', () => {
 
   it('patrón, tipo y sustitutos son válidos (SRS 8.11)', () => {
     const ids = new Set(catalog.map((exercise) => exercise.id));
-    const patterns = ['squat', 'hinge', 'lunge', 'push-h', 'push-v', 'pull-h', 'pull-v', 'core', 'arms', 'calves'];
+    const patterns = ['squat', 'hinge', 'lunge', 'push-h', 'push-v', 'pull-h', 'pull-v', 'core', 'arms', 'calves', 'cardio'];
     for (const exercise of catalog) {
       expect(patterns, exercise.id).toContain(exercise.pattern);
       expect(['compound', 'isolation', 'isometric'], exercise.id).toContain(exercise.kind);
@@ -34,6 +34,13 @@ describe('catálogo de ejercicios', () => {
       expect(exercise.substitutes, exercise.id).not.toContain(exercise.id);
       expect(exercise.substitutes.every((id) => ids.has(id)), exercise.id).toBe(true);
     }
+  });
+
+  it('no ofrece cardio como sustituto de ejercicios de fuerza', () => {
+    for (const exercise of catalog.filter((item) => item.pattern !== 'cardio')) {
+      expect(exercise.substitutes.every((id) => catalog.find((item) => item.id === id)?.pattern !== 'cardio'), exercise.id).toBe(true);
+    }
+    expect(catalog.filter((item) => item.pattern === 'cardio').every((item) => item.substitutes.length === 0)).toBe(true);
   });
 
   it('declara versión, fuente, licencia, fecha y estado de revisión (RNF-28)', () => {

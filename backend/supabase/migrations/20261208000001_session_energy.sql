@@ -49,18 +49,25 @@ begin
   from jsonb_to_recordset(coalesce(payload -> 'sets', '[]')) as s (id uuid, exercise_id text, exercise_position smallint, set_number smallint, weight_kg numeric, reps smallint, duration_seconds integer, completed boolean, kind text, reserve smallint, estimated boolean);
 
   select weight_kg into weight from public.body_measurements
-    where user_id = (select auth.uid()) and measured_on <= ((payload ->> 'finished_at')::timestamptz at time zone 'UTC')::date and weight_kg is not null
+    where user_id = (select auth.uid()) and measured_on <= coalesce((payload ->> 'finished_on')::date, ((payload ->> 'finished_at')::timestamptz at time zone 'UTC')::date) and weight_kg is not null
     order by measured_on desc, created_at desc limit 1;
   energy := coalesce(payload -> 'energy', '[]'::jsonb);
   duration_seconds := extract(epoch from ((payload ->> 'finished_at')::timestamptz - (payload ->> 'started_at')::timestamptz));
-  select sum(e.estimated_seconds * (e.met - 1)) into total_factor
-    from jsonb_to_recordset(energy) as e(exercise_id text, met numeric, estimated_seconds integer);
+  select sum(e.estimated_seconds * (e.met - 1)) into total_factor from (
+    select e.exercise_id, max(e.met) as met, sum(e.estimated_seconds) as estimated_seconds
+    from jsonb_to_recordset(energy) as e(exercise_id text, met numeric, estimated_seconds integer)
+    group by e.exercise_id
+  ) e;
   if weight is not null and coalesce(total_factor, 0) > 0 and duration_seconds > 0 then
     insert into public.session_exercise_energy (session_id, exercise_id, met, estimated_seconds, kcal, weight_kg, rule_version)
     select _session_id, e.exercise_id, e.met, e.estimated_seconds,
       round(((e.met - 1) * 3.5 * weight / 200 * (duration_seconds / 60) * (e.estimated_seconds * (e.met - 1)) / total_factor) / 5) * 5,
       weight, coalesce(payload ->> 'energy_rule_version', 'energy-met-v1')
-    from jsonb_to_recordset(energy) as e(exercise_id text, met numeric, estimated_seconds integer);
+    from (
+      select e.exercise_id, max(e.met) as met, sum(e.estimated_seconds) as estimated_seconds
+      from jsonb_to_recordset(energy) as e(exercise_id text, met numeric, estimated_seconds integer)
+      group by e.exercise_id
+    ) e;
     select coalesce(sum(see.kcal), 0) into total_kcal from public.session_exercise_energy see where see.session_id = _session_id;
   end if;
   update public.workout_sessions set energy_kcal = total_kcal, energy_weight_kg = weight,

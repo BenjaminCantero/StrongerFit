@@ -52,11 +52,12 @@ export async function fetchTrainingHistory(): Promise<{ workouts: WorkoutRecord[
 }
 
 export async function fetchTrainingBurnedKcal(date: string): Promise<number> {
-  const start = `${date}T00:00:00.000Z`;
-  const end = new Date(`${date}T00:00:00.000Z`);
-  end.setUTCDate(end.getUTCDate() + 1);
+  const [year, month, day] = date.split('-').map(Number);
+  const start = new Date(year!, month! - 1, day!);
+  const end = new Date(start);
+  end.setDate(end.getDate() + 1);
   const rows = unwrap(await db().from('workout_sessions').select('energy_kcal')
-    .gte('finished_at', start).lt('finished_at', end.toISOString())) as { energy_kcal: number }[] | null;
+    .gte('finished_at', start.toISOString()).lt('finished_at', end.toISOString())) as { energy_kcal: number }[] | null;
   return (rows ?? []).reduce((sum, row) => sum + (row.energy_kcal ?? 0), 0);
 }
 

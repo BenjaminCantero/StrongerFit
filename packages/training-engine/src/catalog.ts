@@ -1,7 +1,7 @@
 // Catálogo propio de movimientos genéricos, sin imágenes ni contenido de terceros (BR-14, BR-26).
 // Las zonas contraindicadas son una lista provisional pendiente de revisión profesional (SRS 8.11, 8.12).
 export type Equipment = 'bodyweight' | 'dumbbells' | 'barbell' | 'machines' | 'bands';
-export type Pattern = 'squat' | 'hinge' | 'lunge' | 'push-h' | 'push-v' | 'pull-h' | 'pull-v' | 'core' | 'arms' | 'calves';
+export type Pattern = 'squat' | 'hinge' | 'lunge' | 'push-h' | 'push-v' | 'pull-h' | 'pull-v' | 'core' | 'arms' | 'calves' | 'cardio';
 export type Kind = 'compound' | 'isolation' | 'isometric';
 export type Muscle = 'chest' | 'back' | 'shoulders' | 'biceps' | 'triceps' | 'forearms' | 'quads' | 'hamstrings' | 'glutes' | 'calves' | 'core';
 export type Difficulty = 'beginner' | 'intermediate' | 'advanced';
@@ -19,7 +19,7 @@ export type Exercise = {
   met: number;
 };
 
-export const CATALOG_VERSION = 'catalogo-0.2';
+export const CATALOG_VERSION = 'catalogo-0.3';
 export const CATALOG_SOURCE = { source: 'Elaboración propia', license: 'Propia', date: '2026-11-01', reviewed: false } as const;
 
 export const muscleLabels: Record<Muscle, string> = {
@@ -190,14 +190,14 @@ const rows: Row[] = [
   ['barbell-calf-raise', 'Elevación de talones con barra', 'calves', [], 'calves', 'isolation', ['barbell'], 'intermediate', ['back'], 'Con la barra sobre la espalda alta, sube sobre las puntas y baja controlado.'],
   ['leg-press-calf-raise', 'Elevación de talones en prensa', 'calves', [], 'calves', 'isolation', ['machines'], 'beginner', 'none-validated', 'En la prensa, apoya solo la punta de los pies y empuja extendiendo los tobillos.'],
   // Cardio: se registra por duración en segundos, igual que los isométricos.
-  ['walk-brisk', 'Caminata rápida', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'beginner', 'none-validated', 'Camina a un paso vivo que eleve la respiración, pero que aún permita hablar en frases cortas.'],
-  ['run-easy', 'Trote suave', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'beginner', ['knee'], 'Corre a un ritmo cómodo y sostenible, manteniendo una zancada controlada.'],
-  ['run-moderate', 'Carrera moderada', 'quads', ['calves', 'glutes'], 'lunge', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Corre a ritmo moderado, con respiración exigente pero estable.'],
-  ['stationary-bike', 'Bicicleta estática', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['machines'], 'beginner', ['knee'], 'Pedalea con una resistencia moderada y una cadencia uniforme.'],
-  ['outdoor-bike', 'Ciclismo al aire libre', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Pedalea en exterior a ritmo continuo, respetando las condiciones del trayecto.'],
-  ['elliptical', 'Elíptica', 'quads', ['glutes', 'calves'], 'lunge', 'compound', ['machines'], 'beginner', ['knee'], 'Mantén un movimiento continuo y una resistencia que eleve la respiración.'],
-  ['rowing-ergometer', 'Remo ergómetro', 'back', ['quads', 'core'], 'pull-h', 'compound', ['machines'], 'intermediate', ['back'], 'Empuja con las piernas, acompaña con el tronco y termina tirando del asa hacia el abdomen.'],
-  ['jump-rope', 'Saltar la cuerda', 'calves', ['quads', 'core'], 'calves', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Salta bajo y suave, girando la cuerda con las muñecas y aterrizando sobre la punta de los pies.'],
+  ['walk-brisk', 'Caminata rápida', 'quads', ['calves', 'glutes'], 'cardio', 'compound', ['bodyweight'], 'beginner', 'none-validated', 'Camina a un paso vivo que eleve la respiración, pero que aún permita hablar en frases cortas.'],
+  ['run-easy', 'Trote suave', 'quads', ['calves', 'glutes'], 'cardio', 'compound', ['bodyweight'], 'beginner', ['knee'], 'Corre a un ritmo cómodo y sostenible, manteniendo una zancada controlada.'],
+  ['run-moderate', 'Carrera moderada', 'quads', ['calves', 'glutes'], 'cardio', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Corre a ritmo moderado, con respiración exigente pero estable.'],
+  ['stationary-bike', 'Bicicleta estática', 'quads', ['glutes', 'calves'], 'cardio', 'compound', ['machines'], 'beginner', ['knee'], 'Pedalea con una resistencia moderada y una cadencia uniforme.'],
+  ['outdoor-bike', 'Ciclismo al aire libre', 'quads', ['glutes', 'calves'], 'cardio', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Pedalea en exterior a ritmo continuo, respetando las condiciones del trayecto.'],
+  ['elliptical', 'Elíptica', 'quads', ['glutes', 'calves'], 'cardio', 'compound', ['machines'], 'beginner', ['knee'], 'Mantén un movimiento continuo y una resistencia que eleve la respiración.'],
+  ['rowing-ergometer', 'Remo ergómetro', 'back', ['quads', 'core'], 'cardio', 'compound', ['machines'], 'intermediate', ['back'], 'Empuja con las piernas, acompaña con el tronco y termina tirando del asa hacia el abdomen.'],
+  ['jump-rope', 'Saltar la cuerda', 'calves', ['quads', 'core'], 'cardio', 'compound', ['bodyweight'], 'intermediate', ['knee'], 'Salta bajo y suave, girando la cuerda con las muñecas y aterrizando sobre la punta de los pies.'],
 ];
 
 const rank: Record<Difficulty, number> = { beginner: 0, intermediate: 1, advanced: 2 };
@@ -209,7 +209,7 @@ const base = rows.map(([id, name, primary, secondary, pattern, kind, equipment, 
 export const catalog: Exercise[] = base.map((exercise) => {
   const distance = (other: (typeof base)[number]) => [Number(other.primary !== exercise.primary), Number(other.kind !== exercise.kind),
     Math.abs(rank[other.difficulty] - rank[exercise.difficulty])];
-  const substitutes = base.filter((other) => other.id !== exercise.id && other.pattern === exercise.pattern
+  const substitutes = exercise.pattern === 'cardio' ? [] : base.filter((other) => other.id !== exercise.id && other.pattern === exercise.pattern
     && (other.kind === 'isometric') === (exercise.kind === 'isometric'))
     .sort((a, b) => { const [x, y] = [distance(a), distance(b)]; return x[0]! - y[0]! || x[1]! - y[1]! || x[2]! - y[2]!; })
     .map((other) => other.id);
