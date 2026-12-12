@@ -16,7 +16,7 @@ describe('minuta semanal', () => {
     const first = plan();
     expect(first.days).toHaveLength(7);
     expect(first.days.every((day) => day.meals.map((meal) => meal.meal).join() === 'breakfast,lunch,snack,dinner')).toBe(true);
-    expect(first).toMatchObject({ ruleVersion: 'minuta-0.2', catalogVersion: 'usda-sr-fndds-2021-2023-cl-5', tolerance: 0.1 });
+    expect(first).toMatchObject({ ruleVersion: 'minuta-0.2', catalogVersion: 'usda-sr-fndds-recetas-cl-6', tolerance: 0.1 });
     expect(plan()).toEqual(first);
   });
 
@@ -47,7 +47,7 @@ describe('minuta semanal', () => {
   });
 
   it('distingue alérgenos conocidos, nombres de alimentos y exclusiones no reconocidas', () => {
-    expect(resolveRestrictions(['Gluten', 'brócoli', 'cilantro'], '')).toEqual({ tags: ['gluten'], names: ['brocoli'], unmatched: ['cilantro'], diet: null });
+    expect(resolveRestrictions(['Gluten', 'brócoli', 'cilantro', 'cochayuyo'], '')).toEqual({ tags: ['gluten'], names: ['brocoli', 'cilantro'], unmatched: ['cochayuyo'], diet: null });
   });
 
   it('informa qué bloquea la minuta cuando las restricciones no dejan opciones, sin ignorarlas', () => {

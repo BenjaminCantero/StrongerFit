@@ -30,7 +30,8 @@ export function FoodSourcesScreen() {
     </Card>
     <Card style={styles.card}>
       <AppText variant="heading" accessibilityRole="header">Recetas propias de StrongerFit</AppText>
-      <AppText>Las recetas propias son estimaciones, están marcadas como no verificadas y pueden variar según los ingredientes y la preparación. No se atribuyen a USDA ni están cubiertas por su licencia CC0.</AppText>
+      <AppText>Las recetas chilenas de StrongerFit llevan la etiqueta «Estimado». Sus nutrientes se calculan sumando ingredientes del catálogo y ajustando al peso final cocido y la porción. Pueden variar según los ingredientes y la preparación; aún no tienen revisión nutricionista.</AppText>
+      <AppText tone="muted">Recetas chilenas, versión 1.0.0: formulaciones propias bajo CC0 1.0, disponibles para registro manual y excluidas de las minutas automáticas. La receta es de StrongerFit; USDA aporta los datos de sus ingredientes. Otros alimentos propios no verificados conservan su procedencia original.</AppText>
       <AppText tone="muted">Las estimaciones no reemplazan la orientación de un profesional de la salud.</AppText>
     </Card>
     <AppText variant="caption" tone="muted">Versión del catálogo: {FOOD_CATALOG_VERSION}</AppText>

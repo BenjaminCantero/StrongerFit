@@ -52,7 +52,7 @@ are unofficial transcriptions and do not imply endorsement.
 
 - Source: https://fdc.nal.usda.gov/
 - Datasets: SR Legacy, April 2018; Survey (FNDDS) 2021–2023, published October 31, 2024.
-- Used in: `packages/nutrition-engine/src/foods.generated.ts` (853 foods: 482 SR Legacy imported 2026-11-09, 2026-11-26 and 2026-12-04; 371 FNDDS imported 2026-12-08).
+- Used in: `packages/nutrition-engine/src/foods.generated.ts` (866 foods: 495 SR Legacy imported 2026-11-09, 2026-11-26, 2026-12-04 and 2026-12-12; 371 FNDDS imported 2026-12-08).
 - License: CC0 1.0 Universal, public domain:
   https://creativecommons.org/publicdomain/zero/1.0/
 - Licensing and requested attribution: https://fdc.nal.usda.gov/api-guide/#bkmk-9
@@ -72,6 +72,21 @@ identified separately and are not attributed to USDA or covered by its dedicatio
 Foundation Foods October 2026 was consulted for equivalence review only; no
 Foundation nutrient records were incorporated. See `docs/architecture/nutrition.md`
 and `packages/nutrition-engine/data/{usda,fndds}-release.json` for reproduction and hashes.
+
+## StrongerFit Chilean recipes
+
+StrongerFit dedicates its 48 original recipe formulations in
+`packages/nutrition-engine/data/chilean-recipes.json` (Recetas chilenas 1.0.0) to
+the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Their nutrients are estimates computed from catalog ingredients and declared
+cooked yield, not USDA recipe records. Every recipe retains ingredient IDs,
+grams, yield, portion and assumptions. USDA's ingredient data remains attributed
+above. Existing local unverified foods retain their original provenance; this
+dedication applies to the new recipe formulations. See
+`docs/architecture/chilean-recipes-validation.md` for approximations and reused
+USDA concepts. Nutritionist review has not been performed for these estimates.
 
 ## Open Food Facts
 

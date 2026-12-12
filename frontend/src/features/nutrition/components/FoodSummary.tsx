@@ -11,6 +11,7 @@ import { formatKcal } from '../presentation';
 
 export function FoodSummary({ food }: { food: Food }) {
   const [expanded, setExpanded] = useState(false);
+  const recipe = food.provenance?.estimated === true ? food.provenance : null;
   return (
     <Card tone="low" style={styles.card}>
       <View style={styles.top}>
@@ -19,9 +20,10 @@ export function FoodSummary({ food }: { food: Food }) {
           {foodImages[food.id] && <Image source={foodImages[food.id]} style={styles.photo} />}
         </View>
         <View style={styles.description}>
-          <AppText variant="label" tone="muted">{food.verified ? 'Alimento del catálogo USDA' : 'Alimento no verificado'}</AppText>
+          <AppText variant="label" tone="muted">{recipe ? 'Estimado' : food.verified ? 'Alimento del catálogo USDA' : 'Alimento no verificado'}</AppText>
           <AppText variant="header" accessibilityRole="header">{food.name}</AppText>
           <AppText variant="caption" tone="muted">Base: {formatKcal(food.per100g.kcal)} kcal / 100 g</AppText>
+          {recipe && <AppText variant="caption" tone="muted">Receta StrongerFit · calculada con ingredientes</AppText>}
         </View>
       </View>
       <AppPressable accessibilityRole="button" accessibilityLabel="Ver fuente" accessibilityState={{ expanded }} onPress={() => setExpanded(!expanded)} style={styles.note}>
@@ -32,6 +34,7 @@ export function FoodSummary({ food }: { food: Food }) {
         <Ionicons name="information-circle-outline" size={16} color={colors.brand} />
         <AppText variant="caption" tone="muted" style={styles.noteText}>{food.provenance?.source === 'USDA FoodData Central'
           ? `Fuente: USDA FoodData Central · ${food.provenance.dataset} ${food.provenance.version} · FDC ${food.provenance.fdcId} · ${food.provenance.license}. Importado: ${food.provenance.importedAt}.${food.sourceName ? ` Descripción original: ${food.sourceName}.` : ''}`
+          : recipe ? `Fuente: StrongerFit · ${recipe.dataset} ${recipe.version} · ${recipe.license}. Estimado a partir de ${recipe.ingredients.length} ingredientes y ${recipe.yield.cookedGrams} g de rendimiento (${recipe.yield.servings} ${recipe.yield.servings === 1 ? 'porción' : 'porciones'}). ${recipe.reason} Sin revisión nutricionista; disponible para registro manual.`
           : 'Fuente: catálogo propio de StrongerFit. Valores aproximados, no verificados. Disponible para registro manual; excluido de los planes de comidas automáticos.'}</AppText>
       </View>}
     </Card>

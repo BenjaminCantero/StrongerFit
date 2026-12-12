@@ -119,6 +119,8 @@ REVIEWED = {
     'budín de pan': ['pudín de pan'],
     'flan': ['flan de leche'],
     'arroz con leche de postre': ['postre de arroz con leche'],
+    'sándwich de bistec y queso en pan blanco': ['barros luco', 'barros luco estilo USDA'],
+    'pasta con salsa de tomate y carne casera': ['tallarines con salsa', 'tallarines con salsa de pino', 'fideos con pino'],
     'torta selva negra': ['pastel selva negra'],
     'torta de helado': ['pastel de helado'],
     'brazo de reina con mermelada': ['brazo de gitano con mermelada'],
