@@ -5,6 +5,7 @@ import original from '../data/usda-release.json';
 import local from '../data/unverified-foods.json';
 import fndds from '../data/fndds-mapping.json';
 import fnddsRelease from '../data/fndds-release.json';
+import recipes from '../data/chilean-recipes.json';
 
 const targets = { kcal: 2100, protein: 130, carbs: 230, fat: 65 };
 
@@ -18,7 +19,7 @@ describe('catálogo USDA', () => {
     expect(foodCatalog.filter((food) => food.verified === true).length).toBeGreaterThanOrEqual(300);
     expect(fndds.length).toBeGreaterThanOrEqual(300);
     expect(fndds.length).toBeLessThanOrEqual(500);
-    expect(ids).toHaveLength(496 + fndds.length);
+    expect(ids).toHaveLength(496 + fndds.length + 13 + recipes.recipes.length);
     for (const role of ['protein', 'dairy', 'carb', 'veg', 'fruit', 'fat']) {
       expect(foodCatalog.filter((food) => food.role === role).length).toBeGreaterThanOrEqual(30);
     }
@@ -27,7 +28,7 @@ describe('catálogo USDA', () => {
 
   it('cada ítem USDA conserva su fecha de importación y los originales no cambian', () => {
     // Lote original (manifiesto), ampliación CO-01 y alimentos comunes en Chile. Una fecha nueva exige actualizar esta lista a propósito.
-    const allowed = new Set([original.importedAt, '2026-11-26', '2026-12-04', fnddsRelease.importedAt]);
+    const allowed = new Set([original.importedAt, '2026-11-26', '2026-12-04', fnddsRelease.importedAt, '2026-12-12']);
     expect(original.importedAt).toBe('2026-11-09');
     for (const food of foodCatalog) {
       if (!food.verified) continue;
@@ -60,7 +61,7 @@ describe('catálogo USDA', () => {
 
   it('la ampliación del diario conserva la selección de minutas e intercambios', () => {
     const input = { targets, exclusions: [], dietFocus: '' };
-    const base = foodCatalog.filter((food) => food.provenance.dataset !== 'FNDDS');
+    const base = foodCatalog.filter((food) => food.provenance.dataset !== 'FNDDS' && food.provenance.importedAt !== '2026-12-12');
     const before = generateMealPlan({ ...input, foods: base });
     const after = generateMealPlan(input);
     expect(after).toEqual(before);
@@ -84,7 +85,7 @@ describe('catálogo USDA', () => {
         if (source.source !== 'USDA FoodData Central') throw new Error('missing USDA source');
         expect(source.fdcId).toBeGreaterThan(0);
         expect(source.license).toBe('CC0-1.0');
-      } else {
+      } else if (!source.estimated) {
         expect(source.source).toBe('StrongerFit');
         expect(food).toEqual(local.find((entry) => entry.id === food.id));
       }
@@ -100,7 +101,11 @@ describe('catálogo USDA', () => {
       expect(n.protein + n.carbs + n.fat, food.id).toBeLessThanOrEqual(101);
       // USDA uses specific Atwater factors and carbohydrate by difference includes fiber.
       // Absolute allowance handles low-energy vegetables; relative allowance handles seeds/nuts.
-      expect(Math.abs(n.kcal - (n.protein * 4 + n.carbs * 4 + n.fat * 9)), food.id)
+      // Cinnamon and dry yeast have 53.1 and 26.9 g fiber/100 g respectively
+      // (pinned official SR CSV, nutrient 1079).
+      // Carbohydrate by difference includes it: use 2 kcal/g for that fiber.
+      const fiberCorrection = ({ 'usda-171320': 53.1, 'usda-175043': 26.9 }[food.id] ?? 0) * 2;
+      expect(Math.abs(n.kcal - (n.protein * 4 + n.carbs * 4 + n.fat * 9 - fiberCorrection)), food.id)
         .toBeLessThanOrEqual(Math.max(20, n.kcal * 0.2));
     }
     expect(foodCatalog.find((food) => food.id === 'chicken')?.per100g)
@@ -119,7 +124,7 @@ describe('catálogo USDA', () => {
         expect(portion.label, food.id).toMatch(/^1 [a-záéíóúñ ]+$/);
         labels.add(portion.label);
       }
-      if (!food.verified) expect(food.portions).toEqual([]);
+      if (!food.verified && !food.provenance.estimated) expect(food.portions).toEqual([]);
     }
     expect(foodCatalog.filter((food) => food.portions.length > 0).length).toBeGreaterThanOrEqual(200);
     expect(foodCatalog.find((food) => food.id === 'eggs')?.portions).toContainEqual({ label: '1 unidad grande', grams: 50 });

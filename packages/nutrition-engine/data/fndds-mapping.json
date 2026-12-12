@@ -4821,6 +4821,8 @@
     "sourceName": "Cheese steak sandwich or sub on white",
     "name": "Sándwich de bistec y queso en pan blanco",
     "synonyms": [
+      "barros luco",
+      "barros luco estilo USDA",
       "pan con bistec y queso en pan blanco"
     ],
     "role": "carb",
@@ -9892,6 +9894,9 @@
     "sourceName": "Pasta with tomato-based sauce and meat, home recipe",
     "name": "Pasta con salsa de tomate y carne casera",
     "synonyms": [
+      "tallarines con salsa",
+      "tallarines con salsa de pino",
+      "fideos con pino",
       "fideos con salsa de tomate y carne casera"
     ],
     "role": "carb",

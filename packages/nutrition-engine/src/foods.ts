@@ -1,4 +1,4 @@
-export const FOOD_CATALOG_VERSION = 'usda-sr-fndds-2021-2023-cl-5';
+export const FOOD_CATALOG_VERSION = 'usda-sr-fndds-recetas-cl-6';
 
 export type Nutrients = { kcal: number; protein: number; carbs: number; fat: number };
 export type FoodRole = 'protein' | 'dairy' | 'carb' | 'veg' | 'fruit' | 'fat';
@@ -21,7 +21,9 @@ export type CatalogFood = {
 };
 
 export type FoodProvenance =
-  | { source: 'USDA FoodData Central'; fdcId: number; dataset: 'SR Legacy' | 'Foundation' | 'FNDDS'; version: string; license: 'CC0-1.0'; importedAt: string }
-  | { source: 'StrongerFit'; dataset: string; version: string; license: string; importedAt: string; reason: string };
+  | { source: 'USDA FoodData Central'; fdcId: number; dataset: 'SR Legacy' | 'Foundation' | 'FNDDS'; version: string; license: 'CC0-1.0'; importedAt: string; estimated?: never }
+  | { source: 'StrongerFit'; dataset: string; version: string; license: string; importedAt: string; reason: string; estimated?: never }
+  | { source: 'StrongerFit'; dataset: 'Recetas chilenas'; version: string; license: 'CC0-1.0'; importedAt: string; reason: string;
+      estimated: true; ingredients: readonly { foodId: string; grams: number }[]; yield: { cookedGrams: number; servings: number } };
 
 export { foodCatalog } from './foods.generated';

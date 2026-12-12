@@ -1,0 +1,2424 @@
+{
+  "source": "StrongerFit",
+  "dataset": "Recetas chilenas",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "importedAt": "2026-12-12",
+  "comment": "Formulaciones originales de StrongerFit para registro manual, sin revisión nutricionista. Son supuestos de cocina casera, no transcripciones de una fuente externa. Los gramos son peso comestible en el estado (crudo/cocido) nombrado por cada ingrediente del catálogo. Yield es el peso final cocido o montado, sin huesos, cáscaras ni envoltorios. Toda el agua y aceite absorbido figuran como ingredientes; la diferencia de masa es agua evaporada, sin factores adicionales de retención. No se infiere ausencia de alérgenos; se heredan todas las etiquetas. Nutrientes calculados por el importador, nunca declarados aquí.",
+  "mergedConcepts": [
+    {
+      "foodId": "usda-168555",
+      "names": [
+        "puré de papas",
+        "puré casero"
+      ],
+      "comment": "Equivalente SR Legacy con leche entera y mantequilla; se agregan sinónimos, no una receta duplicada."
+    },
+    {
+      "foodId": "fndds-2705685",
+      "names": [
+        "arroz con leche"
+      ],
+      "comment": "Equivalente FNDDS de postre de arroz con leche; nombre y sinónimos existentes suficientes, sin entrada nueva."
+    },
+    {
+      "foodId": "fndds-2706960",
+      "names": [
+        "barros luco"
+      ],
+      "comment": "Se reutiliza el concepto de bistec y queso en pan blanco FNDDS, con sinónimos chilenos; no se afirma que el pan ni la porción sean chilenos."
+    },
+    {
+      "foodId": "fndds-2708838",
+      "names": [
+        "tallarines con salsa",
+        "tallarines con salsa de pino",
+        "fideos con pino"
+      ],
+      "comment": "Pasta con tomate y carne casera FNDDS ya cubre este concepto; se agregan sinónimos y se conserva fuente y porción USDA."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "cl-cazuela-vacuno",
+      "name": "Cazuela de vacuno",
+      "synonyms": [
+        "cazuela de carne",
+        "cazuela vacuno"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-174050",
+          "grams": 480
+        },
+        {
+          "foodId": "potato",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 320
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 280
+        },
+        {
+          "foodId": "rice",
+          "grams": 120
+        },
+        {
+          "foodId": "carrot",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 800
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 700.0
+      },
+      "comment": "Supuesto casero: 120 g de vacuno braseado comestible por plato; verduras y arroz ya cocidos según catálogo. Agua representa caldo sin grasa adicional; rendimiento sin huesos.",
+      "yield": {
+        "cookedGrams": 2800,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-cazuela-pollo",
+      "name": "Cazuela de pollo",
+      "synonyms": [
+        "cazuela ave",
+        "cazuela pollo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-172389",
+          "grams": 480
+        },
+        {
+          "foodId": "potato",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 320
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 280
+        },
+        {
+          "foodId": "rice",
+          "grams": 120
+        },
+        {
+          "foodId": "carrot",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 800
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 700.0
+      },
+      "comment": "Supuesto casero: trutro sin piel guisado, 120 g comestibles por plato; arroz y verduras cocidos, caldo modelado con agua. Peso final sin huesos.",
+      "yield": {
+        "cookedGrams": 2800,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-porotos-riendas",
+      "name": "Porotos con riendas",
+      "synonyms": [
+        "porotos riendas",
+        "frijoles con fideos"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-173736",
+          "grams": 900
+        },
+        {
+          "foodId": "pasta",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 160
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-169230",
+          "grams": 10
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 350
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Versión casera sin longaniza: porotos cranberry cocidos como aproximación a poroto tórtola; fideos y zapallo cocidos. Sofrito con 10 g de aceite por plato; caldo retenido incluido.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-porotos-granados",
+      "name": "Porotos granados con mazamorra",
+      "synonyms": [
+        "porotos granados",
+        "porotos con mazamorra"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-173736",
+          "grams": 1000
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-172232",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 300
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 600.0
+      },
+      "comment": "Aproximación casera: porotos cranberry cocidos sustituyen granados frescos desgranados; choclo cocido molido y albahaca. No incluye longaniza; se declara la diferencia de variedad.",
+      "yield": {
+        "cookedGrams": 2400,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-charquican",
+      "name": "Charquicán de vacuno",
+      "synonyms": [
+        "charquican",
+        "charquicán con carne"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-171794",
+          "grams": 400
+        },
+        {
+          "foodId": "potato",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-170420",
+          "grams": 160
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 160
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 160
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 35
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 100
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 500.0
+      },
+      "comment": "Supuesto casero: 100 g de carne molida cocida y 175 g de papa cocida por plato; zapallo, choclo y arvejas cocidos. Sin huevo frito de acompañamiento.",
+      "yield": {
+        "cookedGrams": 2000,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-pastel-choclo",
+      "name": "Pastel de choclo",
+      "synonyms": [
+        "pastel de maíz",
+        "pastel choclo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169999",
+          "grams": 1100
+        },
+        {
+          "foodId": "usda-171794",
+          "grams": 350
+        },
+        {
+          "foodId": "usda-172389",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 200
+        },
+        {
+          "foodId": "eggs",
+          "grams": 100
+        },
+        {
+          "foodId": "olives",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-168165",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 25
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-172232",
+          "grams": 10
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero de cuatro fuentes: pastelera con choclo cocido molido y leche; pino con carne y pollo cocidos, huevo duro, aceituna y pasas. Horneado reduce agua hasta 2200 g.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-humitas",
+      "name": "Humitas",
+      "synonyms": [
+        "humita",
+        "humitas chilenas"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169999",
+          "grams": 1100
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-172232",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 45
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 250.0
+      },
+      "comment": "Supuesto casero: seis humitas sin envoltura; choclo cocido molido como base, cebolla y albahaca. Aceite de sofrito retenido; pérdida de agua a 1500 g.",
+      "yield": {
+        "cookedGrams": 1500,
+        "servings": 6
+      }
+    },
+    {
+      "id": "cl-empanada-pino",
+      "name": "Empanada de pino al horno",
+      "synonyms": [
+        "empanada de pino",
+        "empanada horno"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 280
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 80
+        },
+        {
+          "foodId": "usda-171794",
+          "grams": 350
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 400
+        },
+        {
+          "foodId": "eggs",
+          "grams": 100
+        },
+        {
+          "foodId": "olives",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-168165",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 225.0
+      },
+      "comment": "Supuesto casero: ocho empanadas grandes con masa de harina y mantequilla, pino de carne ya cocida y cebolla cruda. Huevo duro, aceituna y pasas; evaporación al horno, sin aceite de fritura.",
+      "yield": {
+        "cookedGrams": 1800,
+        "servings": 8
+      }
+    },
+    {
+      "id": "cl-empanada-queso",
+      "name": "Empanada de queso frita",
+      "synonyms": [
+        "empanada queso",
+        "empanada frita de queso"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171241",
+          "grams": 320
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 90
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 130.0
+      },
+      "comment": "Supuesto casero: ocho unidades; gouda como sustituto de queso mantecoso. Los 90 g de aceite son absorción total estimada (11,25 g/unidad), no volumen de la freidora; fritura pierde agua.",
+      "yield": {
+        "cookedGrams": 1040,
+        "servings": 8
+      }
+    },
+    {
+      "id": "cl-sopaipillas",
+      "name": "Sopaipillas",
+      "synonyms": [
+        "sopaipilla",
+        "sopaipillas con zapallo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 100
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 50.0
+      },
+      "comment": "Supuesto casero: veinte sopaipillas de 50 g; zapallo cocido y harina. Aceite representa 6 g absorbidos por unidad, con evaporación del agua; no incluye pebre ni chancaca.",
+      "yield": {
+        "cookedGrams": 1000,
+        "servings": 20
+      }
+    },
+    {
+      "id": "cl-completo-italiano",
+      "name": "Completo italiano",
+      "synonyms": [
+        "completo",
+        "italiano",
+        "hot dog italiano"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "fndds-2707056",
+          "grams": 145
+        },
+        {
+          "foodId": "avocado",
+          "grams": 65
+        },
+        {
+          "foodId": "usda-170457",
+          "grams": 80
+        },
+        {
+          "foodId": "usda-171009",
+          "grams": 30
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 320.0
+      },
+      "comment": "Supuesto casero: hot dog USDA en pan blanco de 145 g como base, más palta, tomate y mayonesa regular; peso montado 320 g. La base existente conserva su concepto sin agregados.",
+      "yield": {
+        "cookedGrams": 320,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-chacarero",
+      "name": "Chacarero",
+      "synonyms": [
+        "sandwich chacarero",
+        "churrasco chacarero"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "bread",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-168634",
+          "grams": 100
+        },
+        {
+          "foodId": "green-beans",
+          "grams": 70
+        },
+        {
+          "foodId": "usda-170457",
+          "grams": 60
+        },
+        {
+          "foodId": "usda-170497",
+          "grams": 5
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 5
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 340.0
+      },
+      "comment": "Supuesto casero: marraqueta propia del catálogo, vacuno magro a la plancha, porotos verdes cocidos, tomate y ají. Se usa el valor no verificado de marraqueta sin elevar su certeza.",
+      "yield": {
+        "cookedGrams": 340,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-churrasco-palta",
+      "name": "Churrasco palta",
+      "synonyms": [
+        "churrasco con palta",
+        "sandwich churrasco palta"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "bread",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-168634",
+          "grams": 110
+        },
+        {
+          "foodId": "avocado",
+          "grams": 70
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 5
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 285.0
+      },
+      "comment": "Supuesto casero: marraqueta, 110 g de vacuno ya cocido y 70 g de palta; 5 g de aceite retenido, sin mayonesa.",
+      "yield": {
+        "cookedGrams": 285,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-lomo-pobre",
+      "name": "Lomo a lo pobre",
+      "synonyms": [
+        "bistec a lo pobre",
+        "lomo pobre"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-168634",
+          "grams": 180
+        },
+        {
+          "foodId": "potato",
+          "grams": 270
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 45
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 650.0
+      },
+      "comment": "Supuesto casero: lomo magro ya cocido, papas peladas cocidas luego fritas, dos huevos y cebolla. Los 45 g de aceite son absorción total para papas, huevos y cebolla; pérdida de agua hasta 650 g.",
+      "yield": {
+        "cookedGrams": 650,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-pollo-arvejado",
+      "name": "Pollo arvejado",
+      "synonyms": [
+        "pollo con arvejas",
+        "arvejado de pollo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-172389",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-170420",
+          "grams": 500
+        },
+        {
+          "foodId": "carrot",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 350
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 450.0
+      },
+      "comment": "Supuesto casero: trutro sin piel y arvejas ya cocidos; zanahoria y cebolla con sofrito. Agua para salsa; sin arroz o puré acompañante.",
+      "yield": {
+        "cookedGrams": 1800,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-carbonada",
+      "name": "Carbonada de vacuno",
+      "synonyms": [
+        "carbonada",
+        "sopa carbonada"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-174050",
+          "grams": 350
+        },
+        {
+          "foodId": "potato",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 300
+        },
+        {
+          "foodId": "carrot",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-170420",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 150
+        },
+        {
+          "foodId": "rice",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 800
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 650.0
+      },
+      "comment": "Supuesto casero: vacuno y granos cocidos en cubos, verduras según estado del catálogo; agua de caldo y 7,5 g de aceite por plato. Sin huesos ni grasa adicional.",
+      "yield": {
+        "cookedGrams": 2600,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-ajiaco",
+      "name": "Ajiaco chileno",
+      "synonyms": [
+        "ajiaco",
+        "ajiaco de carne"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-168634",
+          "grams": 400
+        },
+        {
+          "foodId": "potato",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 850
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 10
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero: aprovechamiento de vacuno asado magro y papas cocidas, una porción de huevo por plato. Agua representa caldo; cilantro fresco, sin pan acompañante.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-arroz-graneado",
+      "name": "Arroz graneado",
+      "synonyms": [
+        "arroz chileno",
+        "arroz con zanahoria"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "rice",
+          "grams": 950
+        },
+        {
+          "foodId": "carrot",
+          "grams": 60
+        },
+        {
+          "foodId": "usda-169230",
+          "grams": 5
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 35
+        }
+      ],
+      "portion": {
+        "label": "1 taza",
+        "grams": 200.0
+      },
+      "comment": "Supuesto casero: 950 g de arroz blanco ya cocido con zanahoria y ajo; 35 g de aceite de sofrito retenido. El arroz cocido incluye su agua; no volver a usar peso seco.",
+      "yield": {
+        "cookedGrams": 1000,
+        "servings": 5
+      }
+    },
+    {
+      "id": "cl-ensalada-chilena",
+      "name": "Ensalada chilena",
+      "synonyms": [
+        "tomate con cebolla",
+        "ensalada de tomate y cebolla"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170457",
+          "grams": 420
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 10
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 20
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 150.0
+      },
+      "comment": "Supuesto casero: tomate y cebolla crudos, cilantro y 5 g de aceite por porción; cebolla escurrida tras amortiguar. Sin sal contabilizada (no altera estos cuatro nutrientes).",
+      "yield": {
+        "cookedGrams": 600,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-sopaipillas-pasadas",
+      "name": "Sopaipillas pasadas",
+      "synonyms": [
+        "sopaipilla pasada",
+        "sopaipillas con chancaca"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-168833",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-171320",
+          "grams": 3
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 180.0
+      },
+      "comment": "Supuesto casero: veinte sopaipillas, dos por porción en almíbar. Azúcar rubia aproxima chancaca (no idéntica); 120 g de aceite absorbido en toda la fritura. Agua incluye masa y almíbar; reducción a 1800 g.",
+      "yield": {
+        "cookedGrams": 1800,
+        "servings": 10
+      }
+    },
+    {
+      "id": "cl-leche-asada",
+      "name": "Leche asada",
+      "synonyms": [
+        "flan al horno chileno",
+        "leche asada casera"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-172217",
+          "grams": 1000
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 40
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 175.0
+      },
+      "comment": "Supuesto casero: leche entera, seis huevos sin cáscara y azúcar incluyendo caramelo. Horneado evapora agua a 1400 g; sin crema ni leche condensada.",
+      "yield": {
+        "cookedGrams": 1400,
+        "servings": 8
+      }
+    },
+    {
+      "id": "cl-mote-huesillo",
+      "name": "Mote con huesillo",
+      "synonyms": [
+        "mote con huesillos",
+        "mote huesillo"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-168890",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-169934",
+          "grams": 180
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 240
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 2000
+        },
+        {
+          "foodId": "usda-171320",
+          "grams": 3
+        }
+      ],
+      "portion": {
+        "label": "1 vaso",
+        "grams": 400.0
+      },
+      "comment": "Aproximación casera: trigo seco genérico representa mote seco, con diferencias por pelado; durazno deshidratado sulfitado USDA aproxima huesillo. Se cuecen ambos con el agua declarada y azúcar; vaso incluye sólidos y líquido.",
+      "yield": {
+        "cookedGrams": 2400,
+        "servings": 6
+      }
+    },
+    {
+      "id": "cl-calzones-rotos",
+      "name": "Calzones rotos",
+      "synonyms": [
+        "calzon roto",
+        "calzones rotos caseros"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 50
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 100
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 50.0
+      },
+      "comment": "Supuesto casero: dieciocho unidades de 50 g; azúcar incluye espolvoreado. Aceite indica 100 g absorbidos en toda la fritura, no baño de aceite; evaporación de agua.",
+      "yield": {
+        "cookedGrams": 900,
+        "servings": 18
+      }
+    },
+    {
+      "id": "cl-pan-amasado",
+      "name": "Pan amasado",
+      "synonyms": [
+        "pan casero amasado",
+        "pan amasado chileno"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 380
+        },
+        {
+          "foodId": "usda-171401",
+          "grams": 70
+        },
+        {
+          "foodId": "usda-175043",
+          "grams": 10
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 100.0
+      },
+      "comment": "Supuesto casero: diez panes con manteca de cerdo y levadura seca; fermentación sin corrección de nutrientes, horneado reduce agua hasta 1000 g. Sin relleno ni mantequilla adicional.",
+      "yield": {
+        "cookedGrams": 1000,
+        "servings": 10
+      }
+    },
+    {
+      "id": "cl-marraqueta-palta",
+      "name": "Marraqueta con palta",
+      "synonyms": [
+        "pan con palta",
+        "pan batido con palta",
+        "pan frances con palta"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "bread",
+          "grams": 100
+        },
+        {
+          "foodId": "avocado",
+          "grams": 60
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 160.0
+      },
+      "comment": "Supuesto casero: marraqueta propia de 100 g y 60 g de palta, sin aceite. Se conserva el carácter no verificado de la marraqueta del catálogo.",
+      "yield": {
+        "cookedGrams": 160,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-tortilla-acelga",
+      "name": "Tortilla de acelga",
+      "synonyms": [
+        "tortilla acelga",
+        "tortilla de verduras acelga"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170401",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-169761",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 250.0
+      },
+      "comment": "Supuesto casero: acelga cocida escurrida, seis huevos sin cáscara, cebolla y harina ligante. Aceite retenido de sartén; pérdida de agua a 1000 g.",
+      "yield": {
+        "cookedGrams": 1000,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-pantrucas",
+      "name": "Pantrucas con carne",
+      "synonyms": [
+        "pantrucas",
+        "pancutras",
+        "sopa de pantrucas"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-171794",
+          "grams": 250
+        },
+        {
+          "foodId": "potato",
+          "grams": 300
+        },
+        {
+          "foodId": "carrot",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 25
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 1400
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 600.0
+      },
+      "comment": "Supuesto casero: masa de harina y parte del agua, carne molida ya cocida y huevo en caldo. Agua total declarada para masa y sopa; rendimiento servido sin evaporación adicional.",
+      "yield": {
+        "cookedGrams": 2400,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-valdiviano",
+      "name": "Valdiviano",
+      "synonyms": [
+        "valdiviano chileno",
+        "sopa de charqui"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170604",
+          "grams": 160
+        },
+        {
+          "foodId": "potato",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 200
+        },
+        {
+          "foodId": "bread",
+          "grams": 160
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 1000
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Aproximación casera: vacuno seco curado USDA sustituye charqui chileno; no se equipara su sodio. Papas cocidas, pan remojado y un huevo por plato; agua como caldo, peso comestible.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-curanto",
+      "name": "Curanto simplificado en olla",
+      "synonyms": [
+        "curanto",
+        "pulmay",
+        "curanto en olla"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-174217",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-171975",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-167817",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-172389",
+          "grams": 300
+        },
+        {
+          "foodId": "potato",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-169976",
+          "grams": 250
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 600.0
+      },
+      "comment": "Versión casera simplificada tipo pulmay: mariscos cocidos sin concha, cerdo y pollo ya cocidos, papas y repollo cocidos. Mejillón azul y almeja USDA son aproximaciones de especie; sin longaniza, milcao ni chapalele.",
+      "yield": {
+        "cookedGrams": 2400,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-paila-marina",
+      "name": "Paila marina",
+      "synonyms": [
+        "paila de mariscos",
+        "sopa de mariscos chilena"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-174217",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-171975",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-171971",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-175161",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-170457",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 800
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 10
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero: mariscos y pescado ya cocidos, peso sin conchas ni espinas. Merluza whiting y mejillón azul USDA aproximan especies disponibles; caldo de agua, sofrito y cilantro; sin vino.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-chorrillana",
+      "name": "Chorrillana",
+      "synonyms": [
+        "chorrillana chilena",
+        "papas con carne y huevo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "grams": 900
+        },
+        {
+          "foodId": "usda-168634",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 100
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 400.0
+      },
+      "comment": "Supuesto casero para compartir: papas cocidas luego fritas, vacuno magro cocido, cebolla y cuatro huevos. Aceite representa absorción total de 25 g por porción; evaporación hasta 1600 g.",
+      "yield": {
+        "cookedGrams": 1600,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-papas-fritas",
+      "name": "Papas fritas caseras",
+      "synonyms": [
+        "papas fritas",
+        "papas fritas en casa"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170026",
+          "grams": 1000
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 90
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 150.0
+      },
+      "comment": "Supuesto casero: 1 kg de papa cruda (peso comestible), fritura con 90 g de aceite absorbidos y pérdida de agua hasta 600 g. No incluye sal, kétchup ni mayonesa.",
+      "yield": {
+        "cookedGrams": 600,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-tomatican",
+      "name": "Tomaticán",
+      "synonyms": [
+        "tomatican",
+        "tomaticán con carne"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-171794",
+          "grams": 350
+        },
+        {
+          "foodId": "usda-170457",
+          "grams": 800
+        },
+        {
+          "foodId": "usda-169999",
+          "grams": 500
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 450.0
+      },
+      "comment": "Supuesto casero: carne y choclo ya cocidos, tomate y cebolla crudos reducidos en sartén; 7,5 g de aceite por plato. Sin arroz acompañante.",
+      "yield": {
+        "cookedGrams": 1800,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-pastel-papas",
+      "name": "Pastel de papas con pino",
+      "synonyms": [
+        "pastel de papa",
+        "pastel papas"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "grams": 1200
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 60
+        },
+        {
+          "foodId": "usda-171794",
+          "grams": 350
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 250
+        },
+        {
+          "foodId": "eggs",
+          "grams": 100
+        },
+        {
+          "foodId": "olives",
+          "grams": 40
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 25
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero: puré calculado con papa cocida, leche y mantequilla sobre pino de carne cocida; huevo duro y aceituna. Pérdida de agua al horno hasta 2200 g.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-porotos-ensalada",
+      "name": "Ensalada de porotos",
+      "synonyms": [
+        "porotos en ensalada",
+        "ensalada de frijoles"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-173736",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-170457",
+          "grams": 140
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 10
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 250.0
+      },
+      "comment": "Supuesto casero: porotos cranberry cocidos y escurridos con cebolla, tomate, cilantro y aceite; sin caldo ni mayonesa.",
+      "yield": {
+        "cookedGrams": 1000,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-lentejas-arroz",
+      "name": "Lentejas guisadas con arroz",
+      "synonyms": [
+        "lentejas con arroz",
+        "guiso de lentejas"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "lentils",
+          "grams": 1000
+        },
+        {
+          "foodId": "rice",
+          "grams": 400
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 300
+        },
+        {
+          "foodId": "carrot",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 35
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 300
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero sin embutidos: lentejas y arroz ya cocidos con zapallo cocido, zanahoria y sofrito; agua para consistencia de guiso.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-garbanzos-guisados",
+      "name": "Garbanzos guisados con zapallo",
+      "synonyms": [
+        "guiso de garbanzos",
+        "garbanzos con zapallo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "chickpeas",
+          "grams": 1000
+        },
+        {
+          "foodId": "usda-168449",
+          "grams": 450
+        },
+        {
+          "foodId": "potato",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 180
+        },
+        {
+          "foodId": "carrot",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 35
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 300
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 550.0
+      },
+      "comment": "Supuesto casero vegetariano: garbanzos, zapallo y papas ya cocidos, verduras de sofrito y aceite retenido. Agua para caldo, sin carne ni embutidos.",
+      "yield": {
+        "cookedGrams": 2200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-arvejado-vacuno",
+      "name": "Arvejado de vacuno",
+      "synonyms": [
+        "carne arvejada",
+        "vacuno arvejado"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-174050",
+          "grams": 600
+        },
+        {
+          "foodId": "usda-170420",
+          "grams": 500
+        },
+        {
+          "foodId": "potato",
+          "grams": 400
+        },
+        {
+          "foodId": "carrot",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 180
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 35
+        },
+        {
+          "foodId": "usda-173647",
+          "grams": 300
+        }
+      ],
+      "portion": {
+        "label": "1 plato",
+        "grams": 500.0
+      },
+      "comment": "Supuesto casero: vacuno braseado, arvejas y papas cocidas, sofrito de cebolla y zanahoria; agua para salsa, sin arroz acompañante.",
+      "yield": {
+        "cookedGrams": 2000,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-pebre",
+      "name": "Pebre",
+      "synonyms": [
+        "pebre chileno",
+        "salsa pebre"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170457",
+          "grams": 280
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 130
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 35
+        },
+        {
+          "foodId": "usda-170497",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-169230",
+          "grams": 5
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 15
+        },
+        {
+          "foodId": "usda-167746",
+          "grams": 15
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 50.0
+      },
+      "comment": "Supuesto casero: pebre crudo con tomate, cebolla, cilantro, ají, ajo, aceite y limón; porción de 50 g, sin pan. Limón sin cáscara aproxima jugo con pulpa.",
+      "yield": {
+        "cookedGrams": 500,
+        "servings": 10
+      }
+    },
+    {
+      "id": "cl-papas-mayo",
+      "name": "Papas mayo",
+      "synonyms": [
+        "papas con mayonesa",
+        "ensalada de papas mayo"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "grams": 1000
+        },
+        {
+          "foodId": "usda-171009",
+          "grams": 160
+        },
+        {
+          "foodId": "carrot",
+          "grams": 40
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 200.0
+      },
+      "comment": "Supuesto casero: papa cocida fría y escurrida, mayonesa regular y zanahoria rallada cruda; 26,7 g de mayonesa por porción, sin huevo adicional.",
+      "yield": {
+        "cookedGrams": 1200,
+        "servings": 6
+      }
+    },
+    {
+      "id": "cl-ensalada-rusa",
+      "name": "Ensalada rusa",
+      "synonyms": [
+        "ensalada rusa chilena",
+        "ensalada de papas y arvejas"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "grams": 650
+        },
+        {
+          "foodId": "usda-170394",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-170420",
+          "grams": 180
+        },
+        {
+          "foodId": "usda-171009",
+          "grams": 170
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 200.0
+      },
+      "comment": "Supuesto casero: papas, zanahoria y arvejas cocidas escurridas, mayonesa regular; sin atún ni huevo adicional.",
+      "yield": {
+        "cookedGrams": 1200,
+        "servings": 6
+      }
+    },
+    {
+      "id": "cl-tortilla-papas",
+      "name": "Tortilla de papas casera",
+      "synonyms": [
+        "tortilla de papa",
+        "tortilla papas"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "grams": 800
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 300
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 50
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 300.0
+      },
+      "comment": "Supuesto casero: papas cocidas luego doradas, seis huevos sin cáscara y cebolla; 50 g de aceite retenido por tortilla. Pérdida de agua a 1200 g.",
+      "yield": {
+        "cookedGrams": 1200,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-zapallitos-rellenos",
+      "name": "Zapallitos italianos rellenos",
+      "synonyms": [
+        "zapallo italiano relleno",
+        "zapallitos rellenos"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169292",
+          "grams": 1100
+        },
+        {
+          "foodId": "usda-171794",
+          "grams": 350
+        },
+        {
+          "foodId": "rice",
+          "grams": 250
+        },
+        {
+          "foodId": "usda-170000",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171241",
+          "grams": 120
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 30
+        },
+        {
+          "foodId": "usda-170054",
+          "grams": 150
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 500.0
+      },
+      "comment": "Supuesto casero: zapallo italiano, vacuno y arroz ya cocidos; salsa de tomate y gouda gratinado, 7,5 g de aceite por porción. Peso comestible con piel, sin tallos.",
+      "yield": {
+        "cookedGrams": 2000,
+        "servings": 4
+      }
+    },
+    {
+      "id": "cl-pan-palta-huevo",
+      "name": "Marraqueta con palta y huevo",
+      "synonyms": [
+        "pan con palta y huevo",
+        "pan palta huevo"
+      ],
+      "category": "mixed",
+      "role": "carb",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "bread",
+          "grams": 100
+        },
+        {
+          "foodId": "avocado",
+          "grams": 60
+        },
+        {
+          "foodId": "eggs",
+          "grams": 50
+        }
+      ],
+      "portion": {
+        "label": "1 unidad",
+        "grams": 210.0
+      },
+      "comment": "Supuesto casero: marraqueta de 100 g, 60 g de palta y un huevo duro grande; sin aceite ni mayonesa.",
+      "yield": {
+        "cookedGrams": 210,
+        "servings": 1
+      }
+    },
+    {
+      "id": "cl-leche-nevada",
+      "name": "Leche nevada",
+      "synonyms": [
+        "leche nevada casera",
+        "islas flotantes chilenas"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-172217",
+          "grams": 1100
+        },
+        {
+          "foodId": "usda-172183",
+          "grams": 180
+        },
+        {
+          "foodId": "usda-172184",
+          "grams": 100
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 180
+        },
+        {
+          "foodId": "usda-171320",
+          "grams": 2
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 187.5
+      },
+      "comment": "Supuesto casero: leche entera, claras para merengue y yemas para crema inglesa; azúcar distribuida entre ambos. Reducción al cocinar a 1500 g, sin maicena.",
+      "yield": {
+        "cookedGrams": 1500,
+        "servings": 8
+      }
+    },
+    {
+      "id": "cl-semola-leche",
+      "name": "Sémola con leche",
+      "synonyms": [
+        "semola con leche",
+        "postre de sémola"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-171659",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 650
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-171320",
+          "grams": 2
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 175.0
+      },
+      "comment": "Aproximación casera: farina de trigo ya cocida en agua (no sémola seca), leche entera y azúcar incluyendo caramelo. Reducción a 1400 g; la hidratación de la base USDA se conserva.",
+      "yield": {
+        "cookedGrams": 1400,
+        "servings": 8
+      }
+    },
+    {
+      "id": "cl-kuchen-manzana",
+      "name": "Kuchen de manzana casero",
+      "synonyms": [
+        "kuchen de manzana",
+        "tarta chilena de manzana"
+      ],
+      "category": "dessert",
+      "role": "carb",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-169761",
+          "grams": 350
+        },
+        {
+          "foodId": "usda-173430",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-169655",
+          "grams": 200
+        },
+        {
+          "foodId": "usda-171287",
+          "grams": 150
+        },
+        {
+          "foodId": "usda-172217",
+          "grams": 250
+        },
+        {
+          "foodId": "apple",
+          "grams": 700
+        },
+        {
+          "foodId": "usda-171320",
+          "grams": 3
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 160.0
+      },
+      "comment": "Supuesto casero: base de masa con mantequilla y relleno de manzana con cáscara y crema de huevo/leche; azúcar total 200 g. Horneado reduce agua hasta 1600 g; sin crema pastelera comercial.",
+      "yield": {
+        "cookedGrams": 1600,
+        "servings": 10
+      }
+    },
+    {
+      "id": "cl-chancho-piedra",
+      "name": "Chancho en piedra",
+      "synonyms": [
+        "chancho en piedra",
+        "salsa de tomate al mortero"
+      ],
+      "category": "veg",
+      "role": "veg",
+      "meals": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "foodId": "usda-170457",
+          "grams": 420
+        },
+        {
+          "foodId": "usda-169230",
+          "grams": 15
+        },
+        {
+          "foodId": "usda-170497",
+          "grams": 25
+        },
+        {
+          "foodId": "usda-171025",
+          "grams": 20
+        },
+        {
+          "foodId": "usda-169997",
+          "grams": 10
+        },
+        {
+          "foodId": "usda-167746",
+          "grams": 10
+        }
+      ],
+      "portion": {
+        "label": "1 porción",
+        "grams": 50.0
+      },
+      "comment": "Supuesto casero: salsa molida de tomate crudo, ajo, ají, cilantro, aceite y limón; porción de 50 g sin pan. No contiene carne; limón entero sin cáscara aproxima jugo con pulpa.",
+      "yield": {
+        "cookedGrams": 500,
+        "servings": 10
+      }
+    }
+  ]
+}

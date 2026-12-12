@@ -7789,7 +7789,12 @@
     "fdcId": 168555,
     "dataset": "SR Legacy",
     "usdaDescription": "Potatoes, mashed, home-prepared, whole milk and butter added",
-    "importedAt": "2026-12-04"
+    "importedAt": "2026-12-04",
+    "synonyms": [
+      "puré de papas",
+      "pure casero",
+      "papas molidas con leche"
+    ]
   },
   {
     "id": "usda-172420",
@@ -8851,5 +8856,276 @@
     "dataset": "SR Legacy",
     "usdaDescription": "Hummus, commercial",
     "importedAt": "2026-12-04"
+  },
+  {
+    "id": "usda-169761",
+    "name": "Harina de trigo blanca sin enriquecer",
+    "fdcId": 169761,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Wheat flour, white, all-purpose, unenriched",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-169655",
+    "name": "Azúcar granulada",
+    "fdcId": 169655,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Sugars, granulated",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-168833",
+    "name": "Azúcar rubia",
+    "fdcId": 168833,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Sugars, brown",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-173647",
+    "name": "Agua potable",
+    "fdcId": 173647,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beverages, water, tap, drinking",
+    "importedAt": "2026-12-12",
+    "servingGrams": 100,
+    "defaultGrams": 100,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-171009",
+    "name": "Mayonesa regular",
+    "fdcId": 171009,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Salad dressing, mayonnaise, regular",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "fat",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "huevo",
+      "animal",
+      "soya"
+    ],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-169230",
+    "name": "Ajo crudo",
+    "fdcId": 169230,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Garlic, raw",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-169997",
+    "name": "Cilantro fresco",
+    "fdcId": 169997,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Coriander (cilantro) leaves, raw",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-172232",
+    "name": "Albahaca fresca",
+    "fdcId": 172232,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Basil, fresh",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-170497",
+    "name": "Ají verde crudo",
+    "fdcId": 170497,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Peppers, hot chili, green, raw",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-175043",
+    "name": "Levadura seca de panadería",
+    "fdcId": 175043,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Leavening agents, yeast, baker's, active dry",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-168890",
+    "name": "Trigo rojo duro de invierno, grano seco",
+    "fdcId": 168890,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Wheat, hard red winter",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "carb",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "gluten"
+    ],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-170604",
+    "name": "Vacuno seco curado (referencia para charqui)",
+    "fdcId": 170604,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Beef, cured, dried",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "protein",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [
+      "carne",
+      "animal"
+    ],
+    "pairingIds": [],
+    "planningEligible": false
+  },
+  {
+    "id": "usda-171320",
+    "name": "Canela molida",
+    "fdcId": 171320,
+    "dataset": "SR Legacy",
+    "usdaDescription": "Spices, cinnamon, ground",
+    "importedAt": "2026-12-12",
+    "servingGrams": 5,
+    "defaultGrams": 5,
+    "role": "veg",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "tags": [],
+    "pairingIds": [],
+    "planningEligible": false
   }
 ]

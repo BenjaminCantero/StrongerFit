@@ -295,5 +295,88 @@ class FnddsImportTests(unittest.TestCase):
             self.run_import()
 
 
+class RecipeTests(unittest.TestCase):
+    def setUp(self):
+        self.document = {'source': 'StrongerFit', 'dataset': 'Recetas chilenas', 'version': '1',
+                         'license': 'CC0-1.0', 'importedAt': '2026-12-12', 'recipes': [{
+                             'id': 'recipe', 'name': 'Prueba', 'synonyms': ['prueba casera'], 'role': 'carb',
+                             'category': 'mixed', 'meals': ['lunch'], 'comment': 'Fixture, not a real recipe',
+                             'ingredients': [{'foodId': 'base', 'grams': 200}, {'foodId': 'water', 'grams': 100}],
+                             'yield': {'cookedGrams': 250, 'servings': 2}, 'portion': {'label': '1 plato', 'grams': 125}}]}
+        self.existing = [
+            {'id': 'base', 'name': 'Base', 'tags': ['gluten'], 'per100g': {'kcal': 400, 'protein': 10, 'carbs': 90, 'fat': 0}},
+            {'id': 'water', 'name': 'Agua', 'tags': [], 'per100g': {'kcal': 0, 'protein': 0, 'carbs': 0, 'fat': 0}},
+        ]
+
+    def run_import(self):
+        return module.import_recipes(self.document, self.existing)
+
+    def test_sum_and_cooked_yield_are_the_only_nutrient_inputs(self):
+        food = self.run_import()[0]
+        self.assertEqual(food['per100g'], {'kcal': 320, 'protein': 8, 'carbs': 72, 'fat': 0})
+        self.assertEqual(food['tags'], ['gluten'])
+        self.assertFalse(food['verified'])
+        self.assertFalse(food['planningEligible'])
+        self.assertTrue(food['provenance']['estimated'])
+        self.document['recipes'][0]['yield']['cookedGrams'] = 300
+        self.document['recipes'][0]['portion']['grams'] = 150
+        self.assertAlmostEqual(self.run_import()[0]['per100g']['kcal'], 800 / 3, places=5)
+
+    def test_unknown_ingredient_and_invalid_grams_fail_closed(self):
+        for value in [0, -1, float('nan'), float('inf'), True]:
+            self.document['recipes'][0]['ingredients'][0]['grams'] = value
+            with self.assertRaisesRegex(ValueError, 'ingredient'):
+                self.run_import()
+        self.document['recipes'][0]['ingredients'][0].update(foodId='missing', grams=200)
+        with self.assertRaisesRegex(ValueError, 'ingredient'):
+            self.run_import()
+
+    def test_yield_portion_and_water_mass_are_validated(self):
+        row = self.document['recipes'][0]
+        for obj, key in [(row['yield'], 'cookedGrams'), (row['yield'], 'servings'), (row['portion'], 'grams')]:
+            previous = obj[key]
+            for value in [0, -1, float('nan'), float('inf'), True]:
+                obj[key] = value
+                with self.assertRaisesRegex(ValueError, 'yield or portion'):
+                    self.run_import()
+            obj[key] = previous
+        row['yield']['cookedGrams'] = 350
+        row['portion']['grams'] = 175
+        with self.assertRaisesRegex(ValueError, 'declare water'):
+            self.run_import()
+
+    def test_duplicate_identity_and_ingredients_rejected(self):
+        self.document['recipes'].append(copy.deepcopy(self.document['recipes'][0]))
+        with self.assertRaisesRegex(ValueError, 'duplicate recipe'):
+            self.run_import()
+        self.document['recipes'].pop()
+        self.document['recipes'][0]['ingredients'].append({'foodId': 'base', 'grams': 10})
+        with self.assertRaisesRegex(ValueError, 'duplicate ingredients'):
+            self.run_import()
+
+    def test_implausible_computation_rejected(self):
+        self.existing[0]['per100g']['kcal'] = 900
+        with self.assertRaisesRegex(ValueError, 'implausible'):
+            self.run_import()
+
+    def test_manual_nutrients_and_recipe_dependencies_rejected(self):
+        self.document['recipes'][0]['per100g'] = {'kcal': 1}
+        with self.assertRaisesRegex(ValueError, 'must be computed'):
+            self.run_import()
+        del self.document['recipes'][0]['per100g']
+        self.existing[0]['provenance'] = {'estimated': True}
+        with self.assertRaisesRegex(ValueError, 'ingredient'):
+            self.run_import()
+
+    def test_recipe_order_does_not_change_rendered_bytes(self):
+        second = copy.deepcopy(self.document['recipes'][0])
+        second.update(id='another', name='Otra')
+        self.document['recipes'].append(second)
+        first = module.render(self.run_import()).encode()
+        self.document['recipes'].reverse()
+        self.existing.reverse()
+        self.assertEqual(first, module.render(self.run_import()).encode())
+
+
 if __name__ == '__main__':
     unittest.main()

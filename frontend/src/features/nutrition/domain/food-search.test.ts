@@ -7,6 +7,18 @@ const names = (query: string, foods: string[], limit?: number) =>
   searchFoods(foods.map((name) => ({ name })), query, limit).map((food) => food.name);
 
 describe('searchFoods', () => {
+  it('encuentra recetas chilenas por nombre, acentos y aliases conservando el ranking', () => {
+    for (const [query, id] of [
+      ['pastel de choclo', 'cl-pastel-choclo'], ['completo', 'cl-completo-italiano'],
+      ['chacarero', 'cl-chacarero'], ['porotos con riendas', 'cl-porotos-riendas'],
+      ['cazuela de pollo', 'cl-cazuela-pollo'], ['pan batido con palta', 'cl-marraqueta-palta'],
+      ['charquican', 'cl-charquican'], ['sopaipillas', 'cl-sopaipillas'],
+      ['pure de papas', 'usda-168555'], ['arroz con leche', 'fndds-2705685'],
+      ['barros luco', 'fndds-2706960'], ['tallarines con salsa de pino', 'fndds-2708838'],
+    ]) expect(searchFoods(foodsCatalog, query!)[0]?.id, query).toBe(id);
+    expect(searchFoods(foodsCatalog, 'porotos').some((food) => food.id === 'cl-porotos-granados')).toBe(true);
+    expect(searchFoods(foodsCatalog, 'hot dog')[0]?.name).toMatch(/^Hot dog/);
+  });
   it('normaliza acentos, mayúsculas, espacios y plurales simples', () => {
     expect(normalizeWords('  LIMONES  Pláno ')).toEqual(['limon', 'plano']);
     expect(normalizeWords('papas')).toEqual(['papa']);
@@ -46,7 +58,7 @@ describe('searchFoods', () => {
     expect(searchFoods(foodsCatalog, 'aguacate')[0]?.name).toMatch(/Palta/);
     expect(searchFoods(foodsCatalog, 'cafe con leche')[0]?.name).toBe('Café con leche');
     expect(searchFoods(foodsCatalog, 'sandwich queso').some((food) => food.name === 'Sándwich de queso')).toBe(true);
-    expect(searchFoods(foodsCatalog, 'completo')[0]?.name).toMatch(/Hot dog/);
+    expect(searchFoods(foodsCatalog, 'completo')[0]?.name).toBe('Completo italiano');
     expect(searchFoods(foodsCatalog, 'cappuccino')[0]?.name).toMatch(/Capuchino/);
     expect(searchFoods(foodsCatalog, 'fresa').some((food) => food.name.includes('frutilla'))).toBe(true);
     expect(searchFoods(foodsCatalog, 'cereal con leche').some((food) => food.name.includes('Avena'))).toBe(true);

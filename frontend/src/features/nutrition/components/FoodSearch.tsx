@@ -26,11 +26,12 @@ function HighlightedName({ name, query }: { name: string; query: string }) {
 
 function FoodRow({ food, query, onSelect, onQuickAdd }: { food: Food; query: string; onSelect: (id: string) => void; onQuickAdd: (food: Food) => void }) {
   const portion = food.portions?.find((item) => item.grams === food.defaultGrams);
-  const detail = `${formatKcal(nutrientsForGrams(food, food.defaultGrams).kcal)} kcal · ${portion ? `${portion.label} (${formatGrams(food.defaultGrams)} g)` : `1 porción ${formatGrams(food.defaultGrams)} g`}`;
+  const estimated = food.provenance?.estimated === true;
+  const detail = `${formatKcal(nutrientsForGrams(food, food.defaultGrams).kcal)} kcal · ${portion ? `${portion.label} (${formatGrams(food.defaultGrams)} g)` : `1 porción ${formatGrams(food.defaultGrams)} g`}${estimated ? ' · Estimado' : ''}`;
   return <View style={styles.row}>
     <AppPressable accessibilityRole="button" accessibilityLabel={`Seleccionar ${food.name}, ${detail}`} onPress={() => { onSelect(food.id); Keyboard.dismiss(); }} style={styles.rowMain}>
       <View style={styles.thumbnail}><Ionicons name={icons[foodCategory(food)]} size={23} color={colors.brand} />{foodImages[food.id] && <Image source={foodImages[food.id]} style={styles.photo} />}</View>
-      <View style={styles.description}><HighlightedName name={food.name} query={query} /><AppText variant="caption" tone="muted">{detail}</AppText></View>
+      <View style={styles.description}><HighlightedName name={food.name} query={query} /><AppText variant="caption" tone="muted">{detail}</AppText>{estimated && <AppText variant="caption" tone="muted">Receta StrongerFit · calculada con ingredientes</AppText>}</View>
     </AppPressable>
     <AppPressable accessibilityRole="button" accessibilityLabel={`Agregar ${food.name}`} onPress={() => { Keyboard.dismiss(); onQuickAdd(food); }} style={styles.add}><Ionicons name="add" size={24} color={colors.brand} /></AppPressable>
   </View>;

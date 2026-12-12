@@ -90,9 +90,9 @@ Capturas: [diario — paso 4](../design/step-04-nutrition-diary.png),
 ## Minuta semanal (RF-12, RF-13)
 
 `packages/nutrition-engine/src/foods.ts` expone el catálogo generado
-`foods.generated.ts`, versión `usda-sr-fndds-2021-2023-cl-5`: **867 alimentos**, 482 de
-USDA FoodData Central SR Legacy 2018-04, **371 de Survey (FNDDS) 2021–2023** y 14 propios
-no verificados. La base anterior de 496 alimentos se conserva. La ampliación FNDDS es
+`foods.generated.ts`, versión `usda-sr-fndds-recetas-cl-6`: **928 alimentos**, 495 de
+USDA FoodData Central SR Legacy 2018-04, **371 de Survey (FNDDS) 2021–2023**, 14 propios
+no verificados anteriores y **48 recetas chilenas estimadas**. La base anterior de 496 alimentos se conserva. La ampliación FNDDS es
 para el registro del diario; no amplía los candidatos de las minutas. También alimenta el buscador. No hace
 llamadas USDA en tiempo real. Cada alimento conserva fuente, conjunto, versión,
 licencia, su propia fecha de importación y, para USDA, `fdcId`. La fecha es por ítem:
@@ -200,6 +200,43 @@ no agregó equivalentes fieles a los originales pendientes. No se importó ning�
 alimento Foundation; el script de esta versión importa SR Legacy y FNDDS.
 El ZIP CSV Foundation de esa fecha carecía de `food.csv` y `food_nutrient.csv`, por
 lo que la búsqueda de equivalentes se hizo en el JSON, sin sustituir la fuente.
+
+### Recetas chilenas estimadas (fase 4)
+
+`data/chilean-recipes.json` es la única curaduría de recetas: ingredientes por ID
+estable y gramos comestibles, rendimiento final (`yield.cookedGrams` y `servings`),
+porción típica y supuestos por preparación. El importador suma cada nutriente como
+`Σ(ingrediente.per100g × gramos) / rendimientoCocidoGramos`; la misma fórmula da
+la base por 100 g. No admite nutrientes escritos a mano ni referencias entre recetas.
+Los ingredientes usan el estado crudo/cocido declarado por su nombre en el catálogo.
+Toda agua añadida y aceite absorbido aparece en los ingredientes; la diferencia
+entre masa de entrada y rendimiento es pérdida de agua, sin otros factores de retención.
+
+Se agregan 13 básicos SR Legacy que faltaban (harina, azúcares, agua, mayonesa,
+ajo, cilantro, albahaca, ají, levadura, trigo seco, vacuno seco y canela), todos
+con la misma descarga/hashes anteriores y `planningEligible: false`. Las recetas
+heredan la unión de etiquetas de sus ingredientes, incluyendo los no verificados;
+no elevan su grado de certeza. También quedan `verified: false` y excluidas de
+minutas, preferencias e intercambios. Se preservan IDs, valores y porciones previos.
+
+La procedencia declara StrongerFit, Recetas chilenas 1.0.0, CC0-1.0, fecha fija,
+`estimated: true`, ingredientes, rendimiento y supuestos. El buscador (incluyendo
+el constructor de comidas) y el detalle muestran «Estimado» y «Receta StrongerFit ·
+calculada con ingredientes». Fuentes y licencias explica el cálculo y la ausencia
+de revisión nutricionista, aceptada por el propietario para esta fase.
+
+Se evitan cuatro duplicados: puré de papas con leche/mantequilla (SR Legacy),
+arroz con leche (FNDDS), barros luco (concepto de bistec y queso en pan blanco
+FNDDS) y tallarines con salsa de pino (pasta con tomate y carne FNDDS).
+Sus nombres/fuentes y medidas estadounidenses se conservan; los sinónimos facilitan
+el registro sin prometer una receta chilena idéntica. El completo italiano sí añade
+palta, tomate y mayonesa a la base hot dog existente: son composiciones distintas.
+
+La prueba de recetas verifica el cálculo desde ingredientes y la herencia de
+restricciones; Python rechaza IDs inexistentes, gramos/rendimientos inválidos,
+masa de agua implícita, nutrientes manuales y resultados implausibles. `--check`
+comprueba la salida completa sin red y CI conserva la descarga con SHA-256.
+Ver [validación y decisiones de recetas](chilean-recipes-validation.md).
 
 ### Alimentos propios y decisiones para revisión
 
