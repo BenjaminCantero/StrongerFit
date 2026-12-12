@@ -13,6 +13,11 @@ describe('toDataError', () => {
     ['PGRST301', 'session'],
     ['PGRST303', 'session'],
     ['XX000', 'unknown'],
+    ['42703', 'unavailable'],
+    ['42P01', 'unavailable'],
+    ['PGRST202', 'unavailable'],
+    ['PGRST204', 'unavailable'],
+    ['PGRST205', 'unavailable'],
   ] as const)('el código %s es %s', (code, kind) => {
     expect(toDataError(postgrest(code)).kind).toBe(kind);
   });

@@ -7,6 +7,10 @@ la **nube de EAS** (servidores de Expo); la firma la gestiona EAS. El build loca
 
 ## Cómo funciona el build en la nube
 
+Antes de distribuir preview o producción, ejecutar `npm run deployment:check`
+y resolver los fallos según [recuperación de nutrición](nutrition-recovery.md).
+Un build de la app no aplica migraciones ni despliega la API de Supabase.
+
 1. `npm run -w frontend build:android:preview` (o `:dev` / `:prod`) sube el proyecto a
    EAS. El archivo se arma respetando `.gitignore`, así que `frontend/.env` no se sube.
 2. EAS compila en servidores de Expo y entrega un enlace y un QR para descargar el APK

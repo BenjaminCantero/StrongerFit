@@ -15,10 +15,12 @@ import { PlannedMealCard } from './components/PlannedMealCard';
 import type { Nutrients } from './domain/food-entry';
 import { hasHealthRisk, noticeText, proposeMealPlan, roleLabels, tagLabels, weekDays } from './domain/meal-plan';
 import { formatKcal, planMealLabels } from './presentation';
+import { dataErrorMessage, toDataError } from '../../lib/data/errors';
+import { confirmedWrite } from './domain/confirmed-write';
 
 type Props = {
   profile: ProfileData; targets: Nutrients | null; todayIndex: number;
-  onSave: (plan: SavedMealPlan) => void; onSwap: (plan: SavedMealPlan) => void; onRegister: (day: number, meal: PlanSlot) => void;
+  onSave: (plan: SavedMealPlan) => Promise<void>; onSwap: (plan: SavedMealPlan) => Promise<void>; onRegister: (day: number, meal: PlanSlot) => Promise<void>;
   onGoals: () => void; onProfile: () => void;
 };
 type Blocked = { meal: PlanSlot; role: keyof typeof roleLabels }[];
@@ -38,6 +40,16 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
   const [day, setDay] = useState(todayIndex);
   const [swapping, setSwapping] = useState<{ meal: PlanSlot; index: number } | null>(null);
   const [notice, setNotice] = useState('');
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState('');
+  async function persist(write: () => Promise<void>, confirmed: () => void) {
+    if (pending) return;
+    setPending(true);
+    setNotice('');
+    setError('');
+    await confirmedWrite(write, confirmed, (failure) => setError(dataErrorMessage(toDataError(failure))));
+    setPending(false);
+  }
   const plan = proposal ?? (profile.mealPlan && readMealPlan(profile.mealPlan));
 
   if (!targets) return <Screen>
@@ -54,13 +66,13 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
     if (result.ok) { setProposal(result.plan); setBlocked(null); } else { setBlocked(result.blocked); setProposal(null); }
   }
 
-  function choose(replacement: PlanItem) {
-    if (!plan || !swapping) return;
+  async function choose(replacement: PlanItem) {
+    if (!plan || !swapping || pending) return;
     const next = { ...applySwap(plan, day, swapping.meal, swapping.index, replacement), createdAt: plan.createdAt };
     // En la minuta guardada, elegir una opción es la confirmación del intercambio.
-    if (proposal) setProposal(next); else onSwap(next);
-    setNotice(`Cambiado por ${replacement.name}.`);
-    setSwapping(null);
+    const confirmed = () => { setNotice(`Cambiado por ${replacement.name}.`); setSwapping(null); };
+    if (proposal) { setProposal(next); confirmed(); }
+    else await persist(() => onSwap(next), confirmed);
   }
 
   const restrictions = plan?.restrictions;
@@ -96,11 +108,13 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
       </View>)}
       {proposal ? <View style={styles.actions}>
         <AppText variant="label" tone="brand">Propuesta sin guardar</AppText>
-        <AppButton label="Guardar plan" icon="checkmark-outline" onPress={() => { onSave(proposal); setProposal(null); setNotice('Plan guardado.'); }} />
-        <AppButton label="Descartar" variant="secondary" onPress={() => { setProposal(null); setNotice(''); }} />
+        <AppButton label={pending ? 'Guardando…' : 'Guardar plan'} disabled={pending} icon="checkmark-outline"
+          onPress={() => { void persist(() => onSave(proposal), () => { setProposal(null); setNotice('Plan guardado.'); }); }} />
+        <AppButton label="Descartar" disabled={pending} variant="secondary" onPress={() => { setProposal(null); setNotice(''); setError(''); }} />
       </View> : <AppButton label={profile.mealPlan ? 'Generar nueva propuesta' : 'Generar plan de comidas'} icon="sparkles-outline"
-        variant={profile.mealPlan ? 'secondary' : 'primary'} onPress={generate} />}
+        disabled={pending} variant={profile.mealPlan ? 'secondary' : 'primary'} onPress={generate} />}
       {!!notice && <AppText accessibilityLiveRegion="polite" variant="label" tone="brand">{notice}</AppText>}
+      {!!error && <AppText accessibilityRole="alert">No pudimos guardar el cambio. {error}</AppText>}
     </Card>
 
     {blocked && <Card style={styles.blocked}>
@@ -148,13 +162,15 @@ export function MealPlanScreen({ profile, targets, todayIndex, onSave, onSwap, o
       </View>
 
       {current.meals.map((meal) => <PlannedMealCard key={meal.meal} meal={meal} onSwap={(index) => setSwapping({ meal: meal.meal, index })}
-        onRegister={proposal ? undefined : () => { onRegister(day, meal.meal); setNotice(`${planMealLabels[meal.meal]} agregado al diario de hoy.`); }} />)}
+        onRegister={proposal || pending ? undefined : () => { void persist(() => onRegister(day, meal.meal),
+          () => setNotice(`${planMealLabels[meal.meal]} agregado al diario de hoy.`)); }} />)}
       <AppText variant="caption" tone="muted">Propuesta orientativa con valores de referencia aproximados. No reemplaza la indicación de un profesional de nutrición.</AppText>
     </>}
 
     <AppDialog title={swapped ? `Cambiar ${swapped.name}` : 'Cambiar alimento'} visible={!!swapping} onClose={() => setSwapping(null)}>
+      {!!error && <AppText accessibilityRole="alert">No pudimos guardar el cambio. {error}</AppText>}
       {swapped && <AppText variant="caption" tone="muted">Actual: {swapped.grams} g · {formatKcal(swapped.nutrients.kcal)} kcal · {formatKcal(swapped.nutrients.protein)} g prot. {swapped.role === 'protein' || swapped.role === 'dairy' ? 'Opciones con proteína similar' : 'Opciones con energía similar'} que respetan tus restricciones y preferencias.</AppText>}
-      {swap.length ? swap.map(({ item, diff, preferred, disliked }) => <AppPressable key={item.foodId} accessibilityRole="button" onPress={() => choose(item)}
+      {swap.length ? swap.map(({ item, diff, preferred, disliked }) => <AppPressable key={item.foodId} disabled={pending} accessibilityRole="button" onPress={() => choose(item)}
         accessibilityLabel={`${item.name}${preferred ? ', preferido' : ''}${disliked ? ', no te gusta' : ''}, ${item.grams} gramos, ${signed(diff.kcal, 'kilocalorías')}, ${signed(diff.protein, 'gramos de proteína')}`}
         style={({ pressed }) => [styles.option, pressed && styles.pressed]}>
         <View style={styles.optionText}>

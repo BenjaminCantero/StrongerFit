@@ -90,6 +90,20 @@ describe('repositorio de entrenamiento contra Supabase local', () => {
     expect(data).toHaveLength(1);
   });
 
+  it('nutrición lee el gasto de la sesión en el día local y solo para su usuario', async () => {
+    const exerciseId = plan.days[0]!.exercises[0]!.exerciseId;
+    const finishedAt = new Date(2026, 11, 12, 23, 50);
+    const payload = sessionPayload(finishedState(exerciseId), { clientId: newClientId(), planId: null, dayId: null, finishedAt });
+    const id = await repo.submitSession(payload);
+    const { data, error } = await current.from('workout_sessions').select('energy_kcal').eq('id', id).single();
+    expect(error).toBeNull();
+    expect(data!.energy_kcal).toBeGreaterThan(0);
+    expect(await repo.fetchTrainingBurnedKcal('2026-12-12')).toBe(data!.energy_kcal);
+    expect(await repo.fetchTrainingBurnedKcal('2026-12-13')).toBe(0);
+    await onboard((await signedInUser()).client);
+    expect(await repo.fetchTrainingBurnedKcal('2026-12-12')).toBe(0);
+  });
+
   it('recuerda el intervalo de un ejercicio (RF-25)', async () => {
     await repo.saveTimerPreset('burpee', 60, { kind: 'interval', workSeconds: 30, restSeconds: 15, rounds: 6 });
     await repo.saveTimerPreset('burpee', 60, { kind: 'interval', workSeconds: 40, restSeconds: 20, rounds: 5 });
