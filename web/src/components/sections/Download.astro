@@ -1,0 +1,34 @@
+---
+import PlayButton from '../PlayButton.astro';
+import SectionTitle from '../SectionTitle.astro';
+---
+<section class="section" aria-labelledby="descarga">
+  <div class="container box reveal">
+    <div>
+      <p class="wordmark" aria-hidden="true">STRONGERFIT</p>
+      <SectionTitle id="descarga">Empieza con<br /><span class="highlight">lo posible.</span></SectionTitle>
+    </div>
+    <div class="cta">
+      <p>Descarga StrongerFit y arma tu primer plan en minutos.</p>
+      <PlayButton />
+      <p class="req">Android 10 o superior. Gratis durante el lanzamiento.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .box {
+    display: grid; gap: var(--space-8);
+    background: var(--forest); color: var(--cream); border-radius: var(--radius-lg);
+    padding: clamp(2.5rem, 7vw, 5rem) var(--space-8);
+  }
+  .box p { margin: var(--space-4) 0 var(--space-6); }
+  .box .req { color: var(--cream); opacity: .78; font-size: 0.9375rem; margin: var(--space-6) 0 0; }
+  .box .wordmark {
+    font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.08em;
+    margin: 0 0 var(--space-6); color: var(--honey);
+  }
+  .box :global(.highlight) { color: var(--honey); }
+  .cta { max-width: 27rem; }
+  @media (min-width: 720px) { .box { grid-template-columns: 1fr minmax(16rem, .7fr); align-items: end; } }
+</style>

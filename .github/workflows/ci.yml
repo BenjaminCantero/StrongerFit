@@ -19,6 +19,37 @@ jobs:
         with:
           deno-version: v2.9.6
       - run: npm ci
+      # Las pruebas de web/test/build.test.ts revisan el sitio compilado (CSP, enlaces, sitemap).
+      - run: npm run build -w @strongerfit/web
+        env:
+          ALLOW_LEGAL_DRAFTS: '1'
       - run: npm run check
+      - run: python3 scripts/check-food-catalog.py
       - run: npx expo export --platform android --platform web
         working-directory: frontend
+      # El bundle de producción no lleva datos de ejemplo, IDs de tarea ni pantallas de desarrollo (CA-30).
+      - run: npm run scan:bundle
+
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 2.122.0
+      # Levanta Postgres, Auth y la API y aplica todas las migraciones desde una base vacía (CA-10).
+      - run: supabase start --workdir backend -x studio,imgproxy,vector,logflare,edge-runtime,realtime,storage-api,supavisor,postgres-meta
+      - run: supabase db lint --workdir backend --level warning --fail-on error
+      # Pruebas pgTAP de RLS y acceso cruzado (RNF-04, CA-01).
+      - run: supabase test db --workdir backend
+      # Los tipos de la app deben corresponder a las migraciones (npm run db:types).
+      - run: |
+          supabase gen types typescript --local --workdir backend --schema public > packages/contracts/src/database.types.ts
+          git diff --exit-code -- packages/contracts/src/database.types.ts
+      # Repositorios de la app contra RLS real (SY-01).
+      - run: npm run test:integration

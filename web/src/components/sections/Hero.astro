@@ -1,0 +1,59 @@
+---
+import PhoneFrame from '../PhoneFrame.astro';
+import PlayButton from '../PlayButton.astro';
+import inicio from '../../assets/screenshots/inicio.png';
+---
+<section id="inicio" class="section-dark hero" aria-labelledby="hero-title">
+  <div class="container grid">
+    <div class="copy">
+      <h1 id="hero-title">Más fuerte <span class="highlight">cada semana.</span></h1>
+      <p class="lead">Rutinas, comidas y progreso en una sola app, adaptados a tus días, tu equipo y tus metas.</p>
+      <div class="actions">
+        <PlayButton />
+        <a class="btn-link" href="#que-es">Conocer la app</a>
+      </div>
+      <p class="promise">Para entrenar en casa o en el gimnasio, a tu ritmo.</p>
+    </div>
+    <div class="hero-phone">
+      <PhoneFrame src={inicio} alt="Pantalla de Inicio de StrongerFit con la rutina del día y el resumen de comidas" eager />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero { padding-block: clamp(4.5rem, 10vw, 8rem) 0; overflow: hidden; position: relative; isolation: isolate; }
+  .hero::before {
+    content: ''; position: absolute; z-index: -1; pointer-events: none;
+    width: min(48vw, 42rem); aspect-ratio: 1; right: -10rem; bottom: -18rem;
+    background: var(--honey); border-radius: 50% 50% 0 0;
+  }
+  .hero::after {
+    content: 'STRONGERFIT'; position: absolute; left: 50%; bottom: 1rem; z-index: -1;
+    transform: translateX(-50%); pointer-events: none; white-space: nowrap;
+    font: 800 clamp(5rem, 18vw, 17rem)/.72 var(--font-heading); letter-spacing: -.04em;
+    color: rgba(245, 240, 228, .055);
+  }
+  .hero .container { position: relative; z-index: 1; }
+  .grid { display: grid; gap: var(--space-8); align-items: end; }
+  .copy { padding-bottom: clamp(4rem, 9vw, 7rem); }
+  h1 { max-width: 8ch; font-size: clamp(4.2rem, 10vw, 7.5rem); letter-spacing: -.035em; margin-bottom: var(--space-6); }
+  .lead { font-size: clamp(1.125rem, 2vw, 1.35rem); max-width: 34ch; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); margin-top: var(--space-6); }
+  .promise { margin: var(--space-8) 0 0; color: var(--honey); font-weight: 700; max-width: 30ch; }
+  .hero-phone { justify-self: center; position: relative; z-index: 1; }
+  .hero-phone :global(.phone) { width: min(290px, 72vw); box-shadow: 0 28px 55px -28px rgba(0, 0, 0, .75); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero .copy > * { animation: sf-rise var(--dur-slow) var(--ease-out) both; }
+    .hero .copy > :nth-child(1) { animation-delay: 60ms; }
+    .hero .copy > :nth-child(2) { animation-delay: 160ms; }
+    .hero .copy > :nth-child(3) { animation-delay: 260ms; }
+    .hero .copy > :nth-child(4) { animation-delay: 340ms; }
+    .hero-phone { animation: sf-rise calc(var(--dur-slow) * 1.4) var(--ease-out) 200ms both; }
+  }
+
+  @media (min-width: 1024px) {
+    .grid { grid-template-columns: minmax(0, 1fr) minmax(290px, .7fr); gap: clamp(3rem, 8vw, 8rem); }
+    .hero::before { right: -4rem; bottom: -13rem; }
+  }
+</style>

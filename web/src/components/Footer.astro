@@ -1,0 +1,51 @@
+---
+import { AUTHOR } from '../config';
+
+const year = new Date().getFullYear();
+const links = [
+  { href: '/privacidad', label: 'Privacidad' },
+  { href: '/terminos', label: 'Términos' },
+  { href: '/eliminar-cuenta', label: 'Eliminar cuenta' },
+  { href: '/contacto', label: 'Contacto' },
+];
+---
+<footer class="site-footer">
+  <div class="container top">
+    <a class="logo" href="/" aria-label="StrongerFit, inicio">STRONGERFIT</a>
+    <nav aria-label="Pie de página">
+      <ul>{links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+    </nav>
+  </div>
+  <div class="container bottom">
+    <p>© {year} StrongerFit</p>
+    <p class="credit">
+      <span>Creado por <a href={AUTHOR.url} rel="noopener">{AUTHOR.name}</a></span>
+      <span aria-hidden="true">·</span>
+      <a href={AUTHOR.studioUrl} rel="noopener">{AUTHOR.studio}</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--forest); color: var(--cream); padding-block: var(--space-8) var(--space-6); }
+  .top, .bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-8); }
+  .logo {
+    font: 800 1.5rem/1 var(--font-heading); letter-spacing: 0.04em; text-decoration: none;
+    transition: color var(--dur-fast) var(--ease-out);
+  }
+  .logo:hover { color: var(--honey); text-decoration: none; }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; column-gap: var(--space-6); }
+  nav a, .credit a {
+    display: inline-flex; min-height: 44px; align-items: center;
+    text-decoration: none; transition: color var(--dur-fast) var(--ease-out);
+  }
+  nav a:hover, .credit a:hover { color: var(--honey); text-decoration: none; }
+  .credit a { font-weight: 700; text-decoration: underline; text-decoration-color: var(--copper); text-underline-offset: 0.25em; }
+  .credit a:hover { text-decoration: underline; text-decoration-color: var(--honey); }
+  .bottom {
+    margin-top: var(--space-6); padding-top: var(--space-2);
+    border-top: 1px solid var(--forest-line); font-size: 0.875rem;
+  }
+  .bottom p { margin: 0; opacity: 0.85; }
+  .credit { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+</style>

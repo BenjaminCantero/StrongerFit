@@ -1,0 +1,36 @@
+---
+import SectionTitle from '../SectionTitle.astro';
+const advantages = [
+  { title: 'Un plan a tu medida', text: 'Tu rutina se arma con tus días disponibles, el tiempo que tienes y el equipo que usas, en casa o en el gimnasio.' },
+  { title: 'Tus datos, privados', text: 'Tu información de salud se guarda de forma privada. Puedes exportarla o eliminarla cuando quieras.' },
+  { title: 'Funciona sin conexión', text: 'Registra tus series y comidas aunque no tengas señal; se sincroniza cuando vuelves a conectarte.' },
+];
+---
+<section class="section" aria-labelledby="que-es">
+  <div class="container">
+    <SectionTitle id="que-es">Entrenar con rumbo.<br /><span class="highlight">Comer con contexto.</span></SectionTitle>
+    <div class="intro">
+      <p class="reveal-fade">StrongerFit es una app para entrenar con un plan y comer con datos, sin tener que armar todo a mano. Está pensada para personas que empiezan o que ya entrenan y quieren ordenar su progreso.</p>
+      <p class="reveal-fade">Muchas personas entrenan sin saber qué toca hoy y comen sin saber si llegan a su meta. StrongerFit junta la rutina, la alimentación y el progreso en un solo lugar.</p>
+    </div>
+    <ul class="cards stagger">
+      {advantages.map((item) => <li class="card reveal"><h3>{item.title}</h3><p>{item.text}</p></li>)}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .intro { max-width: 62ch; margin-block: var(--space-6) var(--space-12); font-size: 1.125rem; }
+  .cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; border-top: 1px solid var(--card-line); }
+  .card {
+    padding: var(--space-6) 0; border-bottom: 1px solid var(--card-line);
+  }
+  .card h3 { margin-bottom: var(--space-2); }
+  .card p { color: var(--muted); margin: 0; }
+  @media (min-width: 640px) {
+    .cards { grid-template-columns: repeat(3, 1fr); }
+    .card { padding: 0 var(--space-6); border-bottom: 0; border-right: 1px solid var(--card-line); }
+    .card:first-child { padding-left: 0; }
+    .card:last-child { border-right: 0; padding-right: 0; }
+  }
+</style>

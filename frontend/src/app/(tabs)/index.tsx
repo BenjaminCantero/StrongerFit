@@ -1,27 +1,50 @@
-import { Link } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
-import { Screen } from '../../components/Screen';
+import { useLocalSearchParams, useRouter } from 'expo-router';
+import { HomeScreen } from '../../features/home/HomeScreen';
+import { homeOverview } from '../../features/home/domain/overview';
+import { diaryTotals, entriesForDate } from '../../features/nutrition/domain/diary';
+import { useNutritionDiary } from '../../features/nutrition/useNutritionDiary';
+import { useProfile } from '../../features/profile/useProfile';
+import { usePreviewMode } from '../../features/dev/previewMode';
+import { useProgressStore } from '../../features/progress/useProgress';
+import { sessionSummary } from '../../features/training/domain/session';
+import { useSessionDraft } from '../../features/training/useSessionDraft';
+import { usePendingSession } from '../../features/training/usePendingSession';
+import { cycles, latestSleep, sleepMinutes, sleepWeek, timeOf } from '../../features/sleep/domain/sleep';
+import { useSleep } from '../../features/sleep/useSleep';
+import { todayDateKey } from '../../shared/calendar';
+import { useTrainingBurnedKcal } from '../../features/training/useTraining';
 
-export default function HomeScreen() {
-  return (
-    <Screen title="StrongerFit">
-      <Text className="text-2xl font-semibold leading-8 text-ink">Tu entrenamiento y alimentación, en un mismo lugar.</Text>
-      <Text className="mt-4 text-base leading-7 text-muted">Estamos construyendo tu espacio para organizar rutinas, registrar comidas y seguir tu progreso.</Text>
-      <View className="mt-10 border-t border-line">
-        <Link href="/training" asChild>
-          <Pressable accessibilityRole="link" className="min-h-16 justify-center border-b border-line py-5 active:opacity-60">
-            <Text className="text-lg font-semibold text-brand">Explorar entrenamiento</Text>
-            <Text className="mt-1 text-base text-muted">Rutinas, sesiones e historial.</Text>
-          </Pressable>
-        </Link>
-        <Link href="/nutrition" asChild>
-          <Pressable accessibilityRole="link" className="min-h-16 justify-center border-b border-line py-5 active:opacity-60">
-            <Text className="text-lg font-semibold text-brand">Explorar alimentación</Text>
-            <Text className="mt-1 text-base text-muted">Diario de comidas y minuta semanal.</Text>
-          </Pressable>
-        </Link>
-      </View>
-      <Text className="mt-8 text-sm leading-6 text-muted">Versión inicial en desarrollo. Las funciones de registro y planificación aún no están habilitadas.</Text>
-    </Screen>
-  );
+export default function HomeRoute() {
+  const router = useRouter();
+  const { preview } = useLocalSearchParams<{ preview?: string }>();
+  const empty = __DEV__ && preview === 'empty';
+  const previewMode = usePreviewMode();
+  const { profile } = useProfile(empty);
+  const progress = useProgressStore(empty);
+  const diary = useNutritionDiary();
+  const { draft } = useSessionDraft();
+  const unsentSession = usePendingSession();
+  const unsent = unsentSession.pending && !empty ? { title: unsentSession.pending.title, completedSets: unsentSession.pending.completedSets,
+    submitting: unsentSession.submitting, error: unsentSession.error } : null;
+  const today = todayDateKey();
+  const burned = useTrainingBurnedKcal(today);
+  const overview = homeOverview({
+    profile, progress, today, now: new Date(),
+    consumed: diaryTotals(empty ? [] : entriesForDate(diary, today)), targets: empty ? null : diary.targets, burnedKcal: empty ? 0 : burned.data ?? 0,
+  });
+  const pending = draft && !empty ? { title: draft.state.title, ...sessionSummary(draft.state) } : null;
+  const day = overview.workout?.day;
+  const sleepState = useSleep();
+  const week = sleepWeek(empty ? [] : sleepState.records, today);
+  const last = empty ? null : latestSleep(sleepState.records);
+  const lastMinutes = last ? sleepMinutes(last.bed, last.wake) : null;
+  const sleep = { pendingSince: !empty && sleepState.pendingBed ? timeOf(sleepState.pendingBed) : null, lastMinutes,
+    lastCycles: lastMinutes === null ? null : cycles(lastMinutes, sleepState.cycleMinutes).complete, averageMinutes: week.averageMinutes, logged: week.logged };
+
+  return <HomeScreen overview={overview} today={today} pending={pending} unsent={unsent} onRetryUnsent={unsentSession.retry} isPreview={previewMode && !empty}
+    onTrainingPress={() => day === undefined ? router.navigate('/training') : router.push({ pathname: '/session', params: { day: String(day) } })}
+    onResume={() => router.push({ pathname: '/session', params: { resume: '1' } })}
+    onNutritionPress={() => overview.nutrition ? router.push({ pathname: '/food-entry', params: { date: today } }) : router.navigate('/nutrition')}
+    sleep={sleep} onSleep={() => router.push('/sleep')}
+    onWeightPress={() => router.navigate('/progress')} onHistory={() => router.navigate('/progress')} />;
 }

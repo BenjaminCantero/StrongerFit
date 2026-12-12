@@ -13,3 +13,26 @@ backend/supabase/.branches/
 frontend/android/
 frontend/ios/
 test-results/
+
+# Official USDA bulk downloads stay outside version control.
+FoodData_Central*/
+FoodData_Central*.zip
+__pycache__/
+
+# Material de trabajo fuera del repositorio (P-01): maquetas exportadas y SRS anteriores a la v1.3.
+Sin título.pdf
+SRS_Entrenamiento_Nutricion_MVP_v1.1.docx
+SRS_Entrenamiento_Nutricion_MVP_v1.2.docx
+
+# Builds locales de EAS (BL-01) y material de firma: nunca se versionan.
+dist-builds/
+*.apk
+*.aab
+*.jks
+*.keystore
+credentials.json
+.superpowers/
+
+# Sitio web (Astro)
+web/dist/
+web/.astro/

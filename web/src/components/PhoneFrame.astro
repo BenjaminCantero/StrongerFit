@@ -1,0 +1,19 @@
+---
+import { Image } from 'astro:assets';
+type Props = { src: ImageMetadata; alt: string; eager?: boolean };
+const { src, alt, eager = false } = Astro.props as Props;
+---
+<div class="phone">
+  <Image src={src} alt={alt} widths={[240, 390]} sizes="(max-width: 640px) 60vw, 260px" format="webp"
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} />
+</div>
+
+<style>
+  .phone {
+    width: min(260px, 70vw); aspect-ratio: 9 / 19.5; overflow: hidden;
+    border: 8px solid var(--forest-line); border-bottom: 0; border-radius: 34px 34px 0 0;
+    background: var(--card);
+  }
+  /* Las capturas son de página completa (390×1220): se muestra la parte superior a pantalla de teléfono. */
+  .phone :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+</style>
