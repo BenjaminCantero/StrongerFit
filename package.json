@@ -16,6 +16,7 @@
     "test": "vitest run --coverage",
     "check": "npm run typecheck && npm run lint && npm test",
     "scan:bundle": "node scripts/scan-bundle.mjs frontend/dist",
+    "deployment:check": "node scripts/check-nutrition-deployment.mjs",
     "supabase:start": "supabase start --workdir backend",
     "supabase:stop": "supabase stop --workdir backend",
     "supabase:serve": "supabase functions serve api --workdir backend",

@@ -38,6 +38,14 @@ beforeEach(() => {
 afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); });
 
 describe('GET /v1/nutrition/barcode/:code', () => {
+  it('mounts the scanner at the Supabase function prefix used by the app', async () => {
+    const app = createApp({ ...config, basePath: '/api' });
+    const response = await app.request(`/api/v1/nutrition/barcode/${code}`, { headers });
+    expect(response.status).toBe(200);
+    expect(await response.json()).toMatchObject({ status: 'found' });
+    const document = await (await app.request('/api/openapi.json')).json();
+    expect(document.paths['/api/v1/nutrition/barcode/{code}']).toBeDefined();
+  });
   it('authenticates and requires a backend service key', async () => {
     expect((await createApp(config).request(`/v1/nutrition/barcode/${code}`)).status).toBe(401);
     getUser.mockResolvedValueOnce({ data: { user: null }, error: new Error('expired') });

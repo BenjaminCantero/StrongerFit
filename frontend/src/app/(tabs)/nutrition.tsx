@@ -13,6 +13,7 @@ import { DiaryWriteError } from '../../features/nutrition/components/DiaryWriteE
 import { usePreviewMode } from '../../features/dev/previewMode';
 import { useProfile } from '../../features/profile/useProfile';
 import { useTrainingBurnedKcal } from '../../features/training/useTraining';
+import { NutritionReadError } from '../../features/nutrition/components/NutritionReadError';
 
 export default function NutritionRoute() {
   const router = useRouter();
@@ -54,10 +55,14 @@ export default function NutritionRoute() {
   }
   return <>
   <NutritionScreen date={diary.selectedDate} entries={empty ? [] : entriesForDate(diary)} targets={empty ? null : diary.targets}
-    burnedKcal={empty ? 0 : burned.data ?? 0}
+    burnedKcal={empty ? 0 : burned.isError || burned.isPending ? null : burned.data ?? 0}
     isPreview={showSamples} addSheetOpen={addSheetOpen} onAddSheetChange={setAddSheetOpen}
     onShowWelcome={() => { manual.current = true; setWelcomeOpen(true); }} onAdd={add} onEdit={edit}
-    writeNotice={<DiaryWriteError />}
+    writeNotice={<>
+      <DiaryWriteError />
+      <NutritionReadError error={diary.readError} label="el diario o tu meta" retry={diary.retryRead} />
+      <NutritionReadError error={burned.error} label="el gasto de entrenamiento" retry={burned.refetch} />
+    </>}
     onSources={() => router.push('/food-sources')}
     onDelete={(meal) => write.mutate({ kind: 'delete-meal', date: diary.selectedDate, meal })}
     onMoveDate={(direction) => diary.dispatch({ type: 'select-date', date: shiftDate(diary.selectedDate, direction) })}

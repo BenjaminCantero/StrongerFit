@@ -35,9 +35,13 @@ describe('barcode backend mapper', () => {
   it('requires a session and propagates backend failures', async () => {
     const fetchMock = vi.fn().mockResolvedValue(new Response(null, { status: 503 }));
     vi.stubGlobal('fetch', fetchMock);
-    await expect(lookupProduct(product.barcode)).rejects.toThrow('503');
+    await expect(lookupProduct(product.barcode)).rejects.toMatchObject({ kind: 'unavailable' });
     getSession.mockResolvedValue({ data: { session: null } });
     await expect(lookupProduct(product.barcode)).rejects.toThrow('sesión');
     expect(fetchMock).toHaveBeenCalledOnce();
+  });
+  it('identifies a stale deployment instead of blaming the camera or connection', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(null, { status: 404 })));
+    await expect(lookupProduct(product.barcode)).rejects.toMatchObject({ kind: 'unavailable' });
   });
 });

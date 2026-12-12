@@ -152,8 +152,8 @@ select tests.as_service();
 select is(tests.affected($$ update public.data_requests set status = 'done', completed_at = now() where kind = 'export' $$), 1, 'El servicio cierra la solicitud');
 select tests.as_postgres();
 delete from auth.users where id = current_setting('t.a')::uuid;
-select is((select count(*)::int from public.food_logs), 0, 'Cascada: registros eliminados');
-select is((select count(*)::int from public.nutrition_targets), 0, 'Cascada: metas eliminadas');
+select is((select count(*)::int from public.food_logs where user_id = current_setting('t.a')::uuid), 0, 'Cascada: registros eliminados');
+select is((select count(*)::int from public.nutrition_targets where user_id = current_setting('t.a')::uuid), 0, 'Cascada: metas eliminadas');
 select is((select count(*)::int from public.data_requests where user_id is null and kind = 'export'), 1, 'La solicitud queda como constancia sin dueño');
 
 select * from finish();

@@ -60,6 +60,19 @@ describe('repositorio de nutrición contra Supabase local', () => {
     expect(await repo.fetchNutritionPlan()).toMatchObject({ id, proteinPerKg: 1.6, result: { kcal: result.kcal } });
   });
 
+  it('persiste Mi comida con nombre y ml y vuelve a leerla del servidor', async () => {
+    const meal = { name: 'Mi once', items: [{ foodId: food.id, grams: 150 }] };
+    await repo.saveSavedFood(meal);
+    expect(await repo.fetchSavedFoods()).toEqual([expect.objectContaining(meal)]);
+    const logged = { ...entry(150), name: meal.name };
+    logged.items[1]!.unit = 'ml';
+    await repo.writeDiary({ kind: 'add', date: '2026-12-12', entry: logged });
+    // Fresh server read, not an optimistic cache entry.
+    expect(await repo.fetchFoodLogs('2026-12-12', idFor)).toEqual([
+      expect.objectContaining({ name: 'Mi once', items: logged.items }),
+    ]);
+  });
+
   it('guarda la minuta, aplica un intercambio y la lee', async () => {
     const result = nutritionTargets({ ...person, ...settings, healthRisk: false });
     const targetId = await repo.saveNutritionTargets(person, settings, result);
@@ -79,6 +92,18 @@ describe('repositorio de nutrición contra Supabase local', () => {
     await repo.recordWeight('2026-11-26', 79.4);
     expect(await repo.fetchWeights()).toEqual(expect.arrayContaining([{ date: '2026-11-26', kg: 79.4 }]));
     expect((await repo.fetchWeights()).filter((item) => item.date === '2026-11-26')).toHaveLength(1);
+  });
+
+  it('un fallo de permisos al guardar el plan rechaza la escritura y conserva el activo', async () => {
+    const result = nutritionTargets({ ...person, ...settings, healthRisk: false });
+    const targetId = await repo.saveNutritionTargets(person, settings, result);
+    const { proposeMealPlanForTest } = await import('./nutrition.fixtures');
+    const plan = proposeMealPlanForTest(result);
+    const planId = await repo.saveMealPlan(plan, targetId, '2026-12-07');
+    const withdrawn = await current.from('consents').insert({ kind: 'health-data', policy_version: 'v0.1', action: 'withdrawn' });
+    expect(withdrawn.error).toBeNull();
+    await expect(repo.saveMealPlan(plan, targetId, '2026-12-14')).rejects.toMatchObject({ kind: 'consent' });
+    expect((await repo.fetchMealPlan())!.id).toBe(planId);
   });
 
   it('otra persona no ve el diario ni la meta de la primera (CA-01)', async () => {

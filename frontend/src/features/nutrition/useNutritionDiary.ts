@@ -18,14 +18,15 @@ export function useNutritionDiary() {
   const todays = useFoodLogs(today);
   const plan = useNutritionPlan();
   const preview = usePreviewMode();
-  return useMemo(() => {
+  const diary = useMemo(() => {
     if (preview && previewDiary) return { ...local, entries: previewDiary.entries, targets: previewDiary.targets };
-    if (!selected.isSuccess || !todays.isSuccess || !plan.isSuccess) return local;
-    const entries = new Map([...todays.data, ...selected.data].map((entry) => [entry.id, entry]));
+    const entries = new Map([...(todays.data ?? []), ...(selected.data ?? [])].map((entry) => [entry.id, entry]));
     const result = plan.data?.result;
     return { ...local, entries: [...entries.values()],
       targets: result ? { kcal: result.kcal, protein: result.protein, carbs: result.carbs, fat: result.fat } : null };
-  }, [preview, local, selected.isSuccess, selected.data, todays.isSuccess, todays.data, plan.isSuccess, plan.data]);
+  }, [preview, local, selected.data, todays.data, plan.data]);
+  return { ...diary, readError: selected.error ?? plan.error, targetsError: plan.error, targetsLoading: plan.isPending,
+    retryRead: () => Promise.all([selected.refetch(), plan.refetch()]) };
 }
 
 export function resetNutritionDiary() {

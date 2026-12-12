@@ -20,7 +20,7 @@ import { formatDiaryDate, formatKcal, mealLabels } from './presentation';
 
 const meals: MealId[] = ['breakfast', 'lunch', 'snack', 'dinner'];
 type Props = {
-  date: string; entries: DiaryEntry[]; targets: Nutrients | null; burnedKcal?: number; isPreview: boolean;
+  date: string; entries: DiaryEntry[]; targets: Nutrients | null; burnedKcal?: number | null; isPreview: boolean;
   onMoveDate: (direction: number) => void; onToday: () => void;
   onAdd: (meal: MealId) => void; onEdit: (entry: DiaryEntry) => void; onDelete: (meal: MealId) => void;
   onAdjustGoals: () => void; onMealPlan: () => void; onPhoto: () => void; onBarcode: () => void; mealPlanSummary: string | null;

@@ -18,6 +18,7 @@ import {
 } from './domain/barcode';
 import type { FoodEntry, MealId } from './domain/food-entry';
 import { formatKcal, formatMacro, mealLabels } from './presentation';
+import { dataErrorMessage, toDataError } from '../../lib/data/errors';
 
 type Props = {
   lookup: (code: string, signal?: AbortSignal) => Promise<ProductLookup>;
@@ -77,7 +78,7 @@ export function BarcodeScreen({ lookup, initialMeal, onSave, onManual, onExit }:
         {state.phase === 'error' && <Card tone="low">
           <View style={styles.row}>
             <Ionicons name="cloud-offline-outline" size={22} color={colors.error} />
-            <AppText style={styles.flex}>No pudimos consultar el código {state.code}. Revisa tu conexión.</AppText>
+            <AppText style={styles.flex}>No pudimos consultar el código {state.code}. {dataErrorMessage(toDataError(product.error))}</AppText>
           </View>
           <AppButton label="Reintentar" icon="refresh-outline" onPress={() => send({ type: 'scanned', code: state.code })} />
           <AppButton label="Escanear otro" variant="secondary" onPress={() => send({ type: 'rescan' })} />
